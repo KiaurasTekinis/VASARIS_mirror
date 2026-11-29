@@ -1416,6 +1416,7 @@
 1sg5x1.asia
 1sgn0jl4.cfd
 1sgtpinw.cfd
+1siavz2h1h.execute-api.us-east-1.amazonaws.com
 1sjq5t5tuc.cfd
 1sjx1yz.cfd
 1sloom.asia
@@ -61245,6 +61246,7 @@ sodrain.com
 sodrainfo.com
 sodrainfom.com
 sodrainform.com
+sodralit.com
 sodralt.com
 sodram.com
 sodramy.com
