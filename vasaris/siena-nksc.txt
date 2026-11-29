@@ -9430,6 +9430,7 @@ aniwili.icu
 anixo.cfd
 ank-416.info
 ank-417.info
+ank-427.lat
 ank416.info
 ankamplay.icu
 ankarabayanlar.icu
@@ -11607,7 +11608,6 @@ bank-leumi.today
 bank-onboarding.gmbh
 bank-paysera-com-v3eservicescom458109.codeanyapp.com
 bank-puslapis.com
-bank-sarasas.click
 bank-sarasas.help
 bank-sb-lt.com
 bankas-lietuva.ph
@@ -35623,6 +35623,7 @@ juyjtr.cfd
 juz8gpgj.cfd
 juzasit.icu
 juzhitang-bj.com
+juzimoka.biz
 juzkew.asia
 juzsgi.buzz
 jv5tjs.cfd
@@ -52539,6 +52540,7 @@ poii-prisjungimas.sbs
 poiicija.sbs
 poiicijab.info
 poiicijae-p.info
+poiicijakkva.ink
 poiicijakv10840.lat
 poiicijar.info
 poiicijosprotokl.tech
@@ -53420,6 +53422,7 @@ profile-verify.pro
 profiles-verify.pro
 profilio-sesija.info
 profilistic.online
+profilistic.site
 profills.online
 profillscartons.com
 profit808.cfd
@@ -74856,6 +74859,7 @@ ypironizzam.cfd
 ypjsnqgbrc.cfd
 ypk3958s.cfd
 ypkl1t3v.cfd
+ypnad917k9.execute-api.us-east-1.amazonaws.com
 ypnqto.cyou
 yporter93.cfd
 ypotter27.cfd
