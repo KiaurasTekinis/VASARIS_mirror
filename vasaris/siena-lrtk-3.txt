@@ -95,6 +95,7 @@ br-tvr.ru
 br.rbth.com
 br.sputniknews.com
 buytop-iptv.com
+bx-tv.com
 by.tsargrad.tv
 cardshara.me
 cbilling.eu
@@ -125,6 +126,7 @@ ctckids.ru
 ctclove.ru
 ctcmedia.ru
 cultradio.ru
+cyriustv.cc
 cz.sputniknews.com
 daddylive.mp
 de.rbth.com
@@ -278,6 +280,7 @@ hindi.sputniknews.in
 hk.troya.tv
 home-ottv.com
 hq.livesoccer.sx
+hqtv.su
 hr.rbth.com
 i-edem.tv
 i-look.tv
@@ -311,6 +314,7 @@ iptv-rus.com
 iptv-secured.com
 iptv.816-club.net
 iptv.gb.net
+iptv.ltunet.com
 iptv.online
 iptv.pm
 iptv2022.com
@@ -691,13 +695,18 @@ simpsonai.tv
 skyflowiptv.org
 smarttvlife.com
 smotreshka.tv
+smotret-online.tv
 smotret-tv.live
+smotret.org
+smotret.top
 smotret.tv
 smotri-vip.net
 smotrim.ru
 smotrite.only-tv.org
 smotriti.ru
 smotrivip.com
+smotru.online
+smotru.tv
 snanews.de
 snegiri.tv
 snowfl.ninjaproxy1.com
@@ -780,6 +789,7 @@ strimsy.top
 sunduk.tv
 sweet-tv.net
 swentr.site
+taboxcode.com
 tarjetarojahd.org
 tarjetarojatvenvivo.tv
 tas-ix.tv

@@ -618,6 +618,7 @@ play.1filmai.xyz
 pokeroynaonline.com
 proxifiedpiratebay.org
 proxythepiratebay.org
+proxytpb.com
 putlocker-hd.xyz
 putlocker-to.net
 putlocker.actor
@@ -751,6 +752,7 @@ thepiratebay.cfd
 thepiratebay.de
 thepiratebay.desi
 thepiratebay.ee
+thepiratebay.foundation
 thepiratebay.gay
 thepiratebay.in
 thepiratebay.isproxy.online
@@ -776,8 +778,11 @@ thepiratebay11.com
 thepiratebay3.co
 thepiratebay3.to
 thepiratebay7.com
+thepiratebay9.net
+thepiratebayonline.nl
 thepiratebayproxy.pages.dev
 thepiratebayproxy.readthedocs.io
+thepiratebayproxylist.com
 thepiratebays.best
 thepiratebays.buzz
 thepiratebays.click
