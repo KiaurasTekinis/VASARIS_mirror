@@ -662,6 +662,7 @@
 11kbd.lat
 11ok.lat
 11tk.lat
+12-05.info
 12-07.digital
 12-07.info
 12-08.com
@@ -2740,7 +2741,6 @@
 3m1ggt.asia
 3mbat.cfd
 3mbet.cyou
-3nid6zed.com
 3nid7zhi.cyou
 3nv6ic3m8j.cfd
 3oa5n41u4uuzpmb.icu
@@ -2952,6 +2952,7 @@
 47rg3z.asia
 47x86j.asia
 489203.cfd
+4910858.icu
 49325.casino
 493902.cyou
 4939295.cyou
@@ -6317,8 +6318,6 @@ afhbkja.cfd
 afibexn.cloud
 afied.cfd
 afiirmenet.icu
-afinny2-aliquid62.site
-afinny6-aliquid57.site
 afiplanassessoria.cfd
 afishamain.cfd
 afisher26.cfd
@@ -8421,7 +8420,6 @@ athemalahors.cfd
 athensthrift.cfd
 athletickr.cfd
 athorpe38.cfd
-atid681.com
 atiernea.com
 atikanxmail.cfd
 ationisk.cfd
@@ -14084,7 +14082,6 @@ confirmations-id5691.com
 confirmations-pl350113.cfd
 confirmations78951.icu
 confirmid128-booking.com
-confirmid731-booking.com
 confirmpage-id94.com
 confirmpay812228.cfd
 conflicbharatan.cfd
@@ -18073,7 +18070,6 @@ ei1id4zh.top
 eicx5o.asia
 eid0mxgg.top
 eid1860.com
-eid1p5.top
 eid1q40r.top
 eid2025.com
 eid35.pics
@@ -20928,7 +20924,6 @@ fragmet.co
 fragtireur.free.fr
 fraizint.cfd
 frakportal99137l.cfd
-frakt-orderhubid9437.shop
 frakt-orderhubid9444.shop
 frakt-orderhubid94514.shop
 frakt-orderhubid94527.shop
@@ -26301,7 +26296,6 @@ id01672.com
 id018.click
 id019.click
 id0193592359.shop
-id019382.online
 id019401.shop
 id01gwgtyihb7onf9ix9eb5xa1y8kluj.org
 id02.click
@@ -26704,7 +26698,6 @@ id26391.today
 id263914.today
 id265021.com
 id2653880.com
-id266188274.info
 id26739.work
 id26969106.my.id
 id2702179.shop
@@ -26808,7 +26801,6 @@ id328342823.shop
 id329.my
 id329239.shop
 id32bd.cn
-id32ur37r3jsi3732d.sbs
 id330.com
 id3300303.click
 id3300303.shop
@@ -27114,7 +27106,6 @@ id4obap45h.space
 id4p4p.com
 id4s-gf.cn
 id4ss.com
-id4u.my
 id4u3fp.cn
 id4uih.cyou
 id4you.nl
@@ -27717,7 +27708,6 @@ id732912541.click
 id732912547.click
 id732912548.click
 id735.icu
-id735282.cfd
 id735406.today
 id7357.sbs
 id7359.com
@@ -28028,7 +28018,6 @@ id8245728.shop
 id8247.com
 id82479.com
 id8249.com
-id824931.live
 id82752.club
 id82772.cfd
 id8283739.fun
@@ -28225,7 +28214,6 @@ id892182.shop
 id8921838.com
 id892184.live
 id89241.live
-id89289.live
 id89310-identita.click
 id893471.cfd
 id893499.shop
@@ -34417,7 +34405,6 @@ lokett.cfd
 lokianesha.cfd
 lokitoto.cyou
 lokssmartwfi.cfd
-loladavid2027.com
 lolserex.cfd
 lolycode.com
 lomajrjwie.com
@@ -43769,7 +43756,6 @@ order-82310.com
 order-8349064.shop
 order-849295.com
 order-85392.com
-order-85482id.cfd
 order-85485.web.id
 order-8595798573.icu
 order-85991.info
@@ -43941,7 +43927,6 @@ order249898.casa
 order249898.rest
 order2515156501.live
 order254656.rest
-order2571892.sbs
 order258167.sbs
 order25879.casa
 order27.shop
@@ -44144,8 +44129,6 @@ order737282.casa
 order737282.rest
 order737283.beer
 order737283.rest
-order737366.casa
-order737366.rest
 order73772.rest
 order73796.cfd
 order7381.space
@@ -48359,7 +48342,6 @@ qqee110.lat
 qqgyllx.cfd
 qqhlyfo.cyou
 qqid88.net
-qqid88.org
 qqifipz.cyou
 qqkfeiet.cfd
 qqllangaov.cfd
@@ -57853,7 +57835,6 @@ ticklab.icu
 ticoteco.cfd
 tictacflats.ink
 ticulih.icu
-tid0tk.top
 tid1mc2.top
 tid1tsvpos6ud5z58io958br22stde0s.xyz
 tid1xttr.cfd
@@ -63372,6 +63353,7 @@ vvjzmr.cfd
 vvlniausvp.info
 vvm9th.cyou
 vvnfrf.com
+vvnqjekazl.execute-api.us-east-1.amazonaws.com
 vvnsvm.online
 vvpnn.icu
 vvqnprlz.cyou
@@ -66776,7 +66758,6 @@ yqcxple.cloud
 yqg5nb2u.icu
 yqhvmze.cloud
 yqhwmle.cloud
-yqid095.top
 yqlgid421.shop
 yqlwple.cloud
 yqmpzk.cloud
