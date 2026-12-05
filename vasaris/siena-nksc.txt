@@ -5712,6 +5712,7 @@ abutu.icu
 abv88.lat
 abvlktprms.cfd
 abvpknstrm.cfd
+abwcax.hair
 abwid8fv.top
 abxmk.cloud
 abyss-world-asset.net
@@ -7154,6 +7155,7 @@ ank-416.info
 ank-417.info
 ank-418.info
 ank-427.lat
+ank-437.info
 ank416.info
 ankara24.icu
 ankara365.icu
@@ -9223,7 +9225,6 @@ bankaseb.com
 bankaslietuva.ph
 bankeela.cfd
 bankleumi.me
-banko-prisijungti.digital
 banko-puslapi.cyou
 banko-puslapis.com
 banko-puslapis.cyou
@@ -14833,6 +14834,7 @@ cxveeas.ink
 cxvla.ink
 cxvmsgn.lat
 cxvpi.cyou
+cxvswx.hair
 cxvvbmx.click
 cxwfsq2as.ink
 cxwko.cloud
@@ -42365,6 +42367,7 @@ odoeotioe.com
 odoropti.com
 odorworj.com
 odpnrmet.com
+odskwc.hair
 oduepwj.cloud
 odununo.icu
 odv555.icu
@@ -48229,6 +48232,7 @@ qwjka.xin
 qwmjxb.xin
 qwpobn.com
 qwpvke.cloud
+qwrrtzc.hair
 qwrs.lat
 qwrscs.digital
 qwsascx.cfd
@@ -54219,8 +54223,10 @@ soda88th.sbs
 sodabom.sbs
 sodarada.live
 sodatlik.com
+soddrara.live
 sodexo-project.cfd
 sodexobenefitsandrewardsservices.cfd
+sodferka.live
 sodjuku.live
 sodoreka.live
 sodra-digital.help
@@ -61138,6 +61144,7 @@ vbkixjwukd.cfd
 vbkp-epasig.info
 vbkp-epaslg.info
 vbo8.lat
+vbsmcs.hair
 vbvbvbv3.ink
 vbvnrqzp.cloud
 vbxja.xin
@@ -61773,6 +61780,7 @@ viltisskridin.com
 vilvan.top
 vimcrevie.cfd
 vimi.info
+vimi.parkng.appx.ro
 vimi.zanity.net
 vimisbr.cfd
 viml-patikra.cfd
@@ -62248,6 +62256,7 @@ vmilt.info
 vmilta.top
 vmilts.top
 vmiltz.cfd
+vmimano.com
 vminspekcija.it
 vminspekcija.lt
 vmipranesimai-lt.net
@@ -64386,6 +64395,7 @@ x99999.lat
 x99y8j.asia
 x9i81e.asia
 x9o5jg.asia
+x9uuu2nsk7.execute-api.us-east-1.amazonaws.com
 x9wxfangka.lol
 xa12358.com
 xabjee.lat
