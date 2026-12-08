@@ -5836,6 +5836,7 @@ aceimgo.lat
 acemo.cfd
 acepyr.cfd
 acerdt.icu
+aceropart.sbs
 acessar-compra.lat
 acessecx.lat
 acesso-agora.click
@@ -15851,6 +15852,7 @@ dikeyak.icu
 dilemflich.cfd
 diligentkare.cfd
 dilinorenka.top
+dillquay.live
 dilurehoy.com
 dilutionmvere.cfd
 dilutitoaster.cfd
@@ -16399,6 +16401,7 @@ dpd-delivery.eu.cc
 dpd-deliveryservice.net
 dpd-ik.cfd
 dpd-info-redelivery.ph
+dpd-ji.cfd
 dpd-keisti.com
 dpd-keisti.im
 dpd-lt.amiweb.shop
@@ -16818,6 +16821,7 @@ dvenice82.cfd
 dvernon46.cfd
 dvhpatr.cyou
 dvivi.cfd
+dvm1u7mtra.execute-api.us-east-2.amazonaws.com
 dvmpt.cloud
 dvmqr.ink
 dvmrz.cloud
@@ -20274,7 +20278,6 @@ fort-val.xyz
 forteng.cfd
 fortera.cfd
 forthefuture.life
-forticloud.online
 fortix.asia
 fortok.cfd
 fortscan.fun
@@ -20325,6 +20328,7 @@ fpasasteslntag.cc
 fpc8ri.asia
 fpepper68.cfd
 fpepper96.cfd
+fpfmacvl45.execute-api.us-east-2.amazonaws.com
 fpglzik.cyou
 fpid5yzh.top
 fpkmr.ink
@@ -31229,6 +31233,7 @@ kitovumobile.ug
 kiu9.lat
 kiue-lo.cfd
 kiuel-pt.cfd
+kiues-lt.cc
 kivento.cfd
 kivox.cfd
 kiwigirls.cfd
@@ -31314,6 +31319,7 @@ kl7777.lat
 kladder18.cfd
 kladder69.cfd
 kladder81.cfd
+klaida.us.cc
 klaim.lat
 klanra-usa.icu
 klantwer-klantnr1204.com
@@ -59412,6 +59418,7 @@ vase-zarizeni-id-cz.top
 vasmantn.digital
 vasodraso.biz
 vasosisoterma.lat
+vasozavamvam.online
 vastanmn.digital
 vat-oplid5613.shop
 vateritex.cfd
