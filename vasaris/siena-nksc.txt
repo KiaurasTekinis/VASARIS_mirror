@@ -3362,6 +3362,7 @@
 5d45fw9ij3.execute-api.us-east-1.amazonaws.com
 5dbq0w.asia
 5djfhxyme7.cfd
+5dpa1a4864.execute-api.us-east-2.amazonaws.com
 5e240l.asia
 5e55.lat
 5e8j3t0xiy.cfd
@@ -8504,6 +8505,7 @@ autopulse.cfd
 autorizacija.app
 autorize-app-index.info
 autostrade-it.online
+autostrade-it.top
 autotradebridge.cfd
 autovaluepoint.cfd
 autoworld-info.cfd
@@ -11299,6 +11301,7 @@ brsteej.cfd
 brt-it.cloud
 brt-it.site
 brt-it.work
+brt.pics
 brt222.lat
 brtitaly.it.com
 brtodayctivate.cfd
@@ -14337,6 +14340,7 @@ cubipeddshaf.cfd
 cuceruc.icu
 cucgems.icu
 cuciking88.lat
+cudasvc.com
 cuervm.digital
 cuevana3a.lat
 cuevana9.cfd
@@ -15763,6 +15767,8 @@ dhjwcz.lat
 dhk22.lat
 dhk333.lat
 dhl-group.offer3523.bid
+dhl-it.online
+dhl-it.shop
 dhl-malta.cc
 dhl-malta.im
 dhl-mx.icu
@@ -17080,7 +17086,6 @@ e-pol-ivilnius.sbs
 e-pol.tech
 e-poli-mokejimai.info
 e-poli-saugumas.info
-e-polibk24-2.com
 e-policija-bauda.info
 e-policija-baudos.lt
 e-policija.app
@@ -17328,6 +17333,7 @@ easkparkst.skin
 easkypark.top
 easotaicautaica.com
 eastafricatouristvisa.info
+eastronseurope.com
 eastwave.cfd
 eastwharf.cfd
 easuybanka.com
@@ -22028,6 +22034,13 @@ gls-groul.cfd
 gls-groump.top
 gls-grounp.top
 gls-grouop.top
+gls-group-it.click
+gls-group-it.cloud
+gls-group-it.info
+gls-group-it.my
+gls-group-it.online
+gls-group-it.site
+gls-group-it.vip
 gls-group.ec.cc
 gls-grouparo.com
 gls-groupb.cc
@@ -22048,6 +22061,8 @@ gls-grouphu.cyou
 gls-groupi.cam
 gls-groupi.com
 gls-groupit.info
+gls-groupit.me
+gls-groupit.my
 gls-groupit.site
 gls-groupit.work
 gls-groupj.cc
@@ -22087,6 +22102,8 @@ gls-grouxp.top
 gls-grouzp.cyou
 gls-grouzp.top
 gls-grovp.eu.cc
+gls-gruop.cc
+gls-gruop.top
 gls-grvoup.top
 gls-help.im
 gls-home.cc
@@ -22929,6 +22946,8 @@ grotesqueanaconda.cfd
 groudpd.click
 grougls.click
 groundhk.info
+group-brt.cc
+group-brt.top
 group-dhl.top
 group-gls.shop
 group-indiigo.top
@@ -23015,6 +23034,7 @@ grubchug.com
 grumunvmn.online
 gruopp.top
 gruposvenado.com
+gruppo-gls.cc
 grurine.cfd
 gruscnam.lat
 gruskovanms.lat
@@ -29645,6 +29665,7 @@ jkxxm51.icu
 jkz7ip.asia
 jkzmtx.xin
 jkzrlqpw.cyou
+jl.cfd
 jl688.icu
 jl6911.cfd
 jl7.lt
@@ -32708,6 +32729,7 @@ letimvest7910483.cfd
 letinems.com
 letnie-okazj30953332.cfd
 letnie-okazj3953305.cfd
+letrasalma.com
 letsechange.cfd
 letsgetpaid4data.com
 letstars.ink
@@ -34119,6 +34141,7 @@ ltuminorsant.com
 ltuminorsat.com
 ltunchek.com
 ltunlock.com
+ltup79w34g.execute-api.us-east-2.amazonaws.com
 ltvc.lat
 ltverify.com
 ltvhzne.cfd
@@ -37333,6 +37356,7 @@ mrvro.xin
 mrvtx.xin
 mrw-center.com
 mrwps.click
+mrwx.top
 mrwxjna.club
 mrxjta.ink
 mrxka.xin
@@ -49505,7 +49529,6 @@ santiagi.com
 santofoods.cfd
 sanur999.icu
 sanutleb.com
-sanyehuo.com
 saojosesports.lat
 saparakass.cc
 sapoestat.cfd
@@ -52042,7 +52065,6 @@ shipagentshq.lat
 shipping-updates.com
 shirelane.org
 shiro-cloud.icu
-shizerice.com
 shkb.life
 shmengkun.com
 shmevse.lat
@@ -52125,7 +52147,6 @@ shuinian.icu
 shuliang74.cfd
 shunter37.cfd
 shunter81.cfd
-shunyijixie.com
 shuohuauv.cfd
 shuvowin.lat
 shuziqianba.com
@@ -53920,7 +53941,6 @@ suduyujiqing.biz
 suduyujiqingjiequleyiduan.skin
 suebtion.com
 suelidas.com
-suemnasr.com
 sueres.cfd
 suerese.cfd
 sufpky.cfd
