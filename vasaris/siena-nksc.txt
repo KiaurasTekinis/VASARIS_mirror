@@ -56860,7 +56860,6 @@ tqzrn.xin
 tqzro.ink
 tr-play-game-app.icu
 tr-rovella.icu
-tr-view.com
 tr13jv.asia
 tr532gj.cfd
 tr5awgug.cfd
@@ -57900,6 +57899,7 @@ txqpi.ink
 txqra.ink
 txr223nx.cfd
 txsybxg.com
+txtiet.org
 txtlet.org
 txtv-app.lat
 txvlog-app.lat
@@ -60431,6 +60431,7 @@ vinted-sale-id7428391.com
 vinted-saleid40594.com
 vinted-saleid817203.com
 vinted-seller-verification.click
+vinted-trade-verification.shop
 vinted-verification-center.bio
 vinted-verification-required.bio
 vinted-verification-service.bio
