@@ -21752,6 +21752,7 @@ glls-grp.hair
 glls-grp.sbs
 glls-grp.surf
 gloamtrade.lat
+globalakcija.com
 globalalertdump.info
 globalbrandlume.com
 globalbsafe.com
@@ -45367,6 +45368,7 @@ pragmaticc.lat
 pragmatics.icu
 praiamoto.cfd
 prakeiktieji.com
+pralienne.com
 pramanstal.lat
 pranamarketing.online
 pranamavm.digital
