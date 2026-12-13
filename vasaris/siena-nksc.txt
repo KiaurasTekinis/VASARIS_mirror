@@ -3496,6 +3496,7 @@
 48cx7ffn.cfd
 48k95eh.cfd
 48npiufb.cfd
+48sfnnlc44.execute-api.us-east-2.amazonaws.com
 48srwb7x.cfd
 48ti2ib6.cfd
 48tnvv4.cfd
