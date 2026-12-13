@@ -11331,7 +11331,6 @@ bmvqe.ink
 bmvqx.cloud
 bmvzkl.cloud
 bmwqh.cloud
-bmwtek2.com
 bmxqa.ink
 bmxqvrtp.ink
 bmy02i3d.cfd
@@ -29546,6 +29545,7 @@ j2lkxh.asia
 j2rh1oyp.cfd
 j2tilee.cfd
 j31ltttg.cfd
+j31uasiiaf.execute-api.us-east-2.amazonaws.com
 j3874.lat
 j38dlygi.cfd
 j38hkm6e.cfd
@@ -44822,6 +44822,7 @@ pk2r1201lhyv.cfd
 pk4lzz.asia
 pk6ot80q.cfd
 pk7777.lat
+pk8m9jrtv6.execute-api.us-east-2.amazonaws.com
 pkabcy.icu
 pkdf5n4r.cfd
 pkdihjrc.cfd
