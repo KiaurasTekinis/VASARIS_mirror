@@ -12584,6 +12584,7 @@ calendar-flr.icu
 calenderpdf.icu
 calendpdf.icu
 calendris.cfd
+calgarydrycleaner.com
 californiya-link.cfd
 caljepde.lat
 call-centre-sydney.cfd
@@ -30641,7 +30642,6 @@ jsa14tchtd.execute-api.us-east-1.amazonaws.com
 jsalogisticsintl.com
 jsav10.cfd
 jsdsk.com
-jselboqcac.com
 jsgv1rep59.cfd
 jsh3b3.asia
 jshdq5zy.cfd
@@ -53433,7 +53433,6 @@ smartldnexposure.com
 smartldr.com.ph
 smartldsflow.com
 smartltd.xyz
-smartphone-promo.com
 smartposta-lt.com
 smartpostai-lt.co
 smartpostai-lt.com
@@ -62590,6 +62589,7 @@ xaunteriltap.top
 xavbus31.lat
 xavero.xyz
 xavion.cfd
+xawa.lat
 xawyday.ink
 xaxino.lat
 xay9gtq.cfd
