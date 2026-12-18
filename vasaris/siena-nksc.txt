@@ -18598,7 +18598,6 @@ epoiiciija.top
 epoiicij-a-p.info
 epoiicija-bauda.info
 epoiicija-baudos.info
-epoiicija-kv34838.it
 epoiicija.lt-rkn.rest
 epoiicija.top
 epoiicijabauda.digital
@@ -30706,7 +30705,6 @@ judubnit.info
 juduci.com
 judugame.online
 judul.com
-judumparking-b.info
 judumparking.net
 judumpaslaugos.info
 judumprieiga.info
@@ -35992,7 +35990,6 @@ maxicicad.cfd
 maxidovani.store
 maxijoskmpnjs.com
 maxima-1250euro.online
-maxima-1350-euro.click
 maxima-135o-euro.click
 maxima-akcija.com
 maxima-lietuviu.net
@@ -50293,6 +50290,7 @@ saugu.business
 saugu.info
 saugumas-e.info
 saugumas-epoiicjos.info
+saugumas.site
 saugumase.info
 saugumasepolli.info
 saugumasnet.info
