@@ -20044,6 +20044,7 @@ evm5199c.cfd
 evmi-bauda.online
 evmi-bauda.tech
 evmi-faktura.digital
+evmi-paslaugos.lat
 evmi.ai
 evmi.biz
 evmi.ltd
@@ -64756,6 +64757,7 @@ wsd-l.mom
 wsd-l.sbs
 wsdgovhk.cam
 wsduxybr.cfd
+wsfpofku.xyz
 wsgmvnt.cfd
 wskin.lat
 wsm5rhc.cfd
