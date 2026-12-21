@@ -829,6 +829,7 @@
 12-19.store
 12-20.top
 12-2026.sbs
+12-21.info
 12-32.xyz
 12-8.digital
 12-9.xyz
@@ -20862,6 +20863,8 @@ dpd-delivery-ie.top
 dpd-delivery-link184526.world
 dpd-delivery.co.uk
 dpd-delivery.eu.cc
+dpd-delivery.lol
+dpd-delivery.sbs
 dpd-deliveryservice.net
 dpd-ek.cfd
 dpd-ik.cfd
@@ -35486,6 +35489,7 @@ j4jy8o3h.cfd
 j4kb00i.cfd
 j4m98qj.cfd
 j4nvo6.cfd
+j4oc1y2ho2.execute-api.us-east-2.amazonaws.com
 j4pq21.asia
 j4ru54.cfd
 j4ta8o.cfd
@@ -55001,6 +55005,7 @@ qjnwbt.xin
 qjo9tlq.cfd
 qjq1g5.cfd
 qjtbec.icu
+qjtdda.cfd
 qjtkd6.cfd
 qjtn.ink
 qjtre.cfd
@@ -63255,6 +63260,7 @@ srw24sf.ink
 srwjnhg.lat
 srww1.icu
 srymabj8.cfd
+ss-iu.com
 ss-o.it
 ss-prisijungtl.info
 ss0-vmi.it
@@ -68876,6 +68882,7 @@ uxm6zvf.cfd
 uxoei.top
 uxr6ebb.cfd
 uxryqg.asia
+uxsbxz.cfd
 uxtola.click
 uxuldy.xin
 uxvpd73w.cfd
