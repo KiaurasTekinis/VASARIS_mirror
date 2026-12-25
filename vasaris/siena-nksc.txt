@@ -18894,7 +18894,6 @@ bscvbesdes.cfd
 bsd-man.lat
 bsdcrystal.cfd
 bsdfasvs.lat
-bsecular.monster
 bservicos.cfd
 bsf0h.cfd
 bsfino.ink
@@ -22695,6 +22694,8 @@ cscsm.ink
 cscwp79.cfd
 csdd-lv.asia
 csdd-lv.xin
+csdd-procesi.lat
+csdd-procesi.sbs
 csdd.pw
 csddsodilv.lat
 csddv.com
@@ -70849,6 +70850,7 @@ soqrat.click
 sorasora.live
 sorevanta.icu
 sorganem.sbs
+sorgency.click
 sorgunescortpartner.cfd
 sorikal.com
 sorkade.live
