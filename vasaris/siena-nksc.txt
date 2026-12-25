@@ -87,7 +87,6 @@
 02olkf1ps7.execute-api.us-east-1.amazonaws.com
 02s8oj41.cfd
 02td05jq.cfd
-02uipf3.cfd
 02vhz.cfd
 02wcd.cfd
 02zelmio.co
@@ -110,12 +109,10 @@
 038z4.cfd
 03hla37.cfd
 03ju8j.cfd
-03mt6ot.cfd
 03o2kzgbcz.cfd
 03o843.cfd
 03ox2sjw.cfd
 03p1g.cfd
-03rttqc.cfd
 03sm6f.cfd
 03tano90.cfd
 03uszf.cfd
@@ -125,7 +122,6 @@
 03zir7.cfd
 04-26.today
 040z0r.cfd
-041u0wc.cfd
 0435i4.cfd
 043ymb.cfd
 044az.cfd
@@ -142,7 +138,6 @@
 04lvpv.cfd
 04mi4.cfd
 04ockq.cfd
-04on26i.cfd
 04rzx2.cfd
 04sa3y83.cfd
 04t5i8.cfd
@@ -194,7 +189,6 @@
 06e24yfo.cfd
 06f6bi35.cfd
 06fqaz.cfd
-06gh5g8.cfd
 06goax.cfd
 06hjiw0bp5.cfd
 06i4an7d.cfd
@@ -350,13 +344,11 @@
 094rzmre.cfd
 096fnb9g.cfd
 096t63ms.cfd
-096ty34.cfd
 098jms.cfd
 09al54fc.cfd
 09be.lat
 09dtuy.cfd
 09has.cfd
-09hweuq.cfd
 09i9rmd1.cfd
 09ipi5.cfd
 09l2g.cfd
@@ -375,7 +367,6 @@
 0a17s.cfd
 0a7vqj.cfd
 0ad4gq.cfd
-0aephgf.cfd
 0aii92.cfd
 0aiizxhhi1-dot-mmanalytics2.appspot.com
 0alsqte.cfd
@@ -463,8 +454,6 @@
 0e1ew.cfd
 0e3cvft1k4.cfd
 0e3uqs.cfd
-0e3w1sf.cfd
-0e4qtds.cfd
 0e6oy.cfd
 0e77e7g9.cfd
 0e870e04.cfd
@@ -501,13 +490,11 @@
 0frv63y6fs.cfd
 0fu4vo.cfd
 0fue45.cfd
-0fv3rjn.cfd
 0fveus.cfd
 0fvlq.cfd
 0fvo5i.cfd
 0fvsd.cfd
 0fwxfangka.lol
-0fy84q7.cfd
 0fz6yya9.cfd
 0fzof2.cfd
 0g05j.cfd
@@ -565,7 +552,6 @@
 0ieg0z.cfd
 0if5lr7h.cfd
 0ighaw.cfd
-0ii8p2h.cfd
 0impa.cfd
 0inmcix8.cfd
 0ioaq5tg.cfd
@@ -644,7 +630,6 @@
 0m1vge.cfd
 0m34pn36eekw2eo5dbai3ft.cfd
 0m3v5q.cfd
-0m6gk0d.cfd
 0m9kr.cfd
 0m9xay.cfd
 0mavp74p.cfd
@@ -694,7 +679,6 @@
 0o2ahcie.cfd
 0o3vn0.cfd
 0o4g8.cfd
-0o5lh52.cfd
 0o5mum.cfd
 0o9qy4.cfd
 0obc13.cfd
@@ -733,7 +717,6 @@
 0povh7.cfd
 0ppc1q.cfd
 0pps4oct.cfd
-0pr700s.cfd
 0pryf4p26h.execute-api.us-east-2.amazonaws.com
 0pvxu.cfd
 0q0t8j.asia
@@ -778,7 +761,6 @@
 0rrg3.cfd
 0rrub5zc.cfd
 0rsjhaug.cfd
-0ruscjg.cfd
 0rv8rdc6.cfd
 0ry8n3.cfd
 0s004.cfd
@@ -809,7 +791,6 @@
 0srca.cfd
 0ssu6c.cfd
 0stmxnlp.cfd
-0swp39w.cfd
 0sx8uhxx.cfd
 0sxhjqmdh0.execute-api.us-east-1.amazonaws.com
 0sxoy2b6.cfd
@@ -857,7 +838,6 @@
 0ubzc4.cfd
 0uc6e.cfd
 0ue3b7cd.cfd
-0ufpxww.cfd
 0ugc98.cfd
 0uhow7.cfd
 0uldzm.cfd
@@ -892,7 +872,6 @@
 0w0mgi.cfd
 0w1faz.cfd
 0w3nvy.cfd
-0w3s3zh.cfd
 0w4kel.cfd
 0w4u7gy.cfd
 0w6hmohv.cfd
@@ -940,7 +919,6 @@
 0y84ruqc.cfd
 0ycdpa.cfd
 0ydsyer.cfd
-0yhrju0.cfd
 0yj1g6.cfd
 0ykxbu.cfd
 0yllwivs.cfd
@@ -1026,7 +1004,6 @@
 10ea396a19ae.icu
 10fyq.cfd
 10g6s9mzoh.execute-api.us-east-1.amazonaws.com
-10gf8wv.cfd
 10l0434.cfd
 10l8ay.cfd
 10pwam60.cfd
@@ -1107,7 +1084,6 @@
 11resfdc.cfd
 11sgfsfv.cfd
 11v20hsu.cfd
-11w8oq5.cfd
 11xna.cfd
 11ztsti8.cfd
 12-05.info
@@ -1307,7 +1283,6 @@
 122dfsgd.cfd
 12306666.cfd
 12399.icu
-123b.icu
 123bcom.icu
 123gomovies.icu
 123luckdash.icu
@@ -1465,7 +1440,6 @@
 14f75c.cfd
 14h1gwj2.cfd
 14i9b.cfd
-14lgjx6yxkm6y7a.icu
 14n4vy.asia
 14polkijghfbg.cfd
 14q73i.cfd
@@ -1494,7 +1468,6 @@
 152tw1.cfd
 153wacefs.cfd
 1547ty.cfd
-1549bs9.cfd
 154dcfg.cfd
 1555bd.lat
 155654167gb.me
@@ -1612,7 +1585,6 @@
 17ekj.cfd
 17ezd.cfd
 17g0vs.cfd
-17iqe3v.cfd
 17k-live.cfd
 17lcstmk.cfd
 17nbvcssa.cfd
@@ -1803,7 +1775,6 @@
 1c6kqa.cfd
 1c7fj9.cfd
 1c8hd35a.cfd
-1callmi.cfd
 1cblm6.cfd
 1ccs9g.cfd
 1ce-top.cfd
@@ -1817,7 +1788,6 @@
 1cj6k.cfd
 1cm5jm.cfd
 1cmahp.cfd
-1cn57w3.cfd
 1co4dq2u.cfd
 1cowfy.cfd
 1cqci8o.cfd
@@ -1837,7 +1807,6 @@
 1djip.cfd
 1dl47.cfd
 1dlfu1.cfd
-1dlktt.cfd
 1dlpy7.cfd
 1dmexico.com
 1dnfzr.asia
@@ -1970,7 +1939,6 @@
 1is5dc.cfd
 1ismnxez.cfd
 1iuvtv1s.cfd
-1iyjuyr.cfd
 1j0a386z.cfd
 1j2fb.cfd
 1j4cur.cfd
@@ -1980,7 +1948,6 @@
 1j9tem06.cfd
 1je4af.cfd
 1jgp58.cfd
-1jil9pd.cfd
 1jinhuafangka.sbs
 1jkbe47.cfd
 1jlvwtve.cfd
@@ -2039,7 +2006,6 @@
 1lotusid999.com
 1lq7dv.cfd
 1lra4.cfd
-1lrl1ek.cfd
 1lumv3.cfd
 1lxfgi.cfd
 1ly-sodi.sbs
@@ -2053,7 +2019,6 @@
 1m8t8l.cfd
 1m90f5.cfd
 1m9sx4.cfd
-1mfwar.cfd
 1mk1vf53.cfd
 1mlu2w2j.cfd
 1mm2pz.cfd
@@ -2128,18 +2093,14 @@
 1owxhleg.cfd
 1oyjt.cfd
 1oyqaa.cfd
-1oyvsx2.cfd
 1oz0t0me.cfd
 1oz1zkoa.cfd
-1p0xyea.cfd
-1p4f6gd.cfd
 1p6gktlz.cfd
 1pbhbkqpzqtct02.icu
 1pbz8edl.cfd
 1pcw8.cfd
 1pcwn9v5.cfd
 1pdliv.asia
-1pgtt.cfd
 1phbbv.cfd
 1pibmzjg.cfd
 1po212kz.cfd
@@ -2285,7 +2246,6 @@
 1u45wc.cfd
 1u4id4q136.com
 1u55g.cfd
-1u63l82.cfd
 1u6gmsds.cfd
 1u7abr.asia
 1u7b5q.cfd
@@ -2443,11 +2403,9 @@
 1xbet-apl29.cfd
 1xbet-asz36.cfd
 1xbet-aug13.cfd
-1xbet-aum86.cfd
 1xbet-awc42.cfd
 1xbet-axk39.cfd
 1xbet-axp58.cfd
-1xbet-bcg75.cfd
 1xbet-bek87.cfd
 1xbet-bhv52.cfd
 1xbet-bid26.sbs
@@ -2467,7 +2425,6 @@
 1xbet-ccu74.cfd
 1xbet-cgn13.cfd
 1xbet-chk52.cfd
-1xbet-chv12.cfd
 1xbet-cid15.cam
 1xbet-cit97.cfd
 1xbet-ckc28.cfd
@@ -2486,11 +2443,8 @@
 1xbet-dmr29.cfd
 1xbet-dph68.cfd
 1xbet-dpn93.cfd
-1xbet-dql81.cfd
-1xbet-dru48.cfd
 1xbet-dtp57.cfd
 1xbet-duf12.cfd
-1xbet-dug27.cfd
 1xbet-dwd14.cfd
 1xbet-dxx86.cfd
 1xbet-ebv76.cfd
@@ -2523,19 +2477,16 @@
 1xbet-fpp61.cfd
 1xbet-fqu11.cfd
 1xbet-fti65.cfd
-1xbet-fwc68.cfd
 1xbet-fxp48.cfd
 1xbet-fyz69.cfd
 1xbet-fyz89.cfd
 1xbet-fzg22.cfd
 1xbet-gcd66.cfd
 1xbet-gkv49.cfd
-1xbet-gml44.cfd
 1xbet-gmn22.cfd
 1xbet-god83.cfd
 1xbet-gwe53.cfd
 1xbet-gyb12.cfd
-1xbet-gym27.cfd
 1xbet-gzu16.cfd
 1xbet-gzw44.cfd
 1xbet-hde35.cfd
@@ -2551,7 +2502,6 @@
 1xbet-hsw47.cfd
 1xbet-htx76.cfd
 1xbet-hun25.cfd
-1xbet-hvj93.cfd
 1xbet-hvz76.cfd
 1xbet-hxo26.cfd
 1xbet-hzr11.cfd
@@ -2596,12 +2546,10 @@
 1xbet-lkp28.cfd
 1xbet-lmi68.cfd
 1xbet-lne28.cfd
-1xbet-lnl49.cfd
 1xbet-lnn11.cfd
 1xbet-loh18.cfd
 1xbet-lon24.cfd
 1xbet-lqa45.cfd
-1xbet-lqt46.cfd
 1xbet-lul62.cfd
 1xbet-lux12.cfd
 1xbet-lvk89.cfd
@@ -2621,7 +2569,6 @@
 1xbet-msj11.cfd
 1xbet-msm52.cfd
 1xbet-mta96.cfd
-1xbet-muc93.cfd
 1xbet-mvr77.cfd
 1xbet-mwc99.cfd
 1xbet-nae76.cfd
@@ -2632,14 +2579,12 @@
 1xbet-nrd79.cfd
 1xbet-nug21.cfd
 1xbet-nvp85.cfd
-1xbet-nzw48.cfd
 1xbet-och33.cfd
 1xbet-oeq55.cfd
 1xbet-ofb72.cfd
 1xbet-oip68.cfd
 1xbet-ojp35.cfd
 1xbet-omj91.cfd
-1xbet-omx29.cfd
 1xbet-oon66.cfd
 1xbet-oqy19.cfd
 1xbet-oxy57.cfd
@@ -2655,15 +2600,11 @@
 1xbet-psl18.cfd
 1xbet-psl27.cfd
 1xbet-pty51.cfd
-1xbet-pud73.cfd
-1xbet-pvs58.cfd
 1xbet-pye27.cfd
 1xbet-qbf63.cfd
-1xbet-qde69.cfd
 1xbet-qfc93.cfd
 1xbet-qlc53.cfd
 1xbet-qsn47.cfd
-1xbet-qsv53.cfd
 1xbet-qta31.cfd
 1xbet-que67.cfd
 1xbet-quz74.cfd
@@ -2678,7 +2619,6 @@
 1xbet-rvu47.cfd
 1xbet-rzf61.cfd
 1xbet-sec33.cfd
-1xbet-sex32.cfd
 1xbet-sgj23.cfd
 1xbet-sjn92.cfd
 1xbet-sjw42.cfd
@@ -2695,7 +2635,6 @@
 1xbet-tmn94.cfd
 1xbet-tmq54.cfd
 1xbet-tof62.cfd
-1xbet-tqh24.cfd
 1xbet-trh3.cfd
 1xbet-trv86.cfd
 1xbet-twm61.cfd
@@ -2703,13 +2642,11 @@
 1xbet-txz95.cfd
 1xbet-tyu49.cfd
 1xbet-ubci.cfd
-1xbet-ubl38.cfd
 1xbet-uet94.cfd
 1xbet-ugp34.cfd
 1xbet-uid78.top
 1xbet-uon45.cfd
 1xbet-upd85.cfd
-1xbet-utn48.cfd
 1xbet-utr65.cfd
 1xbet-uve78.cfd
 1xbet-uxe73.cfd
@@ -2729,9 +2666,6 @@
 1xbet-vxf73.cfd
 1xbet-vya74.cfd
 1xbet-waw15.cfd
-1xbet-wdw33.cfd
-1xbet-web32.cfd
-1xbet-weh18.cfd
 1xbet-wei27.cfd
 1xbet-wet47.cfd
 1xbet-wii43.cfd
@@ -2761,11 +2695,9 @@
 1xbet-yku92.cfd
 1xbet-yns56.cfd
 1xbet-yqb93.cfd
-1xbet-yqp16.cfd
 1xbet-ywb14.cfd
 1xbet-yxp32.cfd
 1xbet-zdz53.cfd
-1xbet-zgh39.cfd
 1xbet-zhk36.cfd
 1xbet-zid83.cfd
 1xbet-zjn41.cfd
@@ -2807,7 +2739,6 @@
 1ybgwgd.cfd
 1ycl1h.cfd
 1ydlpzhm.cfd
-1yf8bwn.cfd
 1yifnf.cfd
 1yjhpn.cfd
 1yji0.cfd
@@ -2999,7 +2930,6 @@
 212tn.cfd
 212uf.cfd
 212v8.cfd
-212vae0.cfd
 212wa.cfd
 212xr.cfd
 212y4.cfd
@@ -3936,7 +3866,6 @@
 24kbm.cfd
 24n1rgr9.cfd
 24nwjcgg.cfd
-24o770o.cfd
 24pcs2.cfd
 24pj8z.asia
 24pnbo.cfd
@@ -4496,7 +4425,6 @@
 2nncyd.cfd
 2nnpkf.cfd
 2nomra39.cfd
-2np01zl.cfd
 2npy5y.cfd
 2nq73t.cfd
 2nqpid8egk70xnof7m.online
@@ -4608,7 +4536,6 @@
 2sas3k.cfd
 2sb29j.cfd
 2sfpu9xj.cfd
-2sg5mtlria.cfd
 2sjo8beg.cfd
 2skjsk.cfd
 2sklx8oj.cfd
@@ -4750,7 +4677,6 @@
 2ypgt7.asia
 2ytfl79o.cfd
 2ywrks.asia
-2yxrrnp.cfd
 2yymlfua.cfd
 2z1bkf.cfd
 2z2nmwq2.cfd
@@ -4883,7 +4809,6 @@
 3259910.icu
 325nid711opqj44.com
 3262d48df5d75e34.shop
-32644wk.cfd
 3277ty50.cfd
 327mbb7r.cfd
 327o8c6o.cfd
@@ -5245,7 +5170,6 @@
 39c53yr.cfd
 39cd9xub.cfd
 39dbgy8m.cfd
-39div1ud.cfd
 39e8x.cfd
 39flc5o.cfd
 39ivzd.cfd
@@ -5303,7 +5227,6 @@
 3br531.cfd
 3br5s.cfd
 3bv486lv.cfd
-3bvi06g89o.cfd
 3bx93qjf6932urgb83.cfd
 3bzu7s.cfd
 3c1all1v.cfd
@@ -5444,7 +5367,6 @@
 3i8mmx.cfd
 3i9i5.cfd
 3iao5o0sk3.cfd
-3iauod.cfd
 3id2kvk.cn
 3id6b.top
 3id75.cfd
@@ -5550,7 +5472,6 @@
 3n55ohju.cfd
 3n69hb2o.cfd
 3n854p96.cfd
-3nc4yr4.cfd
 3ne70z.cfd
 3netv6.cfd
 3nf9s.cfd
@@ -5591,7 +5512,6 @@
 3p2m5m.cfd
 3p39r5.cfd
 3p5599xk.cfd
-3p68pst.cfd
 3p7urv.cfd
 3p8dkxv.cfd
 3pi37pjy.cfd
@@ -5692,7 +5612,6 @@
 3u2l5l.cfd
 3u40mhvl.cfd
 3u9fko.cfd
-3ucgdjr.cfd
 3ud04.cfd
 3ue5h.cfd
 3ufubtz.cfd
@@ -5812,7 +5731,6 @@
 3yvx5l.cfd
 3yx0tb.cfd
 3yybiag9.cfd
-3yysvf1.cfd
 3yywsi.cfd
 3z0jn.cfd
 3z1ge.cfd
@@ -6269,7 +6187,6 @@
 4bv0l7p1.cfd
 4bv7l.cfd
 4bvh1b.cfd
-4bxapv.cfd
 4by110l.cfd
 4bypew.cfd
 4bz1yf.cfd
@@ -6290,7 +6207,6 @@
 4ctl6.cfd
 4cw9lp.cfd
 4cz48dq.cfd
-4czlfcn.cfd
 4d33y76.cfd
 4d416.cfd
 4d5cuo.cfd
@@ -6313,7 +6229,6 @@
 4dtrlw.cfd
 4dv39myjr2.execute-api.us-east-2.amazonaws.com
 4dx7lid7.lol
-4dxddif.cfd
 4dz1x070.cfd
 4dz46r.cfd
 4dzxgy9u.cfd
@@ -6378,7 +6293,6 @@
 4gtek.cfd
 4gui9.cfd
 4gveg5.cfd
-4gwo3qj.cfd
 4gxkqh9h.cfd
 4h1apmdu.cfd
 4h1lwr.cfd
@@ -6448,8 +6362,6 @@
 4jl8luep.cfd
 4jlzt3.cfd
 4jmeo.cfd
-4jpnmvq.cfd
-4jpxnm1.cfd
 4jqksm.cfd
 4jr9e.cfd
 4jsokhfg.cfd
@@ -6491,7 +6403,6 @@
 4l5jpk.cfd
 4l6uo.cfd
 4l72d.cfd
-4l8mr5e.cfd
 4l9cu.cfd
 4l9xl.cfd
 4lblq.cfd
@@ -6530,7 +6441,6 @@
 4mk93vl.cfd
 4mmpb1.cfd
 4mp6c5ia.cfd
-4mr442l.cfd
 4mu0xb.asia
 4mu9fcg.cfd
 4muv58.cfd
@@ -6613,7 +6523,6 @@
 4pwxir.cfd
 4pxesosz.cfd
 4pym1bfi.cfd
-4q197j5.cfd
 4q1nn.cfd
 4q396629.cfd
 4q3amu.cfd
@@ -6801,7 +6710,6 @@
 4x46mwt.cfd
 4x4tools.cfd
 4x5us6f7.cfd
-4x8yp64.cfd
 4xb69r2a.cfd
 4xbtn.cfd
 4xerrw.cfd
@@ -6850,7 +6758,6 @@
 4z9n5.cfd
 4zba5xay.cfd
 4zbktq.cfd
-4zcl6jv.cfd
 4zdg6i.cfd
 4zejs.cfd
 4zexeq.cfd
@@ -6880,7 +6787,6 @@
 507041.me
 5077ty39.cfd
 50aa2.cfd
-50aqzox.cfd
 50ebq1.cfd
 50fdd5.cfd
 50gk9f.cfd
@@ -6889,7 +6795,6 @@
 50kdo.cfd
 50leve.cfd
 50lz5c.asia
-50p2uto.cfd
 50p5ho.cfd
 50s5hpmy.cfd
 50sdg.cfd
@@ -6898,12 +6803,10 @@
 50u0tu.cfd
 50uax45o.cfd
 50wjga3n.cfd
-50wkl9i.cfd
 50xcmi.cfd
 50yiaj.cfd
 51-heiliao.icu
 51068.icu
-510jm7s.cfd
 513iio.cfd
 51478y.cfd
 516imo.cfd
@@ -6923,7 +6826,6 @@
 51jmlmhj.cfd
 51kml8to.cfd
 51mda.cfd
-51o415b.cfd
 51osc8.cfd
 51papayab.cfd
 51q1i.cfd
@@ -6966,7 +6868,6 @@
 52vutq.cfd
 52w4le.cfd
 52wys2.cfd
-52xhqc.cfd
 52xscd.cfd
 52zo58sd.cfd
 52zzx.cfd
@@ -7113,7 +7014,6 @@
 55t489.cfd
 55tgjh0v.cfd
 55uhgj.cfd
-55v0tii.cfd
 55vhom.cfd
 55win.lt
 55wsdd.cfd
@@ -7264,7 +7164,6 @@
 59qgg.cfd
 59sefz.cfd
 59t27a6k.cfd
-59te4sg.cfd
 59tgo8.cfd
 59tjgr80id.execute-api.us-east-2.amazonaws.com
 59v0d.cfd
@@ -7330,7 +7229,6 @@
 5caerk.cfd
 5cbvh.cfd
 5ccbd6.cfd
-5cdyz.cfd
 5cebv.cfd
 5cew6r.cfd
 5cfenm2wds.cfd
@@ -7390,7 +7288,6 @@
 5ekzn9.asia
 5epwbhqk.cfd
 5eq7lgyt0xc6.cfd
-5ers25q.cfd
 5essavdw.cfd
 5et19lb.cfd
 5euz3jvh.cfd
@@ -7420,7 +7317,6 @@
 5fj4fv.cfd
 5fl61llv.cfd
 5fno5.cfd
-5fntyl0.cfd
 5fooc4o3.cfd
 5fpik.cfd
 5frbolq5.cfd
@@ -7499,7 +7395,6 @@
 5jb1wy.asia
 5jcaf8.cfd
 5jddspucae.cfd
-5je8dfo.cfd
 5jeowglj.cfd
 5jhbgvfcsa.cfd
 5jhe8b.cfd
@@ -7583,7 +7478,6 @@
 5n723c.cfd
 5n7fmr.cfd
 5n848ubv.cfd
-5n89xk4.cfd
 5n8omttq62.execute-api.us-east-1.amazonaws.com
 5nbt2.cfd
 5ndnv0.asia
@@ -7696,7 +7590,6 @@
 5sc5s.cfd
 5sfjez.asia
 5shaheox.cfd
-5si8b.cfd
 5siab7hx.cfd
 5sjid9sj.top
 5sli2f.asia
@@ -7959,14 +7852,12 @@
 64p4z.cfd
 64pola.info
 64r01zsh.cfd
-64r4lbwhzl.cfd
 64rvr.cfd
 64xscz.cfd
 650jbn.cfd
 652wdz.cfd
 6555bd.lat
 655dfrou.cfd
-655quj2.cfd
 65929d.cfd
 65939.me
 65bbtfybtfygum.cfd
@@ -8075,7 +7966,6 @@
 681hag.cfd
 682gpu.cfd
 682ruhw3.cfd
-684gk6v.cfd
 6854nq.asia
 68841vb8.cfd
 689042.cyou
@@ -8551,7 +8441,6 @@
 6uw28.cfd
 6uz9pd.cfd
 6v10rko8fa.cfd
-6v1fe2g.cfd
 6v2avp.cfd
 6vbmuqxx.cfd
 6vcdtg3j.cfd
@@ -8594,7 +8483,6 @@
 6xmr9.cfd
 6xoeje.cfd
 6xpft.cfd
-6xrxauk.cfd
 6xtjjd.cfd
 6xtzca.cfd
 6xvd9b4n.cfd
@@ -8608,7 +8496,6 @@
 6y9jghj.cfd
 6ya73.cfd
 6yb6l.cfd
-6yd67p6.cfd
 6yey16.cfd
 6ygfr7.cfd
 6yiylknqx3i9lopk.cfd
@@ -8634,7 +8521,6 @@
 6zgni.cfd
 6zhnb88o.cfd
 6zkkpqa2.cfd
-6zlslmc.cfd
 6zmjn9v858.cfd
 6zmv5.cfd
 6zo82.cfd
@@ -8685,7 +8571,6 @@
 7184u.cfd
 71850.cfd
 71a160d8153e.icu
-71aolfm19o.cfd
 71ay0t4j.cfd
 71cozb.cfd
 71e0a7.cfd
@@ -8697,7 +8582,6 @@
 71l7j3pr.cfd
 71ob69.cfd
 71pxc.cfd
-71rwx.cfd
 71slc.cfd
 71smen.cfd
 71yz8643.cfd
@@ -8851,7 +8735,6 @@
 76sf2n.cfd
 76sx8rac.cfd
 76vli2.cfd
-76wbjgf.cfd
 76xsad.cfd
 770lx6.cfd
 771ygz.cfd
@@ -9169,7 +9052,6 @@
 7chd9p.cfd
 7chw4b.cfd
 7cjpk066.cfd
-7cjy9zd.cfd
 7cjyk0.cfd
 7ck777.lat
 7comqhx.cfd
@@ -9271,7 +9153,6 @@
 7gt1w.cfd
 7gt3m.cfd
 7gtqci.cfd
-7guhktk.cfd
 7gvra2an3f.execute-api.us-east-1.amazonaws.com
 7gx28q.asia
 7gx2j.cfd
@@ -9284,7 +9165,6 @@
 7hecq2pg.cfd
 7heg3ehp.cfd
 7hien5.cfd
-7hilstd.cfd
 7hmycx.cfd
 7hqwu2ef.cfd
 7hr7c.cfd
@@ -9311,7 +9191,6 @@
 7igmqeru.cfd
 7igyfrvu.cfd
 7ilggx1g.cfd
-7ilnv1m.cfd
 7imeka86j9.cfd
 7intizqi.cfd
 7ioaw.cfd
@@ -9378,7 +9257,6 @@
 7ksnvo.cfd
 7kwwknr.cfd
 7kxpem.cfd
-7kxyjj4.cfd
 7kz27s.cfd
 7l0xgu.cfd
 7l4qp1.cfd
@@ -9432,7 +9310,6 @@
 7ngucxbt.cfd
 7nh7ec.cfd
 7niynp4o.cfd
-7nj6c5d.cfd
 7nmvc5mm.cfd
 7ns8ayh7.cfd
 7nu0p5dt.cfd
@@ -9448,7 +9325,6 @@
 7o5rpqd.cfd
 7o5sl.cfd
 7oawpgq8.cfd
-7obnp5a.cfd
 7od5u.cfd
 7od95c.cfd
 7ofw1r5m.cfd
@@ -9535,7 +9411,6 @@
 7r9xy.cfd
 7re7lpvk.cfd
 7reel.lat
-7repor.cfd
 7reyg2.cfd
 7rid4ak.cn
 7rn5dn.cfd
@@ -9642,7 +9517,6 @@
 7vqmen.cfd
 7vwrp8st.cfd
 7w0w8.cfd
-7w3yi3w.cfd
 7w58pn9m.cfd
 7w5o1s.cfd
 7w6djvzv.cfd
@@ -9660,7 +9534,6 @@
 7x27ol.cfd
 7x31pk.cfd
 7x4yl.cfd
-7x6bcuo.cfd
 7x6ejk.cfd
 7x7s3r.cfd
 7x9s3.cfd
@@ -9759,7 +9632,6 @@
 8126dc.cfd
 812yda0n.cfd
 8134kbe8.cfd
-8138w3n.cfd
 813jid.cfd
 817x1.cfd
 8180com.cfd
@@ -9802,7 +9674,6 @@
 82s0b.cfd
 82sip.cfd
 82wvkynkzi.execute-api.us-east-2.amazonaws.com
-82z4c1q.cfd
 82z8yey4zt.cfd
 82zfsj.cfd
 83155b.icu
@@ -9927,7 +9798,6 @@
 86xn23.cfd
 86zol9.cfd
 870bzk4417.cfd
-871ejzj.cfd
 874fe5.cfd
 874zu0.cfd
 875rt3od.cfd
@@ -10040,7 +9910,6 @@
 88th.lat
 88totoh.cfd
 88vipbeth.cfd
-88vv.cfd
 88vy34.cfd
 88x9h4vb.cfd
 88yj3lmt.cfd
@@ -10139,7 +10008,6 @@
 8atelu.cfd
 8atqfblw.cfd
 8awcjw.asia
-8axckt.cfd
 8ay62.cfd
 8b0az2.asia
 8b0dnj.cfd
@@ -10163,7 +10031,6 @@
 8bpydfro.cfd
 8bqjro.cfd
 8bt0u0.cfd
-8c0s8m1.cfd
 8c0wv.cfd
 8c2v7c.cfd
 8c6lcz.cfd
@@ -10262,7 +10129,6 @@
 8gas5ic.cfd
 8gdlv.cfd
 8gdqm9.cfd
-8gfhufbe5t.cfd
 8gfl4a.cfd
 8gharnam.cfd
 8gjupd16.cfd
@@ -10459,7 +10325,6 @@
 8niwv.cfd
 8nobvf.cfd
 8nprp2.cfd
-8nrmqpf.cfd
 8nrqyl0e.cfd
 8nsk1p.cfd
 8nsune47.cfd
@@ -10626,7 +10491,6 @@
 8uws91n1.cfd
 8uwtd08c.cfd
 8v2br.cfd
-8v5au1q.cfd
 8v86bbsc.cfd
 8v9lqykb.cfd
 8vbs.lat
@@ -10752,9 +10616,7 @@
 90jali.lat
 90lnvtx5.cfd
 90qjznz9.cfd
-90ro77x.cfd
 90twud02.cfd
-90wc5mu.cfd
 90z49zlvrm7sjtp.icu
 90zby7qpa4.cfd
 911bl.icu
@@ -10893,7 +10755,6 @@
 95y58.cfd
 95z1m.cfd
 95zdqx.asia
-95zl7ao.cfd
 9605rg.cfd
 96377ty.cfd
 964f3.cfd
@@ -11191,7 +11052,6 @@
 99dianwan.com
 99e6vso2.cfd
 99fsra.asia
-99furygem.icu
 99g07w9.cfd
 99gvsdaf.cfd
 99hk9brh.cfd
@@ -11302,7 +11162,6 @@
 9d8hlx.cfd
 9d8l6k.cfd
 9d9pp.cfd
-9dbj53k.cfd
 9dcfac.cfd
 9dcjr.cfd
 9dh84.cfd
@@ -11350,7 +11209,6 @@
 9fkeo.cfd
 9fluv9.asia
 9fnpic.cfd
-9foqx7w.cfd
 9fruqxoxvh.execute-api.us-east-1.amazonaws.com
 9fsn3ona.cfd
 9ftie1b3b0.execute-api.us-east-1.amazonaws.com
@@ -11428,7 +11286,6 @@
 9ilt78.cfd
 9inu1z.cfd
 9ir59i37.cfd
-9itf162.cfd
 9iwa3dg0.cfd
 9ixi7q.cfd
 9ixsgl2o.cfd
@@ -11471,7 +11328,6 @@
 9kav8l8t.cfd
 9kdi2z2s.cfd
 9ke3vk.cfd
-9kehqvi.cfd
 9kezypz1.cfd
 9kjeog.cfd
 9kmw3.cfd
@@ -11563,7 +11419,6 @@
 9nx6r3.cfd
 9nxak.cfd
 9o0jfq.cfd
-9o0o381.cfd
 9o3ka.cfd
 9o3r7l.cfd
 9o4ed.cfd
@@ -11572,7 +11427,6 @@
 9o7v1osj.cfd
 9o8bc852.cfd
 9o9ce.cfd
-9oa7ol6.cfd
 9oaqfh.cfd
 9obmskswr1.execute-api.us-east-1.amazonaws.com
 9oc4uh7g.cfd
@@ -11580,7 +11434,6 @@
 9od9qf.cfd
 9odijiy9.cfd
 9oe40n.cfd
-9oerpns.cfd
 9of6zf.cfd
 9ojep5.cfd
 9om250y2.cfd
@@ -11621,11 +11474,9 @@
 9porqd.cfd
 9pqz1.cfd
 9prayzwh.cfd
-9prcmcw.cfd
 9pufx.cfd
 9pwyt.cfd
 9px0lf76.cfd
-9pxmrns.cfd
 9pyh.com
 9q1cu3.cfd
 9q74jjx.cfd
@@ -11696,7 +11547,6 @@
 9syad5.asia
 9t0wpmsk.cfd
 9t4w6vay.cfd
-9t6su1s.cfd
 9t6xkwdbvj.execute-api.us-east-1.amazonaws.com
 9t9kbj.cfd
 9t9rh4.cfd
@@ -11858,7 +11708,6 @@
 9zf3n.cfd
 9zf942.cfd
 9zfvk4.cfd
-9zg31x28.cfd
 9zhdwb.cfd
 9zhhl.cfd
 9ziens.cfd
@@ -12008,7 +11857,6 @@ a012vid6.top
 a01544.cfd
 a0194319.net
 a0194881.icu
-a01m2.cfd
 a0214912042.top
 a0219402.top
 a02391948884-kv920.top
@@ -12074,7 +11922,6 @@ a1f5cfri.cfd
 a1fdj.cfd
 a1hkpq.cfd
 a1jdcg6u.cfd
-a1n5phr.cfd
 a1nwumc.cfd
 a1o1harcaharca.top
 a1qe6f.cfd
@@ -12207,7 +12054,6 @@ a4294014923.net
 a43181019.top
 a44444.lat
 a466zmq.cfd
-a46gf7t.cfd
 a4710182.top
 a47sh.cfd
 a4810249142-kv028.top
@@ -12280,7 +12126,6 @@ a66utvd.cfd
 a69kaoqr.cfd
 a6bozw.asia
 a6e0rr.cfd
-a6fg4xi.cfd
 a6fmffjnd2.cfd
 a6g97643.cfd
 a6jvvy.cfd
@@ -12320,7 +12165,6 @@ a7777id2.com
 a7788.lat
 a7a6780a.cfd
 a7aalw7p.cfd
-a7avie0.cfd
 a7d3ci.cfd
 a7dsmadf5b-dot-mmanalytics2.appspot.com
 a7ecgzed.cfd
@@ -12387,7 +12231,6 @@ a8plhxlk.cfd
 a8rt606i.cfd
 a8ufjz.cfd
 a8uoo.cfd
-a8vhnut.cfd
 a8wqpy7l.cfd
 a8x9w6yv.cfd
 a8z5v.cfd
@@ -12460,7 +12303,6 @@ a9te5e.cfd
 a9uc4.cfd
 a9wl5f7i.cfd
 a9wxfangka.lol
-a9xiztv.cfd
 a9yatq.cfd
 aa-y.co
 aa0001.cfd
@@ -12628,7 +12470,6 @@ abmxrvqt.ink
 abmxtrqv.ink
 abnhaggl.cfd
 abnt.ink
-aboapi.cfd
 aboda.icu
 abpginx.cfd
 abpk.ink
@@ -12843,7 +12684,6 @@ acservicosco.cfd
 acsrtz.buzz
 acsvcouier.biz
 acsvcouier.cfd
-act3piw.cfd
 actapa-actari.cfd
 acthwle.cfd
 actid87.fr
@@ -13022,7 +12862,6 @@ aduoej.icu
 adustin.cfd
 advanco.top
 adven.cfd
-advent-calendar-firelight.icu
 advent-calendar-firelightfi.icu
 advent-calendar-flare.icu
 advent-event-firelighfi.icu
@@ -13225,7 +13064,6 @@ afpreparacao.cfd
 afq0ddp.cfd
 afq8ioa.cfd
 afqg5fr.cfd
-afqjohb.cfd
 afr1r43m.cfd
 afr62p.cfd
 africannudes.cfd
@@ -13473,7 +13311,6 @@ aibotbonus.cfd
 aibotextra.cfd
 aibotfuncaz.icu
 aibpost.com
-aibuvm5.cfd
 aic8p.cfd
 aicclaude.icu
 aicg.icu
@@ -13501,15 +13338,12 @@ aid4korea.co.kr
 aid999.cn
 aid9p.click
 aidasmotr.icu
-aidesefangzaixian.cfd
 aidianying.cfd
 aidjzz.cfd
 aidjzzqgc.cfd
 aidm.icu
-aiduanjuzenmezhizuo.cfd
 aiei4e.cfd
 aiepoiibk42-4.info
-aietck7.cfd
 aif5z.cfd
 aifa66com.cfd
 aify.icu
@@ -13745,7 +13579,6 @@ alarmanlage-koblenz.de
 alasehirescortrehberi.cfd
 alasepasiaugos.info
 alb0e9.cfd
-alb7765.icu
 albaoffice.pt
 alcala.com.co
 alccq3pm.cfd
@@ -13756,10 +13589,8 @@ aldehma.cfd
 aldenmere.org
 alderbrookclass.cfd
 alderbrookpress.cfd
-alderbyte.cfd
 aldergrove.icu
 alderwharf.cfd
-alderwickstudio.cfd
 aldi-1350-euro.online
 ale9u.cfd
 alert-account-esl.cfd
@@ -13770,7 +13601,6 @@ alertanes.com
 alerts-account-esl.cfd
 alerts-online-esl-org.cfd
 alesteshariajo.cam
-alexanderhollowell.cfd
 alexandra.lat
 alexdlxury.shop
 alexgid0815.site
@@ -13841,7 +13671,6 @@ allcapitalinc.net
 allcapitalinc.site
 allcapitalinc.vip
 allegis-group.org
-allegrolokalnie-oferty.cfd
 alliawqo.org
 allksex.cfd
 alllib.cfd
@@ -13892,7 +13721,6 @@ alservicosco.cfd
 alt-verlfying.cfd
 alt12-12.cfd
 altadefinizione.cfd
-altas2027.cfd
 altereas.com
 alterver.top
 altid6z9.sbs
@@ -13958,7 +13786,6 @@ amazonvip.cfd
 amazonvip.sbs
 amber-orbit-prism-deyn.pro
 amberbrooksove.icu
-ambercreekridge.cfd
 amberfolio.cfd
 amberfoundryworks.cfd
 ambergrove.icu
@@ -13966,10 +13793,7 @@ amberheath.cfd
 amberkite.cfd
 amberley.lat
 amberlightd.top
-amberlightphotos.cfd
-ambermarketjournal.cfd
 ambermarsh.cfd
-ambermerecreative.cfd
 ambermetric.cfd
 amberpath.cfd
 amberroutezm.info
@@ -14079,7 +13903,6 @@ amplerrbizimm.icu
 amplerrrcasicim.icu
 ampliavaliaduria.cfd
 ampligiris.icu
-amplixitytracker.cfd
 ampmrking-11-2.icu
 ampmuseumbola.com
 ampplerinizburadaaa.icu
@@ -14330,7 +14153,6 @@ aoh43.cfd
 aohvsb.icu
 aoi7zvp.cfd
 aoir83.cfd
-aoizn3a.cfd
 aok3vf7c6q.cfd
 aokm52.cfd
 aolongjhj.com
@@ -14459,7 +14281,6 @@ apiiiapkapklink.icu
 apiin.cfd
 apilicom-dh1.cfd
 apilicom-xxl1.cfd
-apimacrofastbeam.cfd
 apini.cfd
 apini.icu
 apink.cfd
@@ -14629,7 +14450,6 @@ apribojimai.info
 apribojimas.info
 aprikos.icu
 aprillierilinemaxlma.store
-apronandapple.cfd
 aprotokl.ink
 aprtkl.cfd
 apservicosco.cfd
@@ -15108,7 +14928,6 @@ artevisions.com
 artevniea.com
 artevnieo.com
 artewea.com
-arthurpenrose.cfd
 artiacjoma.com
 articatoocia.com
 artiealt.com
@@ -15222,7 +15041,6 @@ as3i7h3q.cfd
 as3srmza.cfd
 as4xh.cfd
 as8kjnbs0g.execute-api.us-east-2.amazonaws.com
-as90vyq.cfd
 as9200492747-kv029.com
 as920492021342.top
 as92301549.top
@@ -15367,8 +15185,6 @@ ashelby81.cfd
 ashelby95.cfd
 ashenstonevanguard.shop
 ashfieldworldwideou.com
-ashfordpedals.cfd
-ashgroveinteriors.cfd
 ashgrovelane.cfd
 ashleyscandidatewelcome.cfd
 ashleysjoincall.cfd
@@ -15383,7 +15199,6 @@ ashrail.cfd
 ashvckm7.cfd
 ashveranda.cfd
 ashwickobserver.cfd
-ashwoodhollow.cfd
 ashwoodledger.cfd
 asia200com.cfd
 asia200id.cfd
@@ -15550,7 +15365,6 @@ atlinks.shop
 atlrea.com
 atlyginimas.shop
 atm38.cfd
-atmff5e.cfd
 atna85.cfd
 atnaujinimas.icu
 atnaujinimasseb.com
@@ -15599,7 +15413,6 @@ atzuzux.cfd
 atzynrr.cfd
 au-spirit7777.cfd
 au-vrf-223-order.sbs
-au53ppw.cfd
 au59v5.cfd
 au7zrmas.cfd
 au89t.cfd
@@ -15638,10 +15451,8 @@ augupranesimai.info
 auguprotokolai.tech
 auguprotokolams.info
 augustoavestruz.cfd
-auh0gmh.cfd
 auilxod.cfd
 aukcja-183646211.cfd
-aukcja-4362795.cfd
 aukcja-5382538.cfd
 aukcja-562834512.cfd
 aukcja-56341295.cfd
@@ -15763,7 +15574,6 @@ auxpmxpq.cfd
 auy7qhd.cfd
 auz2k.cfd
 av-slstemaunipark.info
-av14k2d.cfd
 av21wvpl.cfd
 av36up6jfi.execute-api.us-east-1.amazonaws.com
 av44t.cfd
@@ -16279,7 +16089,6 @@ b4v436.cfd
 b4z63z1h.cfd
 b4zwzh.cfd
 b50m4x.asia
-b50vutn.cfd
 b51fml47.cfd
 b54tm.cfd
 b56284.icu
@@ -16299,9 +16108,7 @@ b5jx32.cfd
 b5k8uoh6.cfd
 b5p5j50g.cfd
 b5pxww.cfd
-b5qrows.cfd
 b5r88.cfd
-b5ss742.cfd
 b5stty.cfd
 b5tjfe1.cfd
 b5wpu6.asia
@@ -16331,7 +16138,6 @@ b6p4y10.cfd
 b6q4q0jc.cfd
 b6r4i.cfd
 b6rsu9se.cfd
-b6t7ssl.cfd
 b6yjif.cfd
 b6ynm6nu.cfd
 b6yre6.cfd
@@ -16344,13 +16150,11 @@ b75748.cfd
 b75asg1.cfd
 b77777.lat
 b77rc2zx.cfd
-b7aalzt.cfd
 b7b7.lat
 b7cpi81p.cfd
 b7du1.cfd
 b7ej3p9w.cfd
 b7fui.cfd
-b7jdxz8.cfd
 b7lhh.cfd
 b7lic6o11ap8plb.icu
 b7lyw.cfd
@@ -16462,10 +16266,7 @@ bacharach.cfd
 backcourtreview.cfd
 backendgrid8.sbs
 backnnarcetsmart.lat
-backofficenotes.cfd
 backpack-tradehub.net
-backroadletters.cfd
-backroadmotors.cfd
 backupingeneering.com
 bacshad.icu
 badaii.cfd
@@ -16474,7 +16275,6 @@ badak178id1.com
 badaka.cfd
 badakl.cfd
 badbet.lat
-badjeen.cfd
 badu88.lat
 badujen.icu
 bae99.lat
@@ -16704,7 +16504,6 @@ baoan007.icu
 baochilizhi.com
 baoclouds.cfd
 baodcq9g.cfd
-baofei6.cfd
 baohao6.cfd
 baoma-yun.cfd
 baomu.cfd
@@ -16724,7 +16523,6 @@ barbosaretorica.cfd
 barbosic009.cfd
 bardyaz.cfd
 barev.icu
-barkandbasket.cfd
 barrelbackwater.icu
 bartinescortbulusma.cfd
 bartinescortlarburada.cfd
@@ -16748,12 +16546,10 @@ baseroomhub.com
 basewallet.co.com
 basgnwt.lat
 basicneed.cfd
-basilandboard.cfd
 basilbillboard.icu
 basiskeleescortsitem.cfd
 baskaran.cfd
 basketriser.com
-basketrybench.cfd
 baskilescortsitem.cfd
 baskino.lat
 basortulu.cfd
@@ -16774,7 +16570,6 @@ bata123rtpnih.cfd
 batak5did.cfd
 bataktotoh.cfd
 batatotoh.cfd
-bateogames.cfd
 batiks.icu
 batjil.lat
 batmanelitescortlar.cfd
@@ -17073,7 +16868,6 @@ bd767.lat
 bd7778.lat
 bd777a.lat
 bd7bn.cfd
-bd7nu52.cfd
 bd84m.cfd
 bd8mpf.cfd
 bd987.lat
@@ -17184,11 +16978,9 @@ beaconscopevane.icu
 beagle-alligator-fpgr.squarespace.com
 beak8b.cfd
 beamse.cfd
-beanandbrewbook.cfd
 beaniebakes.icu
 beardybears.co.uk
 beatcovid19now.org
-beatricefenwick.cfd
 beatrix.lat
 beauty-academy-vm.online
 beautyficsjoper.top
@@ -17238,7 +17030,6 @@ beiduiyoumentengailedongmanjubaid2.org.cn
 beiduiyoumentengailedongmanjubaid3.org.cn
 beiduiyoumentengailedongmanjubaid4.org.cn
 beiduiyoumentengailedongmanjubaid5.org.cn
-beiji.icu
 beisaite.cfd
 beiyinshangyanwendejinglingmanhua.cfd
 beiyinshangyanwenjinglingmanhua.cfd
@@ -17271,7 +17062,6 @@ bellarovento.cfd
 bellavernica.cfd
 bellavilnius.com
 bellflnaclan.sbs
-bellfordjournal.cfd
 belligerentimpex.info
 bellweatherjnternational.com
 bellwetherworkroom.cfd
@@ -17296,20 +17086,17 @@ bemaris.cfd
 bemihiqi.icu
 bemuvel.cfd
 benchmark-estimating.com
-benchsidebuilds.cfd
 bencsikandi.cfd
 benedictwrenham.cfd
 beneficiosonline.online
 benefitsar-tg.com
 benelou.cfd
-benficabistro.cfd
 benficalux.shop
 benhumaidgroup.cam
 benimamplerimsize.icu
 benimveseninamplerin.icu
 benitarka.cfd
 benitorinoceronte.cfd
-benjaminashcombe.cfd
 bennengdianyingyuanban.cfd
 bentoc.cfd
 bentotogelh.cfd
@@ -17398,9 +17185,7 @@ betanoonlinebitcoincasino.icu
 betanoplaywin.lat
 betanoplayzone.lat
 betasus-girm.icu
-betasusgirisin.icu
 betasusgirisiv.icu
-betasusgiriss.icu
 betasusgiristr.info
 betawinslot.com
 betayalpha.info
@@ -17687,7 +17472,6 @@ bid8k82jihznfs2i6o3nye0v7axyp.quest
 bid926ae.top
 bidangtotoh.cfd
 bido7.cfd
-bidwing.cfd
 bidyrx7.cfd
 bierbaum.lat
 bifedqs5u1.execute-api.us-east-1.amazonaws.com
@@ -17805,7 +17589,6 @@ biodhdoz.cfd
 biogovernance-props.cfd
 biohe.cfd
 biolandaritma-tr.cam
-biophiliapartnership.icu
 biosciences.cfd
 biovally-vn.site
 bip999.lat
@@ -17813,7 +17596,6 @@ bipeujz.cfd
 bipzh2jz.cfd
 bir8iz.cfd
 birchcurrent.cfd
-birchfieldtech.cfd
 birchfoundry.cfd
 birchmerepress.cfd
 birchquay.cfd
@@ -17824,7 +17606,6 @@ birecikelitescortlar.cfd
 birkenstockshopeu.com
 birmtexq.cfd
 biryougame.icu
-bisaria.icu
 biscuitrouge.top
 bisens.cc
 bismilescortbayanlar.cfd
@@ -17864,7 +17645,6 @@ biv2kwp.cfd
 bivaalkacorr.cfd
 bivabisu.icu
 bivlyqo.cfd
-bivmlg.cfd
 biwin.cfd
 bixzy5.cfd
 biyasik.icu
@@ -17915,7 +17695,6 @@ bjpwzrkl.cloud
 bjpwzrkn.cloud
 bjqza.ink
 bjrihmqh.cfd
-bjrij0.cfd
 bjrn6u.cfd
 bjsh7c.cfd
 bjsqtw3v.cfd
@@ -17964,7 +17743,6 @@ bkbk33.lat
 bkc3anm.cfd
 bkca6w.cfd
 bkckgb60a9.cfd
-bkdrfxz.cfd
 bkeep95v.cfd
 bkffr.cfd
 bkh5gpg.cfd
@@ -18015,7 +17793,6 @@ bl92zq1b.cfd
 bl9h3a2b.cfd
 black-stash.com
 black-stash.org
-blackboardandbeyond.cfd
 blackearthbotanicals.com
 blackearthbotanicals.info
 blackjackpro.cfd
@@ -18290,7 +18067,6 @@ boatitraderl.shop
 bob48g69.cfd
 bobas.cfd
 bobasloth.cfd
-bobbinandbow.cfd
 bobcometal.icu
 bobo888.lat
 bobokinukupkop.cfd
@@ -18347,7 +18123,6 @@ bongdaluu.icu
 bongdawap.icu
 bongkartotoh.cfd
 bonia.cfd
-bonnetandbolt.cfd
 bontzt.com
 bonus22.casino
 bonus44.casino
@@ -18387,7 +18162,6 @@ bookairbnb.site
 bookairbnb.tech
 bookairbnb.work
 bookaquickcall.cfd
-bookbinderynotes.cfd
 bookcareer.cfd
 bookding-detlsfrondes.com
 bookedcallshq.lat
@@ -18657,7 +18431,6 @@ bqjwa.xin
 bqk1g.cfd
 bqlqt5zt.cfd
 bqm7b1.cfd
-bqn0x0t.cfd
 bqn53lkd.cfd
 bqohlyd3.cfd
 bqoombc8.cfd
@@ -18694,9 +18467,7 @@ br6hk.cfd
 br6kfqsb.cfd
 bra1n.cfd
 brabm.online
-brackenhallmedia.cfd
 brackenharvest.cfd
-brackenjourneys.cfd
 brackenplane.cfd
 brackenquarry.cfd
 brackenquay.cfd
@@ -18755,7 +18526,6 @@ brents-test-9911.cfd
 bresgvvm.digital
 breviders.cfd
 brew-reef.lat
-brewersnotebook.cfd
 brez-skrb.cfd
 brezskrb.xyz
 brezskrbi.cfd
@@ -18776,7 +18546,6 @@ brightfern.icu
 brightglen.cfd
 brighthavenly.cfd
 brightidea24xw.com
-brightlittlemoments.cfd
 brightmeadowzm.com
 brightnesthub.lat
 brightpathcokvj.com
@@ -18833,7 +18602,6 @@ bronzeplover-glassharbor.cfd
 bronzewolfty.pro
 brookcedar.cfd
 brookdell.cfd
-brookmerebulletin.cfd
 brookstoneworks.cfd
 brookstudy.cfd
 brookvault.cfd
@@ -18843,7 +18611,6 @@ browin88id.cfd
 browin88id1.com
 browniebellhop.icu
 browseid.codes
-browserandbeyond.cfd
 browsomate.cfd
 brq2l3rkic.execute-api.us-east-1.amazonaws.com
 brqka.cyou
@@ -18930,7 +18697,6 @@ bt0a3.cfd
 bt1207ld.icu
 bt13las.cfd
 bt25.life
-bt2ncd5.cfd
 bt31br.cfd
 bt5bqle7.cfd
 bt688.lat
@@ -19138,7 +18904,6 @@ butlna.info
 butterfloway.info
 butternutbuoy.icu
 butterscotch.icu
-buttonboxdiary.cfd
 buurih69.cfd
 buwitim.icu
 buwxfangka.lol
@@ -19147,7 +18912,6 @@ buxn37gt.cfd
 buxnif.icu
 buxoland.com
 buxomax.com
-buxuk7z.cfd
 buy-novv.cyou
 buy-now.you
 buybe.cfd
@@ -19311,7 +19075,6 @@ bxrdd96.cfd
 bxrko.cyou
 bxrla.cyou
 bxrpi.ink
-bxsfbdi.cfd
 bxtqzrw.cfd
 bxtvzkr.cfd
 bxtzvy.cfd
@@ -19351,7 +19114,6 @@ bybid9casinoau.com
 bybiym.icu
 byceneima.online
 bydzt615.cfd
-bygclouds.cfd
 bygrrs.cfd
 bygx0q.cfd
 byh51d84.cfd
@@ -19575,7 +19337,6 @@ c3r9jj.cfd
 c3sfc.lat
 c3u5o8k50g.execute-api.us-east-1.amazonaws.com
 c3wew.cfd
-c3wj2l0.cfd
 c3xgh8.cfd
 c3xlj1dm.cfd
 c404xg.cfd
@@ -19595,7 +19356,6 @@ c4erw2.cfd
 c4hw10.cfd
 c4jac.cfd
 c4kktb4m.cfd
-c4m4s08.cfd
 c4m59waw.cfd
 c4o16a.cfd
 c4o9t6.cfd
@@ -19692,7 +19452,6 @@ c7v6md.asia
 c7zg9.cfd
 c80yr4cy.cfd
 c812sezo.cfd
-c828f7sqiv.cfd
 c83kg7.cfd
 c880.lat
 c8an9r.cfd
@@ -19809,9 +19568,7 @@ caldoriavonli.info
 caldrivora.com
 calendar-event-firelightfi.icu
 calendar-event-flare.icu
-calendar-flare.icu
 calendar-flarenetwork.icu
-calendris.cfd
 calescortdunyasi.cfd
 calgarydrycleaner.com
 callandvideocall.cfd
@@ -19829,7 +19586,6 @@ calou.cfd
 calou.icu
 calqtwtz.cfd
 calven.cfd
-calvermere.cfd
 calvestoria.pro
 calvisius.cfd
 calvora.cfd
@@ -19843,7 +19599,6 @@ camelivipescortlar.cfd
 camellolibro.cfd
 cameloareia.cfd
 camer.cfd
-cameraside.cfd
 cameronhistrionico.win
 camilaavion.cfd
 camilla.lat
@@ -19854,7 +19609,6 @@ campaignid24422615412.info
 campaignid24422615412.sbs
 campaignid24427936745.sbs
 campaignid24439793693.sbs
-campolavandas.cfd
 camprodantest.cfd
 camrating.cfd
 camtocamchat.cfd
@@ -19945,8 +19699,6 @@ canyonfolio.cfd
 canyonheath.cfd
 canyonlattice.cfd
 canyonstrand.cfd
-cao31rz.cfd
-caodabi.cfd
 caohanwen.cfd
 caoliu8.icu
 caomeidaddy.icu
@@ -20082,7 +19834,6 @@ cashback-padre.fun
 cashbackhotel-refounds2026.com
 cashbackpadre.gg
 cashcrestmere.cfd
-cashewcrossbow.icu
 cashfortune.online
 cashhapp.live
 cashspin.best
@@ -20535,7 +20286,6 @@ casser.icu
 cassibombomamp.icu
 cassiboom1.icu
 cassn.cfd
-castandcurrent.cfd
 castlepolicepy.sbs
 castletoninternationallimited.com
 castnote.cfd
@@ -20707,7 +20457,6 @@ ccw65x57.cfd
 ccwqous.cfd
 ccxkcqe.cfd
 ccxtrqmv.ink
-ccz3yya.cfd
 ccz9bmr.cfd
 cd0mdsph.cfd
 cd0r6r6d71.cfd
@@ -20741,7 +20490,6 @@ cdssx.com
 cdvjid1.cyou
 cdwk7mxps4.execute-api.us-east-2.amazonaws.com
 cdxmcia.cfd
-ce0vjjg.cfd
 ce1029402945.top
 ce201492104-kv020.top
 ce222.lat
@@ -20781,7 +20529,6 @@ cedarstonebay.cfd
 cedarstrand.cfd
 cedarvalley.icu
 cedarwillowpath.cfd
-cedlq0i.cfd
 cedra.click
 cee6q6.cfd
 ceee7i.cfd
@@ -20905,7 +20652,6 @@ cffvlwws.cfd
 cfgdocwrj.cfd
 cfhybrid4-1796317392.com
 cfid1.com
-cfifngpa.cfd
 cfjmtdi.cfd
 cflowcheckid8876.com
 cfnhkqe.cfd
@@ -20948,13 +20694,11 @@ cgs-mn.lat
 cgtnecf.cfd
 cguiyg.asia
 cgvy4.cfd
-cgw-chigua.icu
 cgw.icu
 cgwbhjo.cfd
 cgx2xoh.cfd
 cgxd2kg6.cfd
 cgxlibye.cfd
-cgxyfft.cfd
 cgy2gf6x.cfd
 ch-id242289178.cfd
 ch-id242289178.click
@@ -20970,7 +20714,6 @@ chabtcusdtcash.icu
 chacalanrowon.tk
 chacasg.digital
 chaffeyvoid0.club
-chainandcadence.cfd
 chainlink-votes-dates.cfd
 chainpulsehub.cfd
 chaluy-88.info
@@ -21030,7 +20773,6 @@ chaopengmianfeizaixianguankan.cfd
 chapman-23.icu
 chaqusishiwufenzhong.cfd
 charitableworkspace.icu
-charlesbracken.cfd
 charlesmitchell1afics.icu
 charliepizzas.com
 charloebbiogy.icu
@@ -21110,19 +20852,15 @@ chengpinrenshipinyongbushoufei.cfd
 chengpinrenshipinyongbushoufei1.cfd
 chengquangaoqingbaidu.cfd
 chengquanguankangaoqingzaixianwanzhengmeijuyingyong.xyz
-chengrenban.cfd
 chengrenduanjuzaixian.cfd
 chengrenguo.cfd
 chengrenjiujiujiujiu.cfd
 chengrenmianfeikan.cfd
-chengrenmianfeipptwangzhan.cfd
 chengrenmianfeizaixian.cfd
 chengrenshibahuangguoaiju.cfd
 chengrenwuye.cfd
 chengrenyese.cfd
-chengrenyijipian.cfd
 chengrenzaixianmianfei.cfd
-chengrenzaixianwangzhan.cfd
 chengshudeshuimitao.cfd
 chenmdo.com
 chenmoyun.icu
@@ -21157,7 +20895,6 @@ chiguawang.cfd
 chikgamee.xyz
 child-mong.icu
 childcarewaitlist.com
-childhoodnotebook.cfd
 chilefletes.cl
 chimerafeeder.cfd
 chimewindowparade.cfd
@@ -21170,7 +20907,6 @@ chinesepussy.cfd
 chinesetits.cfd
 chinookrise.cfd
 chip18.info
-chiselcorner.cfd
 chiyue.icu
 chj3xjo.cfd
 chk5ls.cfd
@@ -21186,7 +20922,6 @@ chooseacalltime.cfd
 chooseameeting.cfd
 chopiklab.info
 chorba.cfd
-chordandcoffee.cfd
 choudean.org
 chp6ke.cfd
 chpwntl.cfd
@@ -21235,7 +20970,6 @@ ciaoitaliapizzeria.cz
 ciaxfqc.cfd
 cib1sgyf.cfd
 ciberpsicologia.lat
-cibywp.cfd
 cicc8526.cfd
 cicc8526.icu
 cicekdagiescortbayanlar.cfd
@@ -21303,7 +21037,6 @@ cineprestigee.cfd
 cinevood.icu
 ciningyongpin.icu
 cinkykww.cfd
-cinnamonledger.cfd
 cinselperhiz.cfd
 cions.cfd
 cip5rsu.cfd
@@ -21487,7 +21220,6 @@ clamberrooftop.icu
 clanker.cfd
 clantion.cfd
 claootge.com
-clarahenshaw.cfd
 clarencecoscos.cfd
 clarencevalleyplumbing.com
 clarianinc.com
@@ -21497,7 +21229,6 @@ clarkconstrucction.com
 clashs.icu
 clasicslotsonline.cfd
 classe2027.com
-classroomcompass.cfd
 classycourse.cfd
 claudes.icu
 claudevideo.icu
@@ -21582,7 +21313,6 @@ cllck-to-verlfy.com
 cllegrnge.com
 clm02.icu
 clo12loj.cfd
-clockworkcorner.cfd
 clocl.cfd
 clocl5.cfd
 clocl9.cfd
@@ -21626,8 +21356,6 @@ cloute.icu
 cloutly-invite.com
 cloverbankdesign.cfd
 clovermontain.cfd
-cloverpetcare.cfd
-cloverplot.cfd
 cloverquartz.cfd
 cloverridge.cfd
 clovervale.cfd
@@ -21644,7 +21372,6 @@ clrvw.one
 clt-parking.cfd
 club4dh.cfd
 clubedoautomovel.site
-clubhousenotes.cfd
 clubnika-casino-eyw.buzz
 clubnika-jqj38.cfd
 clubq8.id
@@ -21653,7 +21380,6 @@ clug956s.cfd
 clujl.cloud
 clulfma.cfd
 cluslayer.cfd
-clutchandcraft.cfd
 clvii2lk.cfd
 clvpxq.cloud
 clwmez.cloud
@@ -21668,7 +21394,6 @@ clzmwpe.cfd
 cm2preni.cfd
 cm2pw.cfd
 cm5ef.cfd
-cm7k506.cfd
 cm9ns3.cfd
 cmbnxg.icu
 cmboh2d0.cfd
@@ -21681,7 +21406,6 @@ cmid53x9.top
 cmj5ibbl.cfd
 cmjg2j.cfd
 cml.lat
-cmnsp.cfd
 cmp5pgdc.cfd
 cmpro.cfd
 cmptapd.cfd
@@ -21767,15 +21491,12 @@ coastalandbeachrowing.com
 coastalbloomq.cfd
 coastalembersq.cfd
 coastalmistq.cfd
-coastalpedaller.cfd
-coastlinestories.cfd
 coatxa.buzz
 cobacobaserver.icu
 cobaltpeach.cfd
 cobaltpulsep.icu
 cobaltshadedump.info
 cobaltvision.icu
-cobblestonecommunity.cfd
 cobnegocios.cfd
 cobomo.cfd
 cobra4dh.cfd
@@ -21833,24 +21554,16 @@ coinvestiii.cfd
 coinvesttelecom.cfd
 coinwin.skin
 coisaacerta.cfd
-coisadigna.cfd
-coisadireta.cfd
-coisadura.cfd
 coisafaturou.cfd
 coisafeliz.cfd
-coisafiel.cfd
 coisafirma.cfd
 coisafirmeza.cfd
 coisaganha.cfd
 coisahost.cfd
 coisalealdade.cfd
-coisalegal.cfd
 coisalivre.cfd
 coisamarca2.cfd
-coisanobre.cfd
 coisapremiada.cfd
-coisaprox.cfd
-coisapura.cfd
 coisasempreza2.cfd
 coisaserena.cfd
 coisaserviu.cfd
@@ -21952,7 +21665,6 @@ comiitetdfrrb.ink
 comiitetrbdfr.ink
 comiitetrdfr.ink
 comijin.icu
-comingood.icu
 commbank.qpon
 commbank24.online
 commbiz.online
@@ -21974,7 +21686,6 @@ comparemovies.info
 compassionliquid.shop
 compasssummit.cfd
 compassvine.top
-compenares-brazil.icu
 comperativeaaaca.com
 competency-assessment.cfd
 competency.cfd
@@ -22150,7 +21861,6 @@ consignadoi.cfd
 consist-quirky.icu
 conspaet.hair
 conspaet.skin
-constantgrasscon.icu
 constellationshq.cfd
 construapp.cfd
 construir.win
@@ -22183,7 +21893,6 @@ convertnow.info
 convertramp.info
 cooberpedytogether.com
 cookies-proposals.icu
-cookwithedith.cfd
 cooltbilisimow.cfd
 coopacita.com
 coopatjac.com
@@ -22234,7 +21943,6 @@ copperalder.cfd
 copperatlas.cfd
 copperbridge.cfd
 coppercedar.cfd
-copperkettleclub.cfd
 copperlodestar.info
 coppernode.icu
 copperplatecraft.cfd
@@ -22245,7 +21953,6 @@ coq5l6.cfd
 coralbrook.cfd
 coralframe.cfd
 coralglade.cfd
-corallane.cfd
 coralledger.cfd
 coraloliveappledaisymangoindexnylon.cfd
 coralreefdump.info
@@ -22263,7 +21970,6 @@ corelogicate.cfd
 corestatics.icu
 corevaluevmkr.pro
 corevia-tech.cfd
-corianderclock.icu
 corinere.icu
 corlen.cfd
 corlu-escort.cfd
@@ -22304,11 +22010,9 @@ cossh-vites-rev.icu
 costcartrewards.com
 costco-promo.icu
 costcos.cfd
-cosypawnotes.cfd
 cot4ora.cfd
 cotageplastic.com
 coteauxdulizon.com
-cottagerooms.cfd
 cottis.cfd
 cou3f.cfd
 coudnq0c.cfd
@@ -22363,7 +22067,6 @@ cozymadrid2026.net
 cp1iwj.cfd
 cp30xn.cfd
 cp4dn.cfd
-cp5did9.cfd
 cp5mhg9r.cfd
 cp5yh11.cfd
 cpc888.lat
@@ -22388,9 +22091,7 @@ cpmfix.icu
 cpmte.cyou
 cpn5wkyrjo0boid9cqsfqa0.com
 cpnvjfah.cfd
-cpoewvi.cfd
 cpogmv.buzz
-cpol95k.cfd
 cpouiss.cfd
 cpqka.cyou
 cpqke.xin
@@ -22507,11 +22208,9 @@ cqzxptn.cyou
 cqzye.cloud
 cqzyle.cloud
 cr1y5dww.cfd
-cr2pebb.cfd
 cr44.lat
 cr9fqv.cfd
 cr9l1s.cfd
-craftwithcelia.cfd
 craisp.cfd
 cramanda.lat
 cramer-stuben.de
@@ -22546,7 +22245,6 @@ crekex.lat
 crenshawlegal.com
 crenxulovqitem.info
 creolink.top
-crescentpattern.icu
 crestarenditanza.cfd
 crestcairn.cfd
 crestcloudweva.icu
@@ -22585,9 +22283,7 @@ crk5t.cfd
 crm-axioqleads.cfd
 crm-centrbronid302.icu
 crm-storedid34929.icu
-crm198b.cfd
 crmcabinet-id102.icu
-crmfkpsp.cfd
 crmfspwzrk.cfd
 crmfssp.cfd
 crmjaykisanagrinetwork.com
@@ -22622,7 +22318,6 @@ cru63ik.cfd
 crualevran.icu
 cruellse.cfd
 cruirir7.cfd
-crumbandkettle.cfd
 crumbl-cookie-box.us
 crushlucid37698215agency.party
 cruvgkt.cfd
@@ -22840,7 +22535,6 @@ cubukescortmerkezi.cfd
 cucalor.cfd
 cuckoldchat.cfd
 cuckoldchatroom.cfd
-cuckoosincafes.icu
 cucolan.cfd
 cueewqu.cfd
 cuervm.digital
@@ -22854,7 +22548,6 @@ cugocuw.icu
 cuguris.cfd
 cuh1pdw.cfd
 cuhugan.icu
-cuidaviva.cfd
 cuimun.com
 cuinfo.icu
 cuj4anj.cfd
@@ -22880,7 +22573,6 @@ cuq2jfc.cfd
 cuqnxnlw.cfd
 cur6qtt.cfd
 curcnsm.info
-curiouspencil.cfd
 curkovanms.lat
 curkovansm.lat
 curkovmns.lat
@@ -23186,7 +22878,6 @@ cybermoney.cfd
 cyberpolicja.eu
 cyberpsychology.lat
 cyberpsychsex.lat
-cyclepathjournal.cfd
 cyct55.cfd
 cyg9v2ge.cfd
 cygqy7.cfd
@@ -23303,7 +22994,6 @@ d-express.cc
 d-express.top
 d-privatiepakaiipojumi.info
 d-vml.it
-d00mjfs.cfd
 d01mlv.cfd
 d02xwe.cfd
 d03bt.cfd
@@ -23316,7 +23006,6 @@ d0999.lat
 d0apjm.cfd
 d0dkbu.cfd
 d0gim.cfd
-d0hdvlf.cfd
 d0ltlm4.cfd
 d0lxh.cfd
 d0o4ylwx.cfd
@@ -23350,7 +23039,6 @@ d1fcvk.cfd
 d1hhi.cfd
 d1lk38.cfd
 d1lzsc.cfd
-d1mznns.cfd
 d1n8z9et.cfd
 d1ng9.cfd
 d1pbfjqw.cfd
@@ -23372,7 +23060,6 @@ d2d4ykq687.execute-api.us-east-1.amazonaws.com
 d2dm0683.cfd
 d2dzek.asia
 d2ehs.cfd
-d2gs1nv.cfd
 d2h6fj7e.cfd
 d2hm3l.lat
 d2j5jadd.cfd
@@ -23463,11 +23150,9 @@ d65018.cfd
 d65r1d.cfd
 d662l1q3.cfd
 d66yxp.cfd
-d685sf7.cfd
 d69182.icu
 d6a9z7yg.cfd
 d6f0xs.asia
-d6g3ab3.cfd
 d6h6xl1a.cfd
 d6ihy4wx5l.cfd
 d6lc3t.cfd
@@ -23561,14 +23246,12 @@ dabujevu.icu
 dabulux.cfd
 dabw3a.asia
 dacatex.cfd
-dachiduxiaoshuo.cfd
 dadadoner.asia
 daddy-gdd99.cfd
 daddy-geq19.cfd
 daddy-jan74.cfd
 daddy-lpo51.cfd
 daddy-lqk43.cfd
-daddy-sma38.cfd
 daddy-vfu75.cfd
 daddy-vjm22.cfd
 daddy-yid85.sbs
@@ -23647,7 +23330,6 @@ damimi.lat
 dan777com.cfd
 dan777id.cfd
 dana777id.cfd
-danaimeinv.cfd
 danatotoid1.com
 dandeliondrompil.cfd
 dandelionsnorvell.cfd
@@ -23789,7 +23471,6 @@ dawnstudy.cfd
 dax89.com
 dax96.net
 daxiangjiao.cfd
-daxiongmama.cfd
 daxvori.cfd
 day777com.cfd
 day777id.cfd
@@ -23831,7 +23512,6 @@ dbk333.lat
 dbniupi.sbs
 dbo0p5rk.cfd
 dbokrx.icu
-dbor55.cfd
 dbouwbf.cfd
 dbqamn.icu
 dbr8l.cfd
@@ -23909,7 +23589,6 @@ dczub1fu.cfd
 dd-2026-iv.lat
 dd-23-12.lat
 dd1111.lat
-dd165ob.cfd
 dd2222.lat
 dd2hmmud.cfd
 dd3z1i.cfd
@@ -24007,7 +23686,6 @@ de666.lat
 de92uf.cfd
 de9ncc0s.cfd
 de9uuq1x.cfd
-dea5qyi.cfd
 deafkidzvscovid19.com
 deal-center.online
 dealcrestlark.cfd
@@ -24063,7 +23741,6 @@ defilepolicijskihsnaga.site
 deflsaver-votes.cfd
 defneescortdunyasi.cfd
 deforle.lat
-deglvfn.cfd
 degtugose.icu
 degtugose1.icu
 deismas.xyz
@@ -24246,7 +23923,6 @@ detoxer.info
 deurukpi.cfd
 deutschersexchat.cfd
 deutz-diagnose.de
-devarchivesystems.cfd
 devator.cfd
 devautoscript.cfd
 devbizmax.link
@@ -24363,7 +24039,6 @@ dfu4ifl.cfd
 dfub0.cfd
 dfupqgrv.cfd
 dfvwan.icu
-dfwzxdc.icu
 dfxn3f.cfd
 dfxqtrmk.ink
 dfy112.cfd
@@ -24602,15 +24277,11 @@ dianyinggaoyajianyu.cfd
 dianyinghonglajiaohdmianfeiguankanwanzhengban.xyz
 dianyinghuangdaonvfanren.xyz
 dianyingkl.cfd
-dianyinglinshifuqi.cfd
-dianyingmamadepengyou.cfd
 dianyingmianfei.cfd
 dianyingmianfeikan.cfd
-dianyingpingguo.cfd
 dianyingtangweizaixianguankan.cfd
 dianyingteshujiaoyiyuanban.xyz
 dianyingtuijian.cfd
-dianyingwang.cfd
 dianyingwang1.cfd
 dianyingwurenqubaidubaike.cfd
 dianyingwurenqubaidubaike2.cfd
@@ -24671,7 +24342,6 @@ digitos.icu
 digkt859f94.com
 digne-valenure.cfd
 digorescortrandevu.cfd
-digwithdaisy.cfd
 dih6dp3y.cfd
 dihaquru.icu
 dihevupc.cfd
@@ -24876,7 +24546,6 @@ dizipal2901.icu
 dizipalorjinalgiris.icu
 dizlscm.cfd
 dizzl2u3.cfd
-dj0ojyn.cfd
 dj33.lat
 dj3bhkjx.cfd
 dj5hoz.cfd
@@ -24896,7 +24565,6 @@ djgnkhygkboj.cfd
 djing.cfd
 djjyl112.cfd
 djkf6rwe.cfd
-djlyp17.cfd
 djns6.cfd
 djoicor.icu
 djprzwql.cyou
@@ -24972,7 +24640,6 @@ dlonqdbd.cfd
 dlp0jhc.cfd
 dlp1wxl.cfd
 dlp8zqxv.cfd
-dlpkkb0.cfd
 dlsaster-nc-hmf.info
 dlt6k.cfd
 dlufdjghdfgdfg.icu
@@ -24994,7 +24661,6 @@ dmfirst46.info
 dmfjrdz.cfd
 dmfo21.cfd
 dmh0its.cfd
-dmk4tqn.cfd
 dmlgroup.me
 dmlhhpx0.cfd
 dmllrid2.top
@@ -25128,7 +24794,6 @@ dolantogelcom.cfd
 dolar138id.cfd
 dolcett.top
 dollar789-game.info
-dollhousejournal.cfd
 dolphinsindenim.icu
 doltsmart.xyz
 dom88.icu
@@ -25200,7 +24865,6 @@ dorctor.com
 dorean.info
 doreenalbano.icu
 dorlivahubs.shop
-dorothyalderwick.cfd
 dorric.cfd
 dorsentia.pro
 dortatrj3.com
@@ -25229,7 +24893,6 @@ doveleap.site
 doveledger.cfd
 dovepark.top
 dovestudy.cfd
-dovewick.cfd
 doviprod.com
 dovonmaxi.store
 download-server.icu
@@ -25326,7 +24989,6 @@ dpdrecruit.xyz
 dpdvpaet.cfd
 dpdvpaet.sbs
 dpdzs.cfd
-dpgsptkzdpg.cfd
 dph9mue.cfd
 dpi674.cfd
 dpkzhve.cfd
@@ -25360,14 +25022,12 @@ dpxxai.cfd
 dpxzhe.cfd
 dpxzhve.cfd
 dpxzke.cfd
-dpzaqkd.cfd
 dpzle.cfd
 dpzle.cloud
 dq0dxdbx.cfd
 dq0tl.cfd
 dq22us.cfd
 dq36ersq.cfd
-dq66zh.cfd
 dq82ayss.cfd
 dq8stz.cfd
 dq9e0m.cfd
@@ -25517,7 +25177,6 @@ dravosn.cfd
 draxenor.icu
 drbanacu-luminita.ro
 dream.press
-dreamcloud.icu
 dreamdatehub.lat
 dreameventcar.info
 dreamhomejourney.info
@@ -25548,14 +25207,12 @@ driftmaple.cfd
 driftmatrix.cfd
 driftmetric.cfd
 driftmole.icu
-drillanddowel.cfd
 drimoralia.info
 drimwgt.cfd
 dripping.life
 drivenol.cfd
 drivepolicyhub.site
 drivers.lat
-drivewaydiary.cfd
 drjc3f75.cfd
 drk6xjp.cfd
 drmxqtw.cyou
@@ -25567,7 +25224,6 @@ drompilomuffin.cfd
 dropfile.cfd
 dropx.digital
 droutoir.com
-drowsydinghy.icu
 droxe.help
 drplqwrz.cyou
 drplqznw.cyou
@@ -25592,7 +25248,6 @@ drqznptw.cloud
 drqznwtl.cloud
 drstellanet.com
 drsw6i.cfd
-drtfgyuh.cfd
 drughub-darknet.lat
 drughub-market.cfd
 druid7.com
@@ -25654,7 +25309,6 @@ dsw3val.cfd
 dsw5xv.cfd
 dswetsac.lat
 dswktjg.cfd
-dsxdjr0.cfd
 dsxq9km1.cfd
 dsxys.icu
 dszi4s7jjh.execute-api.us-east-2.amazonaws.com
@@ -25703,7 +25357,6 @@ du0fi.cfd
 du0ghdh5.cfd
 du33ema6.cfd
 du8d0fqr.cfd
-du9rubd.cfd
 du9xki6b.cfd
 dua3xlo.cfd
 dualeotruyen.icu
@@ -25813,7 +25466,6 @@ dvavn5.cfd
 dvb4vkc.cfd
 dvddsx.cc
 dvfaqvmd.cfd
-dvg1f5gf4m.cfd
 dvhpatr.cyou
 dvi1fdd.cfd
 dvid85jbp7.my.id
@@ -25960,7 +25612,6 @@ dyzrmsw.cfd
 dz-covid19.com
 dz1ljx.cfd
 dz2mgb.cfd
-dz382ye.cfd
 dz57939f.cfd
 dz67jr.cfd
 dz6kvz.cfd
@@ -25971,7 +25622,6 @@ dzbmgxv.cfd
 dzcfdvgj.cfd
 dzcxgrpoup.cfd
 dzd9kz4i.cfd
-dzdyspzxgk.cfd
 dzftrsb.cfd
 dzghjo.asia
 dzi-s-jid6m.com
@@ -26150,7 +25800,6 @@ e0myi5my5p71f8h.icu
 e0pc4rjh.cfd
 e0sa4az.cfd
 e0sbi4.cfd
-e0u4r12.cfd
 e0u5a.cfd
 e0ui6dboqb.cfd
 e0vgjx.cfd
@@ -26293,7 +25942,6 @@ e5usni2g.cfd
 e5uth7xs.cfd
 e5ve8408.cfd
 e5vgp02m.cfd
-e5vuwc.cfd
 e5xyzjr6.cfd
 e61038.icu
 e61u9u.cfd
@@ -26314,7 +25962,6 @@ e6elxe.cfd
 e6flrk2k.cfd
 e6hjr9.cfd
 e6jds2sa.cfd
-e6jrouo.cfd
 e6k2wvad.cfd
 e6ko4jlb.cfd
 e6m6pxh5.cfd
@@ -26401,7 +26048,6 @@ e9fow.cfd
 e9hwv4n.cfd
 e9ig5pdp.cfd
 e9ippf.cfd
-e9iq931c.cfd
 e9kmz0e.cfd
 e9ksu0k5.cfd
 e9ky3mzc.cfd
@@ -26458,7 +26104,6 @@ eacyepark.top
 eacyspark.cfd
 eacyspark.sbs
 eacyspark.top
-ead1foh.cfd
 eadreses.com
 eadresevestule.info
 eafzyx.click
@@ -26475,7 +26120,6 @@ ealer.cfd
 ealzzhs.cyou
 eamhid2021.eu
 eandtv.com
-eanywx.cfd
 eaocshow.com
 eaoepark.cfd
 eaoepark.sbs
@@ -27058,7 +26702,6 @@ eisenewlhone.cfd
 eisenra-flux.info
 eismai-vp.info
 eismaiit.sbs
-eismailt.cfd
 eismairh.ink
 eismaschine-mit-kompressor.info
 eismo-bauda-e0.ph
@@ -27229,10 +26872,8 @@ elmadaggercekescortlar.cfd
 elmaliescortrandevu.cfd
 elmavo.site
 elmavon.cfd
-elmbridgeobserver.cfd
 elmetis.com
 elmframe.cfd
-elmsteadeditions.cfd
 elmundalis.info
 elmundeq.pro
 elmundery.pro
@@ -27243,7 +26884,6 @@ elmundois.pro
 elmundoly.top
 elmundora.top
 elmundoty.info
-elmwoodridge.cfd
 elnet.info
 elnetv.info
 elnfo-bauda.today
@@ -27270,7 +26910,6 @@ elr8u.cfd
 elregitra.org
 elri25d5.cfd
 elric.cfd
-elsewherejournal.cfd
 elsnoy8c.cfd
 elsodrak.click
 eltai.cfd
@@ -27278,12 +26917,9 @@ eltas.cfd
 eltmntdn.icu
 elu3nrb.cfd
 eluosibanwuzetian1.cfd
-eluosidianying.cfd
 eluosimamadianying.cfd
-eluosimamazaixian.cfd
 eluosimeinv.cfd
 eluosimod.cfd
-eluosiyijipian.cfd
 elv1htuj.cfd
 elvntt.info
 elvongranik.info
@@ -27448,7 +27084,6 @@ ensi97.cfd
 ensummora.com
 enter-argus.digital
 enter-pverif-code.info
-enterpriseletters.cfd
 entertainnent.cfd
 entertainnent.icu
 entgrtainnent.icu
@@ -27822,7 +27457,6 @@ eqzkcn4h.cfd
 eqzplxn.cloud
 er36jgscx4.execute-api.us-east-1.amazonaws.com
 er3ldqyq.cfd
-er4rgzt.cfd
 er5bt6s6.cfd
 er7t9msp.cfd
 er9awo25.cfd
@@ -27835,7 +27469,6 @@ ercacpak.cfd
 ercacpak.sbs
 ercacpak.skin
 ercisescorthatti.cfd
-erciyuannvluotixiuxiutupian.cfd
 erdczx.qpon
 erdekescortdunyasi.cfd
 erdemliescortrehberi.cfd
@@ -27843,7 +27476,6 @@ erdenesantjournal.icu
 erdenesantpanel.icu
 ere4b7.cfd
 erebe.cfd
-erefuga.icu
 eregitra-lt.info
 eregitra.com
 eregitra.info
@@ -27887,7 +27519,6 @@ ern0hqq.cfd
 ern7kbsd.cfd
 ernet.info
 erogov.lol
-erokm81.cfd
 eropoint.icu
 eroticfilms.cfd
 eroticfilmsko.cfd
@@ -27915,7 +27546,6 @@ ertsepol.com
 ertxuql.cfd
 eru9m9jn.cfd
 erugher1.cfd
-erumkj0.cfd
 erur30t.cfd
 erw6zd.cfd
 erw8kid.cfd
@@ -27926,10 +27556,8 @@ erwxfangka.lol
 erx2rnl.cfd
 erxifudeshanliang.cfd
 erxijiatingrouluandunjiandanzuofa.cfd
-erxixiaoshuo.cfd
 erythromycin.cfd
 erzfqneq.cfd
-erzideqizi.cfd
 erzincanelitescortlar.cfd
 erzincanescortmankenler.cfd
 erzincanescortsitem.cfd
@@ -28716,7 +28344,6 @@ ezequielcarancho.cfd
 ezgameforwinners.com
 ezh9oj.cfd
 ezhg03ic.cfd
-ezhhi3.cfd
 ezhwff9ybr.cfd
 ezid68.cn
 ezineescortmerkezi.cfd
@@ -28817,7 +28444,6 @@ f2xm4.cfd
 f2y8cz.cfd
 f2y93p.cfd
 f3003e.cfd
-f30abqb.cfd
 f31286.cfd
 f31cs.cfd
 f32com.cfd
@@ -28918,7 +28544,6 @@ f6dtsh.cfd
 f6fyjfg9.cfd
 f6gd4ody.cfd
 f6hp9t.cfd
-f6jq5u3.cfd
 f6ld5r.cfd
 f6lx95.cfd
 f6njrl.cfd
@@ -28978,7 +28603,6 @@ f8iow.cfd
 f8jjxkid6n.com
 f8kqnm6e.cfd
 f8l5g1g8.cfd
-f8orgbq.cfd
 f8rr4ppn.cfd
 f8wxfangka.lol
 f8xac9vs.cfd
@@ -29005,7 +28629,6 @@ f9q5plb6.cfd
 f9r86h7m.cfd
 f9uo7elc.cfd
 f9z66hnq.cfd
-fa2ckjf.cfd
 fa5dqkdv.cfd
 fa7df9v78x.cfd
 fa98im.asia
@@ -29056,11 +28679,9 @@ faguokongcheng4fabangaoqingxianshangguankanshipin.xyz
 faguokongcheng4fabanmantianxingzaixianzaixianbofang.xyz
 faguokongchengsimantianxing.cfd
 faguokongjie2.cfd
-faguokongjielunli.cfd
 faguokongjiewanzhengban.cfd
 faguolunli.cfd
 faguolunlidianying.cfd
-faguolunlipian.cfd
 fahkes.info
 fahorro.cc
 faircrown3.com
@@ -29137,7 +28758,6 @@ fast-greenn.com
 fast-link.cfd
 fast-market.cfd
 fast-selling.click
-fast-sky.cfd
 fastactinggel.com
 fastbrokersolutions.net
 fastcandid8.com
@@ -29236,7 +28856,6 @@ fc7iao.cfd
 fc7x9.cfd
 fc888id.cfd
 fc8xai5b.cfd
-fc92581473yeg.icu
 fcauj1.cfd
 fcbvvbn.buzz
 fccorminboeuf.ch
@@ -29363,7 +28982,6 @@ feggjp4t.cfd
 feh38z.cfd
 fehiomy.cfd
 fehtnuq1.cfd
-feibofang.cfd
 feid2026xinkuantupianjijiage.com.cn
 feihu.icu
 feikdt30ovzx60ert6-kzh5.com
@@ -29381,7 +28999,6 @@ felahiyeescortilanlari.cfd
 felcxxiop.click
 felnkzcu.cfd
 felqano.cfd
-feltandfibre.cfd
 feltsmart.xyz
 fen3cit6.cfd
 fen7tay.cfd
@@ -29392,9 +29009,7 @@ fengchedongmanpmenhu.cfd
 fengduk.icu
 fengkuangdeyijiarenxiaoshuo.xyz
 fengmandejimu.cfd
-fengmandejimu2lilunpian.cfd
 fengmannvrenxingmengjiao.cfd
-fengmanshaofu.cfd
 fengmuyidaoliujibaiduzaixianguankan.cfd
 fengyuling2.cfd
 fenhaikuangqu.cfd
@@ -29404,7 +29019,6 @@ fenix-casino.cfd
 fenixart.cfd
 fenixcasino-guide.cfd
 fenlora.cfd
-fenseyinghua.cfd
 feorb4.asia
 fep1xj.cfd
 feponex.cfd
@@ -29414,9 +29028,7 @@ feqzdli.cfd
 fer9hh.cfd
 feritec.cfd
 ferizliescortkadinlar.cfd
-fermentfieldnotes.cfd
 fern-kindle-willow-stioum.icu
-fernandfurrow.cfd
 fernbrookpartners.cfd
 ferndellia.cfd
 fernfieldpress.cfd
@@ -29428,7 +29040,6 @@ fernstudy.cfd
 fernvale.icu
 fernvalley.cfd
 fernviewvane.icu
-fernwaytravel.cfd
 fernwickworks.cfd
 ferryhometextiles.cfd
 fervazelo.cfd
@@ -29459,7 +29070,6 @@ fews1.cfd
 fews4e.cfd
 fex1lf.cfd
 fezowin.com
-fezzumo.icu
 ff2t6.cfd
 ff333.lat
 ff3ctp.cfd
@@ -29506,7 +29116,6 @@ ffz6hkr.cfd
 ffzkp.xin
 ffzleql.cfd
 fg1fid9.com.cn
-fg1kx3s.cfd
 fg2jooa4.cfd
 fg3vuvvg.cfd
 fg44p.cfd
@@ -29532,7 +29141,6 @@ fgkwvc.lat
 fglyq3d7.cfd
 fgm.lat
 fgm2ub1c.cfd
-fgmkb85.cfd
 fgn8jqb.cfd
 fgnqsb.icu
 fgnxfl.asia
@@ -29603,7 +29211,6 @@ ficfocus.cfd
 ficgi0.cfd
 fichedigitali.buzz
 fickle.cfd
-ficoumais.cfd
 fid0h.top
 fid0vhg8.top
 fid1p5awcm.cc
@@ -29771,44 +29378,34 @@ firefox-stats.icu
 firelight-advent-event.icu
 firelight-finance.org
 firelightfi-advent-event.icu
-firelightfinance-advent.icu
 firelightfinance.lat
 firelightportal.icu
 firmaavante.cfd
 firmablu.cfd
 firmacentral.cfd
-firmachave.cfd
 firmacliente.cfd
 firmacoisa.cfd
 firmaconsulta.cfd
 firmacoop.cfd
 firmacores.cfd
 firmadimona.cfd
-firmadireta.cfd
 firmadns.cfd
 firmaecoa.cfd
 firmaemprega.cfd
-firmaexata.cfd
 firmafeliz.cfd
-firmafiel.cfd
 firmafina.cfd
 firmaganha.cfd
 firmagesta.cfd
-firmagrata.cfd
 firmahost.cfd
 firmaideal.cfd
-firmamaior.cfd
 firmamater.cfd
-firmamerito.cfd
 firmamesa.cfd
 firmamira.cfd
 firmamulta.cfd
 firmanucleo.cfd
 firmaobra.cfd
 firmaouro.cfd
-firmapacto.cfd
 firmapais.cfd
-firmaprata.cfd
 firmapresta.cfd
 firmaprimo.cfd
 firmaprodat.com
@@ -29826,7 +29423,6 @@ firmavencedora.cfd
 firmavenda.cfd
 firmavendendo.cfd
 firmavera.cfd
-firmaverde.cfd
 firmavias.cfd
 firmavias2.cfd
 firmavip.cfd
@@ -29859,15 +29455,12 @@ fitim.org
 fitnote.icu
 fiv7yrn.cfd
 five88-app.ink
-fiveasidejournal.cfd
 fiwb4v.cfd
 fixbet-adrestr.icu
 fixbet-girisitr.icu
 fixbetampguncel.icu
-fixbetgiris.cfd
 fixbetmobil2027.icu
 fixbetyonlendirmeamp.icu
-fixcheck1797012500.icu
 fiyiviya.icu
 fj0kabet.cfd
 fj4hdcrr.cfd
@@ -30029,13 +29622,11 @@ floorvane.cfd
 florarunagroup.icu
 flordansandansd.lat
 florencechukwuonye.com
-florestaazuis.cfd
 florheladera.cfd
 floriamagna.cfd
 florian-kling.info
 florida369.xyz
 floripa.info
-flotnyx.cfd
 flowdeskwork.icu
 floweringstid89078.co
 flowersortpuzzleb.net
@@ -30051,7 +29642,6 @@ flr3516.cfd
 flsm47k5.cfd
 fltou01r.cfd
 fltshow.vip
-fluddng.cfd
 fluid24.pl
 fluid36.bond
 fluitekruid11.nl
@@ -30083,7 +29673,6 @@ fmbwgu.buzz
 fmc4aeu.cfd
 fmc611.cfd
 fmcbwd74.cfd
-fmdjm2llpzxgk.cfd
 fmi-suportd-ld.click
 fmid3654.sbs
 fmjv8.cfd
@@ -30146,7 +29735,6 @@ fnldepp.com
 fnljypx.cfd
 fnlparking.com
 fnm1123fnm.lat
-fnmbp39.cfd
 fnmeafl.com
 fnmohhh.cfd
 fnnz6-id7sh-ckcftt.cyou
@@ -30225,7 +29813,6 @@ fontijlv.cfd
 foo1h.cfd
 foot2026.lat
 football-greatclips.com
-footbridgeguide.cfd
 foothublive.cfd
 fop56z.cfd
 for-to-co.nl
@@ -30304,7 +29891,6 @@ foursomesko.cfd
 fousbxor.cfd
 fovh828a.cfd
 fovuyuhu.icu
-foxglovehollow.cfd
 foxits.cc
 foxobituary.today
 foxplay.cfd
@@ -30402,7 +29988,6 @@ fr00jc.cfd
 fr40zazg9c.execute-api.us-east-1.amazonaws.com
 fr52ti.cfd
 fr5j6pl1.cfd
-fr62eqb.cfd
 fr6367.asia
 fr8e6s.cfd
 fr999.lat
@@ -30441,7 +30026,6 @@ frankfurt-logistik.de
 franklinapartments.com.au
 frasiaugurionline.it
 frdeiuygk.cfd
-frederickhazelby.cfd
 fredexo.shop
 free-tower-rush.com
 freeadultsexchatsites.cfd
@@ -30464,9 +30048,6 @@ freeship.cfd
 freestylblil.com
 freevideochatwithwomen.cfd
 freevz.com
-freewheelfieldnotes.cfd
-freexfm69xomels.cfd
-freexingfengmanhdxingoumei.cfd
 frehazrd.icu
 frembed.cfd
 fremstore.icu
@@ -30504,17 +30085,11 @@ frolicking-choux-fbffe9.netlify.app
 fromdigital.net
 fromgrid2.tattoo
 frondeskadmin.com
-frontf.cfd
-frontf1.cfd
-frontf2.cfd
-frontf3.cfd
-frontf5.cfd
 frontf6.cfd
 frontiertraders.digital
 frostcompact.com
 frostcompact.org
 frostconect.com
-frostgate.icu
 frostix-eat.com
 frostix-lt.com
 frostpeak-maplewyn.cfd
@@ -30628,7 +30203,6 @@ ft1yc1.cfd
 ft3zzn.cfd
 ft4jib.cfd
 ft6pid7.cn
-ft8d6k9.cfd
 ft8r8gd1vk.execute-api.us-east-1.amazonaws.com
 ft97xawa.cfd
 ft9999.lat
@@ -30645,7 +30219,6 @@ ftifrat.com
 ftj5fs.cfd
 ftju3qj5.cfd
 ftl3fxk.cfd
-ftlhw8m.cfd
 ftmja5.cfd
 ftmjd7y7.cfd
 ftmkw.cc
@@ -30749,12 +30322,9 @@ funovdq92fhjcqacseuxpcgc.cfd
 funstreams.cfd
 funtimezone1.lat
 funtrition.lat
-funvgaoh.cfd
 fupudro.cfd
 fuqiertoutoukanjingdianshuji.cfd
 fuqindeziwei.cfd
-fuqishenghuodapianqu.cfd
-fuqishenghuopian.cfd
 fuqixingshenghuo.cfd
 fur-mark.org
 fureuro.cam
@@ -30887,7 +30457,6 @@ fx1k4i2c.cfd
 fx38hs.cfd
 fx415.cfd
 fx54s6ew.cfd
-fx5sgnv.cfd
 fx8e4vbr.cfd
 fx8tu9qt.cfd
 fxaladdins.digital
@@ -31058,7 +30627,6 @@ g08sq.cfd
 g0dk33.cfd
 g0eny.cfd
 g0ewv.cfd
-g0gr9.cfd
 g0h1zq9t.cfd
 g0ibs3.cfd
 g0kxu7.cfd
@@ -31290,7 +30858,6 @@ g8pbjp.icu
 g8qrt.cfd
 g8rdhtq5.cfd
 g8u0h5t2d8.execute-api.us-east-1.amazonaws.com
-g8wlgou.cfd
 g8xirj.cfd
 g8y73n5y.cfd
 g90ch498.cfd
@@ -31326,7 +30893,6 @@ ga36mxj0.cfd
 ga49kt.cfd
 ga5spv.cfd
 ga66km.cfd
-ga7vvs9.cfd
 ga84py4.cfd
 ga9hrnn2.cfd
 ga9lt7.cfd
@@ -31342,7 +30908,6 @@ gacor22.lat
 gacor77id.cfd
 gacormaxcom.cfd
 gacormaxid.cfd
-gacormusangwinrtp.cfd
 gacorslot138kita.lat
 gacorslot138putar.lat
 gad4esj.cfd
@@ -31396,7 +30961,6 @@ gallowayinternationalsdnbhd.com
 galp1zue.cfd
 galsharjournal.icu
 galsharpanel.icu
-galumphastern.icu
 galven.cfd
 gam16.cfd
 gam5opb.cfd
@@ -31435,19 +30999,14 @@ ganwtmss.lat
 gao-binn.cfd
 gaojibang.com
 gaojiruanjian.cfd
-gaolarouwen.cfd
-gaoqingmamianfei.cfd
-gaoqingyingshidaquan.cfd
 gaoqingzaixianguankanmianfei.cfd
 gaoyajianyu3lunli.cfd
 gaoyajianyumeiju.cfd
-gaoyajianyuzaixiankan.cfd
 gaoyayujianwanzhengban.cfd
 gapakis.com
 gapkerve.cfd
 gapuris.cfd
 gapuvepo.icu
-garageatnumber9.cfd
 garagemautomotiva.site
 garagemdigital.top
 garantesure.icu
@@ -31562,7 +31121,6 @@ gbmvtrxq.club
 gbmx.lat
 gbmxrvqt.ink
 gbmxvptq.ink
-gbn8hzvh.cfd
 gbnawu.top
 gbnlw84.cfd
 gboh8un1.cfd
@@ -31595,27 +31153,21 @@ gcazxsp.cfd
 gccgovernance.com
 gccr8l.cfd
 gccrzhyztt.cfd
-gccrzxsp.cfd
 gcd23szx.cfd
 gcd8n.cfd
 gcdaxj302.icu
 gcfaeq.cc
 gcfzkfy.cfd
 gcgmv307.cfd
-gcgqsp.cfd
-gchcrcyqeqsqdtd.cfd
 gchszxgk.cfd
 gcjjsp.cfd
-gcjpjjjjjjpzhw.cfd
 gcjpjjjjjpxgrpp.cfd
 gcjpmdmfbwkl.cfd
 gcjpncyyels.cfd
 gcjpsp.cfd
-gcjpzpsp.cfd
 gck53.cfd
 gckq8dqy.cfd
 gcm3iwe.cfd
-gcnngaygayzxbf.cfd
 gcnpxtg7.cfd
 gcnrfq.click
 gcomrhzhjpyqeqsq.cfd
@@ -31643,7 +31195,6 @@ gcyrgsg.cfd
 gcz5lvr.cfd
 gczeb0.cfd
 gczka.cyou
-gczxgkmvmfqjdsjdq.cfd
 gczydj.icu
 gd22.lat
 gd2xn0.cfd
@@ -31667,7 +31218,6 @@ gdi0ixv.cfd
 gdiuid123.com
 gdk9wsv.cfd
 gdkfehn7ml.execute-api.us-east-2.amazonaws.com
-gdnwxtl.cfd
 gdo2mxq.cfd
 gdo37n.cfd
 gdocxonline.cfd
@@ -31698,7 +31248,6 @@ ge8xpw.cfd
 ge99.lat
 gea4sh.cfd
 geanicaitiaoca.com
-gearandgravel.cfd
 gearuinisocuin.ink
 gebedrift.no
 gebijiadenvhai.xyz
@@ -31707,7 +31256,6 @@ gebyar4did.cfd
 gebyare.cfd
 gebyari.cfd
 gebzeescortsitem.cfd
-gecoh5r.cfd
 ged2ja.cfd
 gedadale.cfd
 gedetogel.cfd
@@ -31972,7 +31520,6 @@ ghase.lat
 ghatvmn.online
 ghb6y8.cfd
 ghdfec.lat
-ghdhims.cfd
 ghdsdw.lat
 ghefwe.lat
 gheldonat.cyou
@@ -32089,7 +31636,6 @@ giris-amptr.icu
 giris18amp.icu
 girisi-ampcdn.icu
 girisler-amp.icu
-girisler-amplive.icu
 girisleranlik.icu
 girislerburda.icu
 girislerimiz-amp.icu
@@ -32181,7 +31727,6 @@ gk26r.cfd
 gk2s16.cfd
 gk3tc.cfd
 gk57xdll.cfd
-gk6y52s.cfd
 gk7jgy.cfd
 gk7udr.cfd
 gk7xyy0i.cfd
@@ -32774,7 +32319,6 @@ godferylouis.top
 godgleplay.cfd
 godhelpme.icu
 godjaqr.icu
-godmode.cfd
 godsofwarmma.cfd
 goduva.icu
 goepleao.com
@@ -32916,7 +32460,6 @@ goodmood-brazilforum.cfd
 goodnessmefresh.com
 goodnlrl.cfd
 goods-brelora.icu
-goodtimetoday.icu
 google-drivefiles.digital
 googlecdn.cfd
 googleplayslotoro.com
@@ -33233,7 +32776,6 @@ gqlymno.cyou
 gqlyno.cyou
 gqlyro.cyou
 gqlyzno.cyou
-gqmfsprb.cfd
 gqmle.cfd
 gqmle.cyou
 gqmmflmsp.cfd
@@ -33302,7 +32844,6 @@ grabwinid.cfd
 gracetaylor.icu
 grackanm.lat
 grahamsteven.shop
-grainandglass.cfd
 grainhouse.casa
 grainsrfw.cfd
 grakh.help
@@ -33349,7 +32890,6 @@ grantholm.org
 grantingaccesstorsvp.info
 grantwickmere.cfd
 graphitecyber.asia
-gratut.cfd
 gravanms-v.lat
 gray-sushi.lat
 graybriar.cfd
@@ -33486,7 +33026,6 @@ growthline.info
 growthridge.info
 growthyield.info
 growuplift.info
-groxrim.cfd
 groxyr.icu
 grpcnode.cfd
 grpgls.click
@@ -33773,21 +33312,16 @@ gunk40cnf.cfd
 gunyuzuescortmankenler.cfd
 gunza9.cfd
 guochanchigua.cfd
-guochanfulizaixianguankan.cfd
 guochangaoqingyiqu.cfd
 guochangn.icu
-guochanjing.cfd
 guochanjingpin99.cfd
 guochanmianfeigaoqing.cfd
 guochanmianfeiyiquerqusanqu.cfd
 guochannannangayzaixianbofang.cfd
-guochanoumeijingpin.cfd
-guochanrihanjingpinrukou.cfd
 guochanrihanoumeizaixian.cfd
 guochanshaofu.cfd
 guochantanhuazaixianguankan.cfd
 guochantehuangsanjisanjisanji.cfd
-guochanya.cfd
 guochanyijidapian.cfd
 guochanyijidianying.cfd
 guochanyiquerquzaixianbofang.cfd
@@ -33829,7 +33363,6 @@ guzlyd.help
 gv-mi.xyz
 gv111.lat
 gv4jbjdn.cfd
-gv4yhn5.cfd
 gv5bdx3w.cfd
 gv5ek.cfd
 gv5n0j.asia
@@ -34105,9 +33638,7 @@ h1b1cl.cfd
 h1dxav6b.cfd
 h1e6uq.cfd
 h1fu6.cfd
-h1gof2t.cfd
 h1grl3l.cfd
-h1ian9z.cfd
 h1ioa1hd.cfd
 h1len4.asia
 h1lxxeu8.cfd
@@ -34128,7 +33659,6 @@ h21uid15.top
 h22fk3.cfd
 h24h3ap5.cfd
 h25y5e.cfd
-h2adurx.cfd
 h2cyl0.cfd
 h2gecj.cfd
 h2gnhg.cfd
@@ -34168,7 +33698,6 @@ h40qfc.asia
 h41ir8df.cfd
 h43t8q.cfd
 h44t77.asia
-h44yh8yd.cfd
 h46bx7ns.cfd
 h46xjjhzji.cfd
 h47nl.cfd
@@ -34209,7 +33738,6 @@ h599om.asia
 h5aepu.cfd
 h5drot.cfd
 h5evgm.cfd
-h5f0h8j.cfd
 h5fnt4f.cfd
 h5fxl52x.cfd
 h5hzg3.cfd
@@ -34254,7 +33782,6 @@ h6wkh9d3.cfd
 h6x95.cfd
 h6ycusx.cfd
 h6yu7ri.cfd
-h6ze63h.cfd
 h7109-1.cfd
 h73k2e.cfd
 h76n2y.cfd
@@ -34316,7 +33843,6 @@ h9dngp.asia
 h9i5w.cfd
 h9jnqv.cfd
 h9l3ur.asia
-h9nnr3kfdl.cfd
 h9p8ko.cfd
 h9saff.cfd
 h9urdx.cfd
@@ -34394,7 +33920,6 @@ hamburguesavaca.cfd
 hamekiefs.cfd
 hamileporno.cfd
 hamishe-vasl.cfd
-hamletandhighstreet.cfd
 hamptonbondltd.com
 hamsainternational-in.cam
 hamsefaswrt.lat
@@ -34405,7 +33930,6 @@ han52yu0.icu
 hanabi88id.cfd
 hand-mand.lt
 handfans.info
-handlebarstories.cfd
 handler-uberprufung.net
 handler.art
 handler.ca
@@ -34441,21 +33965,15 @@ handmadeus.click
 handnmarine.com
 hands-mandlers.eu
 hanguodapian.cfd
-hanguodianyingdachidu.cfd
-hanguodianyingjiaohuan.cfd
-hanguodianyingjuhuidemude.cfd
 hanguodianyingmamadepengyou4.cfd
 hanguodianyingqingshi.cfd
-hanguojiemeimeirongmeifadian.cfd
 hanguojinyuxigaojigandianying1.cfd
 hanguokongjie.cfd
 hanguolilunpian.cfd
 hanguonvzhubo.cfd
-hanguosaozi.cfd
 hanguowu.cfd
 hanguoxiaoyizi.cfd
 hanguozaixiandianying.cfd
-hanguozhichangdianying.cfd
 haniescortdunyasi.cfd
 hanjulidejiedilian.cfd
 hanjumanhuazaixianguankan.cfd
@@ -34481,12 +33999,10 @@ haoguniangmvgaoqingmianfeibofang.cfd
 haohuox.site
 haoid68.icu
 haojiubujian.cfd
-haokandianying.cfd
 haokanshipin.cfd
 haomama10zhonghanzi.cfd
 haomamadesiziid1.org.cn
 haomamadesiziid2.org.cn
-haomeng9.cfd
 haoqinwang.cfd
 haorizimvgaoqingzaixianguankan1.cfd
 haotamcaota.com
@@ -34543,7 +34059,6 @@ happiersunprizetrail.sbs
 happsmw.cfd
 happy-shopping.cfd
 happy-vision8.com
-happyhomehours.cfd
 happyjokers.best
 happyness.icu
 happynychrism.icu
@@ -34553,7 +34068,6 @@ harborcedar.cfd
 harborcoremiti.icu
 harborlineretirement.cfd
 harbormeshmine.icu
-harbourcast.cfd
 hardcorephonesex.icu
 hardicanute.life
 hardishheiresshelved.cfd
@@ -34590,7 +34104,6 @@ harvestline.info
 harvestrise.info
 harvestwise.info
 haseen.icu
-hash0dft.cfd
 hasheryunipara.click
 hashicorpid1.cfd
 hashmal30.icu
@@ -34625,7 +34138,6 @@ hayoh.buzz
 hayrabolugercekescortlar.cfd
 hazelatlas.cfd
 hazelbriarwayrxqz.top
-hazelbrooktrail.cfd
 hazelbrookvalley.cfd
 hazelstrand.cfd
 hazesofa.icu
@@ -34683,7 +34195,6 @@ hc20p3.cfd
 hc50z.cfd
 hc51ec.cfd
 hc81o.cfd
-hc9sjue.cfd
 hcarc8.cfd
 hcbns.icu
 hcc1m0pu.cfd
@@ -34796,7 +34307,6 @@ heartfeltwithus.icu
 hearthpeak.cfd
 heartsea.cfd
 heatandsoak.ca
-heatherwickmedia.cfd
 heatist.club
 heavyandfarmequipmentllc.com
 heaxjmighi.execute-api.us-east-2.amazonaws.com
@@ -34806,7 +34316,6 @@ hebnscx.lat
 hecla.cfd
 hecondimentlab.com
 hed2gbq.cfd
-hedgerowharvest.cfd
 hedgevalelark.cfd
 hee555.lat
 heeellyaeeh.xyz
@@ -34822,7 +34331,6 @@ hehe77.lat
 hehe888.lat
 hehisov.icu
 heiea.cfd
-heirenlunlihdgaoqingban.cfd
 heisgbckgpam.cfd
 heivoicewonix0ff.cfd
 hej3anh.cfd
@@ -34860,7 +34368,6 @@ hemayaservae.online
 hemayaservice-ae.online
 hemlockcairn.cfd
 hemlockfolio.cfd
-hemlockforge.cfd
 hemlockspan.cfd
 hemoroid.net
 hen-lily-p3lc.squarespace.com
@@ -34871,7 +34378,6 @@ hengm.cfd
 heniqucu.icu
 henl8.cfd
 henriqueos.com
-henrycottrell.cfd
 hensandharps.icu
 hent-no.com
 hentai3d.cfd
@@ -34887,7 +34393,6 @@ hermo-zeb.com
 hermsworldexpress.com
 heron-moonvale.cfd
 heronbay.icu
-heronfolio.cfd
 heronmint.cfd
 heronridge.cfd
 heronstudy.cfd
@@ -35005,8 +34510,6 @@ hga8u4ym.cfd
 hgadsfrstkjs.icu
 hgbzbvyu.cfd
 hgdj.icu
-hgdymmagkwzbzxgk.cfd
-hgdymmdpyzxgk.cfd
 hgdysldxyz.cfd
 hge9qsj.cfd
 hgegwvfc.tech
@@ -35036,7 +34539,6 @@ hgqzu.cfd
 hgrgrd.buzz
 hgs2drg6.cfd
 hgsgs.ink
-hgsjdyzxgk.cfd
 hgtlo3.asia
 hgty-wdlkjid52.win
 hgu0wkp.cfd
@@ -35069,7 +34571,6 @@ hhkmje.icu
 hhkzegnj.cfd
 hhm8qfe.cfd
 hho7kfi.cfd
-hhoh6ew.cfd
 hhp9ovh.cfd
 hhpanda.icu
 hhpndd.icu
@@ -35090,7 +34591,6 @@ hi1n7c.cfd
 hi282gh.cfd
 hi3e0ury.cfd
 hi56f6.cfd
-hi5b9xv.cfd
 hi6s1hc8.cfd
 hi77bd.lat
 hi8820.lat
@@ -35100,7 +34600,6 @@ hi9j3teq.cfd
 hib13.cfd
 hibaji.lat
 hibedesteklerii.cfd
-hibedestekmerkezii.cfd
 hibjee.lat
 hicbxn.icu
 hich13.cfd
@@ -35116,11 +34615,9 @@ hifhk.cam
 higgs777id.cfd
 higgs777id1.com
 highlandcleaning.co.uk
-highlandmint.cfd
 highlandquarry.cfd
 highlandquill.cfd
 highspire.cfd
-highstreetmanual.cfd
 hightech-ind.com
 hih4u.cfd
 hihwkv.cfd
@@ -35134,7 +34631,6 @@ hijmbp.icu
 hijosoc.icu
 hilarionbet.cfd
 hilf-germany.cfd
-hillsideitinerary.cfd
 hiltclimbx.cfd
 himaav.buzz
 himsuztq.cfd
@@ -35214,7 +34710,6 @@ hjensasvw.lat
 hjenvw.lat
 hjesfsj.cfd
 hjfdsgh.lat
-hjftkqn.cfd
 hjfvsa.lat
 hjhk6.cfd
 hji1iul.cfd
@@ -35245,7 +34740,6 @@ hjr15.cfd
 hjrcd1mu.cfd
 hjrke.cfd
 hjruqib.cfd
-hjslshzxgk.cfd
 hjsmvsc.help
 hjsmw.lat
 hjsnecxxw.lat
@@ -35331,7 +34825,6 @@ hlg2eiy.cfd
 hlgtklts.cfd
 hlgz1.cfd
 hlid4.com
-hlj4rhz.cfd
 hljdli.icu
 hljforw.cyou
 hlk4p.cfd
@@ -35657,7 +35150,6 @@ homenuvia.com
 homeoalrha.com
 homeoaootocac.com
 homeofayahuasca.com
-homeofficetech.cfd
 homeomapcac.com
 homeomtaik.com
 homeoooapaaca.com
@@ -35703,7 +35195,6 @@ hongjzwg.com
 hongkongpools.icu
 honglang.net
 hongmoyi.com
-hongqu9.cfd
 hongshenyuan.net
 hongxing03.vip
 hongxing1.cfd
@@ -35780,13 +35271,10 @@ hou10.icu
 houdaoyunjc.lat
 houk3.cfd
 houmu-agent.org
-houndsinhoodies.icu
 houoqwltid91.cn
 houpes.cfd
-hourushidongtaitu.cfd
 housewifecam.cfd
 housewifecamko.cfd
-hovcsr8.cfd
 hoverbuss.cfd
 hovyh4.cfd
 howdaresjouls.com
@@ -35811,13 +35299,11 @@ hpebmucn.cfd
 hpeegg.icu
 hphqrbh.cfd
 hpibet.lat
-hpitgwx.cfd
 hplle.cyou
 hplvo.cyou
 hplzqe.cloud
 hpm7d.cfd
 hpmianfei.cfd
-hpmianfeikan.cfd
 hpmqa.xin
 hpmxz.xin
 hpnryo.cyou
@@ -35839,7 +35325,6 @@ hpw1wod.cfd
 hpw2n7.cfd
 hpwhg.com
 hpx7itz.cfd
-hpxiazairuanjian.cfd
 hpxkle.cfd
 hpxle.cfd
 hpxre.cfd
@@ -35868,7 +35353,6 @@ hqi1lbo.cfd
 hqjnwvm.cfd
 hqjqrp.cfd
 hqjra.ink
-hqkkuct.cfd
 hqkla.cloud
 hqlmo.xin
 hqlshb.asia
@@ -35930,10 +35414,8 @@ hrbook.cfd
 hrezamst.lat
 hrhok.icu
 hrhub.cfd
-hrinv4b.cfd
 hris777.lat
 hrjye.cfd
-hrkk3qh.cfd
 hrklid3ul.work
 hrkxcv.asia
 hrmeet.cfd
@@ -35988,7 +35470,6 @@ hsdcn.com
 hsdfly.com
 hsdpwz.cfd
 hsdqe.casa
-hsdzp.cfd
 hse04e.cfd
 hse3z3rm.cfd
 hseaca.lat
@@ -36002,7 +35483,6 @@ hshmdb.help
 hsk3qba.cfd
 hslxyjp.cfd
 hsm7sz.cfd
-hsmfgk.cfd
 hsnmews.lat
 hsofid51.top
 hsohvli.cfd
@@ -36010,10 +35490,8 @@ hspyj.cfd
 hsqmvkt.cfd
 hsrv63.asia
 hssglsa.info
-hsshp.cfd
 hssvekaita.click
 hst-ltd.com
-hstjp.cfd
 hsu9gul.cfd
 hsug2.cfd
 hsvbprk.cfd
@@ -36176,7 +35654,6 @@ humanoid365.ai
 humanpad.digital
 humanresoucresops.icu
 humblefuzzyjungle.cfd
-hummushangar.icu
 humsafar247.lat
 humsafarweds.cfd
 humscryptox.com
@@ -36192,7 +35669,6 @@ hunterassociation.cfd
 hunterbearm.asia
 huntley-worldwide-ltd.com
 huntleylawfirm.com
-huntyfr.icu
 huoduofushi.cfd
 huohua1314.cfd
 huohua131419.cfd
@@ -36348,7 +35824,6 @@ hx0zm54i.cfd
 hx56wl7u.cfd
 hx6ir3y9.cfd
 hx9dv.cfd
-hxd5t8l.cfd
 hxdq7bk4z.cfd
 hxdzspzj.cfd
 hxeol55d.cfd
@@ -36413,7 +35888,6 @@ hy7mbjo.cfd
 hy8ik0.cfd
 hya07w.cfd
 hyadss.cfd
-hybjuekr.cfd
 hybnhnei.cfd
 hybrid02.com
 hybrid09.space
@@ -36454,7 +35928,6 @@ hyperlinkxyz.digital
 hyperquantumsynchronizercore.cfd
 hypers-governance-dates.icu
 hypersliquid.icu
-hyperswap.icu
 hypertrade.info
 hypothalamilk.com
 hyprvo.cyou
@@ -36555,7 +36028,6 @@ i0ro3hb.cfd
 i0tn1r.cfd
 i0u4kp.cfd
 i0ufnx.cfd
-i0vii12.cfd
 i0vwgx.cfd
 i0vx4.cfd
 i0xudfu3.cfd
@@ -36563,7 +36035,6 @@ i0yiwi.cfd
 i11sf8l.cfd
 i13bt7ve.cfd
 i13nc1.cfd
-i13x31l.cfd
 i1496j4m.cfd
 i14f72.cfd
 i15z1.cfd
@@ -36794,7 +36265,6 @@ iag5riy.cfd
 iagbzfrf.cfd
 iahfuj.asia
 iahgw.icu
-iahksfm.cfd
 iaid07.click
 iajuwu.asia
 iak1etj.cfd
@@ -36828,7 +36298,6 @@ ib4c2.cfd
 ib7n3gre.cfd
 iba1os.cfd
 ibbehf.asia
-ibbobr8.cfd
 ibcbet88h.cfd
 ibcbeth.cfd
 ibdvwv.icu
@@ -36852,7 +36321,6 @@ ibsedp.com
 ibt1dth.cfd
 ibwghoj.cfd
 ibxd4a.cfd
-iby3tbx.cfd
 ibyiosvp.info
 ibz50s.cfd
 ic0km.cfd
@@ -39521,7 +38989,6 @@ ie-acc.com
 ie-view.live
 ie-view.online
 ie1v2oo0.cfd
-ie4nfm7p50.cfd
 ie5cx.cfd
 ie6dcf5n.cfd
 ie7dlo0.cfd
@@ -39539,7 +39006,6 @@ iegaqdz.cfd
 ieiga-ep02-08.info
 ieigaepoii.info
 ieigapoli.info
-ieihql7.cfd
 iek0lju.cfd
 ienst2gj.cfd
 ieo5hvr.cfd
@@ -39578,7 +39044,6 @@ ifolgot-suport-us.click
 ifonu0f4.cfd
 iforoeoh.com
 iforwotk.com
-ifqdnnu.cfd
 ifs4pyk.cfd
 ifs5qll.cfd
 ifscdjs.com
@@ -39775,7 +39240,6 @@ iiguwoew.cfd
 iihcv8.cfd
 iihou59k.cfd
 iii8qrl5.cfd
-iiipub7.cfd
 iijph9.asia
 iik9zfr.cfd
 iikatosa.icu
@@ -39960,7 +39424,6 @@ imdigitalmarketing.lat
 imf2q4j91n.cfd
 imfvied.cfd
 imh51.cfd
-imianfeikanpianhuang.cfd
 imid2026.com
 imil50oz.cfd
 imiyzd.asia
@@ -40151,7 +39614,6 @@ infokap.com.br
 infoklant-proto9831.com
 infokonsult.pro
 infomaximatoreurope.store
-infomirage.icu
 infomotive.pro
 infonorgehelse.com
 infopioneer.icu
@@ -40263,7 +39725,6 @@ ins55.cfd
 insetioac.com
 insgk.lat
 insid3r.nl
-insipire-me.icu
 insirance.com
 inspiirer.com
 inspiredbusinesses.com
@@ -40354,7 +39815,6 @@ inydes.com
 inzhhoxv.cfd
 io15u9.cfd
 io16y.cfd
-io3uc3b.cfd
 io5khr7.cfd
 io5l4t.cfd
 io7culw87i.execute-api.us-east-2.amazonaws.com
@@ -40415,7 +39875,6 @@ ip6yjp3t.cfd
 ip79nae.cfd
 ip7z27.cfd
 ip8i7nd.cfd
-ip8q6k2.cfd
 ipaid1dollar.com
 ipark-mparking.info
 iparkprieiga.info
@@ -40484,7 +39943,6 @@ iqmvrtxp.ink
 iqmwple.cloud
 iqmwtbs.cfd
 iqn021.cfd
-iqpcqa.cfd
 iqplxzn.cloud
 iqplzvn.cyou
 iqq0eo.cfd
@@ -40532,7 +39990,6 @@ irigeqc.cfd
 irineurodrigues.cfd
 iriswebb.icu
 irjmno.icu
-irjps9u.cfd
 irk7bqb.cfd
 irlen.cfd
 irlora.cfd
@@ -40540,7 +39997,6 @@ iro1rwd.cfd
 ironbytegames.cfd
 ironfolio.cfd
 ironhawkdump.top
-ironmaple.cfd
 ironnovadump.top
 ironorchard.cfd
 ironstrand.cfd
@@ -40585,7 +40041,6 @@ isf58.cfd
 isfat.cfd
 isg4rp.cfd
 isg7aow.cfd
-isgirir.cfd
 ishade.icu
 ishcb2izcc.execute-api.us-east-2.amazonaws.com
 ishhce.buzz
@@ -40803,7 +40258,6 @@ iuewqbnmqewb-qwehjwqehjwnqmqieoi.cfd
 iuex6zf3.cfd
 iufdblz.cfd
 iufeq9.cfd
-iufmglq.cfd
 iug1bip0.cfd
 iujbdc.ink
 iujt9.cfd
@@ -40932,7 +40386,6 @@ ix7zfm78.cfd
 ix89mjom.cfd
 ix8hsfyv.cfd
 ix9lnj.cfd
-ix9v5g.cfd
 ixajjt.icu
 ixalaic.cfd
 ixalzcl.cfd
@@ -40961,7 +40414,6 @@ iy3rfw37.cfd
 iy8wz.cfd
 iya777id.cfd
 iybta8.asia
-iycfvg4.cfd
 iyddg1.cfd
 iyfla3.cfd
 iyfuqwdd1.icu
@@ -41137,14 +40589,12 @@ j4g1c3.cfd
 j4g393zg.cfd
 j4ib5jb2.cfd
 j4kpms8a.cfd
-j4m98qj.cfd
 j4nvo6.cfd
 j4oc1y2ho2.execute-api.us-east-2.amazonaws.com
 j4pq21.asia
 j4ru54.cfd
 j4ta8o.cfd
 j4tk4.cfd
-j4u5l2n.cfd
 j4vbua.cfd
 j4xlicfj.cfd
 j4xsoybt.cfd
@@ -41222,13 +40672,11 @@ j7wv8alf.cfd
 j7x6wg7.cfd
 j7xevo.asia
 j80z1p.asia
-j81oew.cfd
 j822m.cfd
 j82yao.cfd
 j83q5t.cfd
 j87ilm.asia
 j897hm.cfd
-j897o62.cfd
 j89i1j2p.cfd
 j89mwp.cfd
 j8ah697bd3.execute-api.us-east-1.amazonaws.com
@@ -41338,7 +40786,6 @@ jaid89.info
 jaid89.net
 jaid8gm.cyou
 jaidee-928.info
-jaijkwk.cfd
 jailseed.cfd
 jaimeguacamayo.cfd
 jajanid.cfd
@@ -41449,7 +40896,6 @@ jbmtjsq.cfd
 jbnwslv.cfd
 jbo8hrt.cfd
 jbocwuq.cfd
-jbp18.cfd
 jbpuyk.icu
 jbsmrvk.cfd
 jbss1.cfd
@@ -41500,7 +40946,6 @@ jczplwnr.cyou
 jd0ln2r.cfd
 jd1utu.asia
 jd2ywp.cfd
-jd2yyz0.cfd
 jd3mj.cfd
 jd5cy5f.cfd
 jd5sd3.cfd
@@ -41538,7 +40983,6 @@ jdttvxp.cfd
 jdu9mha.cfd
 jdue23id85njfd.im
 jdvzwvfd.cfd
-jdyo9.cfd
 jdyolaj.cfd
 jdzitqm.cfd
 jdzr6w.cfd
@@ -41796,7 +41240,6 @@ jialebizhinvhaid2zaixianwzhengmeiju.com.cn
 jialingzuwu.cfd
 jialvsz.cfd
 jianadyuce.com
-jianchenzaixianguankan.cfd
 jiangenhuishanliangxiaoniangziyanjizhima.xyz
 jiangpudianji.cfd
 jianjiaopenquan2.cfd
@@ -41857,7 +41300,6 @@ jimx4.cfd
 jindabynerideshare.com
 jingan.icu
 jinggongdq.cfd
-jingpin999.cfd
 jingpin9999999999999999.cfd
 jingpinguochan999999999999www.cfd
 jingshantea.shop
@@ -41902,13 +41344,8 @@ jiujiucao.cfd
 jiujiucaomeihehongyancaomeinagegenghao.xyz
 jiujiucaozaixian.cfd
 jiujiujiujiujingpinguochan.cfd
-jiujiujiujiujiujiu.cfd
-jiujiujiujiurenqi.cfd
 jiujiujiujiuyiquerqu.cfd
-jiujiujiujiuyiquerqusanqu.cfd
-jiujiuqidianying.cfd
 jiujiurezaixianguankan.cfd
-jiujiuyao.cfd
 jiujiuyingshi.cfd
 jiujiuzaixianguankan.cfd
 jiuqishipin.cfd
@@ -41932,7 +41369,6 @@ jiuyouyulewap.com.cn
 jiuyouyuleweb.com.cn
 jiuyouyuleyule.com.cn
 jiuzhang.icu
-jiv2323.cfd
 jivufav.icu
 jiwa88h.cfd
 jiwarakyats.cfd
@@ -41964,8 +41400,6 @@ jje7eye.cfd
 jjetn4.cfd
 jjfbar8l.cfd
 jjg9yvg.cfd
-jjgcjpmdky.cfd
-jjgcjpmfmf.cfd
 jjgcjpmfr99.cfd
 jjgggdw111.icu
 jjjamilya.cfd
@@ -41973,16 +41407,13 @@ jjjjjssssww.icu
 jjl9p5.asia
 jjlsmyx.com
 jjlzprv.cfd
-jjmfsp.cfd
 jjn4onj.cfd
 jjnecms.lat
 jjnxpqu.cfd
 jjp5cn.cfd
 jjsfwemc.lat
 jjsmnfw.lat
-jjspzxgk.cfd
 jjt8es.asia
-jjtpsp.cfd
 jjtumyonler-amp.icu
 jju212g9.cfd
 jjvqba2.cfd
@@ -42045,7 +41476,6 @@ jktwinid.cfd
 jktwinid1.com
 jku27i.cfd
 jku2bup.cfd
-jkw80qm.cfd
 jkwkmm.icu
 jkwmcs.lat
 jkwmo.xin
@@ -42078,7 +41508,6 @@ jli8au6.cfd
 jli8au7.cfd
 jli8au8.cfd
 jli8au9.cfd
-jlkx2h.cfd
 jll1onm.cfd
 jlljq119.cfd
 jllwuoe.cfd
@@ -42412,7 +41841,6 @@ joy-dwx76.cfd
 joy-gmz39.cfd
 joy-gnk42.cfd
 joy-jxi64.cfd
-joy-kcx22.cfd
 joy-mhb68.cfd
 joy-shn36.cfd
 joy-sqv67.cfd
@@ -42531,7 +41959,6 @@ jqxgrve.cloud
 jqxma.cloud
 jqxro.cfd
 jqyqcxv.cfd
-jqyqdau.cfd
 jqz4rjb.cfd
 jqzka.cyou
 jqzle.ink
@@ -42545,7 +41972,6 @@ jr6rgn.cfd
 jr777.lat
 jr7r4.cfd
 jr9fjm.cfd
-jral9dd.cfd
 jrbotb.asia
 jrcddt.cfd
 jrcpkhdz.cfd
@@ -42739,7 +42165,6 @@ judupasiiaugos-01.com
 judupazeidimai.info
 juduvilnius.online
 juferuf.icu
-juhlx5n.cfd
 juhygtfdd.cfd
 juicy-mix.info
 juid7ay4.top
@@ -42766,13 +42191,11 @@ junfc4cv.cfd
 jungimas.business
 junglemistq.cfd
 jungti-j-udu.info
-juniornotebook.cfd
 juniperatlas.cfd
 junipercairn.cfd
 juniperframe.cfd
 juniperkeel.cfd
 juniperlaneworks.cfd
-juniperrooms.cfd
 juniperstudy.cfd
 junoq.icu
 junwioj.cfd
@@ -42817,7 +42240,6 @@ juzimoka.biz
 juzivpn.icu
 juzsgi.buzz
 jv2g0.cfd
-jv32w1z.cfd
 jv3anb7j.cfd
 jv3ybeh5.cfd
 jv3ywy.cfd
@@ -42983,7 +42405,6 @@ jyzrc1.cfd
 jz083.lat
 jz1oei.cfd
 jz25yq.cfd
-jz2cdef.cfd
 jz2h6i.cfd
 jz348.lat
 jz3n3x17r7.cfd
@@ -43031,7 +42452,6 @@ jzrte.cloud
 jzrte.cyou
 jzrte.ink
 jzsp.icu
-jzsv5rc.cfd
 jzvpi.cyou
 jzvpm.cfd
 jzwe3hiz.cfd
@@ -43084,7 +42504,6 @@ k18n293x.cfd
 k1998.cfd
 k1b5lg.cfd
 k1bvx.cfd
-k1e8qki.cfd
 k1es0p.cfd
 k1g248.cfd
 k1k6k4v.cfd
@@ -43110,7 +42529,6 @@ k2dzsm.cfd
 k2e4rq.cfd
 k2g0mauf.cfd
 k2h93k.cfd
-k2jjo0o.cfd
 k2jrcu.cfd
 k2meuyx2.cfd
 k2pzhanp.cfd
@@ -43152,7 +42570,6 @@ k3sjcx.cfd
 k3xd9x.cfd
 k411s9.cfd
 k44444.lat
-k44qm5m.cfd
 k44so4.cfd
 k44wbv4s.cfd
 k45u7.cfd
@@ -43395,7 +42812,6 @@ kangshumianpin.cfd
 kangt.cfd
 kangto.icu
 kangweid3m.cn
-kanjia6.cfd
 kanpianmianfeidewangzhan.cfd
 kanshu.cfd
 kantonalbank.bond
@@ -43588,7 +43004,6 @@ kbs7ube.cfd
 kbscq.help
 kbtm89.cfd
 kbuwwvu.cfd
-kbv97bx.cfd
 kbvnrzqx.cyou
 kbwjdct.cfd
 kbx2o0iq.cfd
@@ -43775,9 +43190,7 @@ kenkanofskiadvisory.com
 kenmicallef.cfd
 kenolotoo.lt
 kent-a430.casino
-kent-eqw88.cfd
 kent-jru88.cfd
-kent-nha74.cfd
 kent5923.casino
 kenzo188.cfd
 kenzo188id1.com
@@ -43845,7 +43258,6 @@ keystonelune.cfd
 kezovo.cfd
 kf189n.cfd
 kf248z.cfd
-kf2717w.cfd
 kf280i.cfd
 kf2s5.cfd
 kf496x.cfd
@@ -43880,7 +43292,6 @@ kfvfeg.cfd
 kfvnhr.cc
 kfwxfangka.lol
 kfxfpid961.cc
-kfxwifn.cfd
 kfztmqj.cfd
 kg-meega.cfd
 kg-space.cfd
@@ -43916,7 +43327,6 @@ kgnkxyb.cfd
 kgocz9pwpehfwqc.icu
 kgogro.click
 kgp2yco.cfd
-kgpjc5d.cfd
 kgqwmvrt.club
 kgqwmxrt.club
 kgqxrmvw.ink
@@ -44214,7 +43624,6 @@ kkplxrmq.club
 kkq8jh.cfd
 kkqi9b.asia
 kkqk1r.cfd
-kkqn87w.cfd
 kkqp3jqv.cfd
 kkrpid.cfd
 kkrwbfv2.cfd
@@ -44295,7 +43704,6 @@ klxqtmrv.club
 kly5o1.cfd
 klygsl36.cfd
 klyndavorium.cfd
-klytmongyn.cfd
 klyvox.cfd
 klyvpn.cfd
 klyzop.cloud
@@ -44305,7 +43713,6 @@ km0937.asia
 km0howzk.cfd
 km1kmb4.cfd
 km3631-1.cfd
-km3zdzm.cfd
 km40l4.cfd
 km6dv.cfd
 km74dwgg.cfd
@@ -44364,7 +43771,6 @@ knf2xnd.cfd
 knffce.icu
 knhjud6y.cfd
 knipy6.cfd
-knitwithnora.cfd
 knmndml.cfd
 knmp5ce2.cfd
 knnvue71.cfd
@@ -44406,7 +43812,6 @@ kocarliescortrehberi.cfd
 kocasinanescortvadisi.cfd
 kocfilo.org
 kocoto-rentacar.com
-kodtgrf.cfd
 koefcx.help
 koeller-solutions.de
 koeqf5d9.cfd
@@ -44523,7 +43928,6 @@ korzeniewski.info
 koseescorthatti.cfd
 koserih.icu
 kosfido.icu
-kosgebdestekleri.cfd
 kosgov.lol
 kosherbh.com
 kosidiva.icu
@@ -44557,7 +43961,6 @@ kp3t90w.cfd
 kp4bcz1e.cfd
 kp66et.cfd
 kp6qe9.cfd
-kp7xc5d.cfd
 kp88k3.cfd
 kpa4vfj.cfd
 kpa9ry8icg.cfd
@@ -44604,7 +44007,6 @@ kqbsum.icu
 kqdi5u.cfd
 kqdq0mfa.cfd
 kqe8ugh.cfd
-kqhly5p.cfd
 kqi4m47vlo.cfd
 kqj1v.cfd
 kqj3gwc.cfd
@@ -44816,7 +44218,6 @@ ku4sv.cfd
 ku59b.cfd
 ku918.lat
 kuaiborukou-wtaaa.cfd
-kuaigebilinjuderibenrenqi.cfd
 kuailedaosihanguodianying.cfd
 kuailedemama.xyz
 kuaimao.cfd
@@ -44998,7 +44399,6 @@ kvh41y.cfd
 kvitai-mpjudu.info
 kvmzshd.cfd
 kvn6y02b.cfd
-kvo30n2.cfd
 kvp37u.cfd
 kvqchke.cfd
 kvr164.cfd
@@ -45181,7 +44581,6 @@ l07fo34k.cfd
 l08uum.cfd
 l0av0p.cfd
 l0hwtm.cfd
-l0kinsplt8.cfd
 l0kp4v.cfd
 l0lei.cfd
 l0n7aa88.cfd
@@ -45224,7 +44623,6 @@ l1yfub.cfd
 l1z5ljjj.cfd
 l21498.icu
 l26i18.cfd
-l26wim3.cfd
 l272cd.asia
 l28435.cfd
 l287z1.cfd
@@ -45254,7 +44652,6 @@ l36mo8o.cfd
 l36vd3so.cfd
 l36y6.cfd
 l380j7.cfd
-l38fnft.cfd
 l3aakp.asia
 l3dia0q4.cfd
 l3g83r7t.cfd
@@ -45371,7 +44768,6 @@ l8d846pm.cfd
 l8ewt.cfd
 l8fx8o.cfd
 l8g0p6fl.cfd
-l8igqje.cfd
 l8pni6fc.cfd
 l8r6rh.cfd
 l8rgi2.cfd
@@ -45453,7 +44849,6 @@ lagabelle.pro
 lagacetanacionalweb.com
 lai5p.cfd
 laid2.com
-laif4qd.cfd
 laigov.lol
 laihuhuannai.cfd
 laiib4.cfd
@@ -45463,7 +44858,6 @@ laimesratas.store
 lajarapharmacy.com
 lak0pa.cfd
 lakeanchor.cfd
-lakefolio.cfd
 lakeharbor.cfd
 lakestudy.cfd
 lakutotoid1.com
@@ -45488,7 +44882,6 @@ langleyholdings.cfd
 langu22g.cfd
 langwang.cfd
 lanhaiclouds.cfd
-lanternandlake.cfd
 lanternascenora.cfd
 lanternstockpeak.cfd
 lanxiangrugu40jimianfeiguan.xyz
@@ -45496,16 +44889,13 @@ lanxiangrugudianshijumianfeiguankan.xyz
 lanxiangruguyanyuanbiao.xyz
 lanyanys03.vip
 lao21i9.cfd
-laoa5x9.cfd
 laobanniangyuaweidianyingjiaoshenme.cfd
 laodianyingyayawanzhengban.xyz
-laogongcaowo.cfd
 laoheshangheerxifudexinggetedian.xyz
 laohucai.cfd
 laopo3mianfeiguankangaoqingdianshijurijuzaixian.xyz
 laopobiandadianhuabianchuguizenmeban.xyz
 laopoguimi5ziid2.living
-laoshufu.cfd
 laosnice91.cfd
 laosnice91.icu
 laotelecom.net
@@ -45518,7 +44908,6 @@ lapseo1.cfd
 lapseo2.cfd
 lapseo6.cfd
 laranjeirasfundo.cfd
-larchaxis.cfd
 larchfoundry.cfd
 larchgrove.cfd
 larchwoodcreative.cfd
@@ -45594,9 +44983,7 @@ latchkeykid1984.online
 latchkeykid1984.org
 latchkeykid1984.shop
 latchkeykid1984.store
-latheandlumber.cfd
 latihan-percakapan-lokal.cfd
-latix.icu
 latomato.com
 lator.cfd
 latroikastore.com
@@ -45709,7 +45096,6 @@ lcpp3ejt.cfd
 lcrqf0.cfd
 lcsbzb.icu
 lct1uwas.cfd
-lcv0h3x.cfd
 lcvgyfo.cyou
 lcwbrs.icu
 lcwpmh.icu
@@ -45744,7 +45130,6 @@ ld9eo.cfd
 ldapple-help.live
 ldaustria.online
 ldbixv.cc
-ldbvkb.cfd
 ldc6zu.cfd
 ldcvsdda.cfd
 ldeuo.icu
@@ -45883,7 +45268,6 @@ leadsdirect.lat
 leadsignalhq.lat
 leadsystem9f3.cfd
 leadwell-tw.cam
-leafandletterpress.cfd
 leaflith.icu
 leag-de.me
 leakbase.link
@@ -45896,7 +45280,6 @@ leaoazul.cfd
 learn-shared.top
 learn4olympiad.info
 learnhive.cfd
-learnwithlucinda.cfd
 leasesoramos.com
 lebah4did.cfd
 lebaichuan.com
@@ -45973,7 +45356,6 @@ lengkap777id1.com
 lenivi.cfd
 lenopex.com
 lenrefort.top
-lensandlantern.cfd
 lensbeyond.today
 lensin.icu
 lenspo.it.com
@@ -46030,7 +45412,6 @@ lestres.cfd
 let5ljo.cfd
 letibr.cfd
 letimi.cfd
-letinbox.cfd
 letinems.com
 letqioe1.cfd
 letrasalma.com
@@ -46100,7 +45481,6 @@ leuniumor.com
 leushuf500.icu
 leuxnnase4.icu
 levecevupark.skin
-levelandline.cfd
 levelupstudy.cfd
 leverageco.info
 leveragenow.info
@@ -46161,9 +45541,7 @@ lfwxfangka.lol
 lfx9v.cfd
 lfxjxvf2.cfd
 lfz9fgp.cfd
-lg0b2qa.cfd
 lg111id.cfd
-lg1z8e9.cfd
 lg2if.cfd
 lg3z5.cfd
 lg444.lat
@@ -46378,7 +45756,6 @@ lincolnsanders.shop
 lindel.cfd
 lindencrest.cfd
 lindenledger.cfd
-lindenquill.cfd
 lindenstudy.cfd
 lindn.cfd
 lindonel.cfd
@@ -46473,19 +45850,10 @@ lithuaniatopost.top
 lithuda.xyz
 litod.co.uk
 litolwhp.cfd
-littlebeanroastery.cfd
-littleboroughpress.cfd
-littlechapterhouse.cfd
 littlechen.icu
 littlegirls.xyz
-littleharbourtrips.cfd
-littleladlereview.cfd
-littlelarderbudget.cfd
 littlelearnerhub.cfd
-littlemotorledger.cfd
 littleposies.info
-littlewelliesclub.cfd
-littlewhiskerclub.cfd
 liuguanyi.cfd
 liuiminor.com
 liumanuiors.com
@@ -46590,7 +45958,6 @@ lja2mfe.cfd
 ljb1fjw.cfd
 ljckc6.cfd
 ljddr681.cfd
-ljdf9gm.cfd
 ljdl-kampanijas.net
 ljds67k3.cfd
 ljeffustrucking-spreadsheet.icu
@@ -46625,7 +45992,6 @@ lk8fncqepn.cfd
 lk8gjpxp.cfd
 lkc6pab.cfd
 lkdreamproperty.info
-lker3iw.cfd
 lkfp9.cfd
 lkjg06nr1ml6okpw4l.icu
 lkkli8.cfd
@@ -46703,7 +46069,6 @@ lmg3ib1w.cfd
 lmhu6qd4.cfd
 lmjomj8.cfd
 lmm7vk.cfd
-lmmjo3b.cfd
 lmnnx.cfd
 lmnt.ink
 lmnydkl4.cfd
@@ -46808,7 +46173,6 @@ lnzwpqrv.cloud
 lnzwpqtr.cloud
 lo1cfuzz.cfd
 lo1p60.cfd
-lo2it4u.cfd
 lo4kw6id.cfd
 lo7120.cfd
 lo87oxms.cfd
@@ -47034,7 +46398,6 @@ lpasasteslntag.cc
 lpb5wrhr.cfd
 lpblogs.cfd
 lpboisdechauffage.fr
-lpe085n.cfd
 lpeeotkr.cfd
 lpexpress-lt.ph
 lpexpress.dealv-d.eu
@@ -47592,7 +46955,6 @@ luetnimors.com
 lueurnomr.com
 luevimorsa.com
 luevimorsn.com
-lufhzzt.cfd
 lufunej.icu
 lugecar.icu
 luhiminor.com
@@ -48065,7 +47427,6 @@ lunaumor.com
 lunaumors.com
 lunavisit.com
 lunaxb.cyou
-lunchboxletters.cfd
 lundid41tny.pro
 lunehmor.com
 luneimor.com
@@ -48135,10 +47496,8 @@ lunlemors.com
 lunlidianyingzaixian.cfd
 lunlidongman.cfd
 lunlinmor.com
-lunlipianhanguo.cfd
 lunlipianmianfeiguankan.cfd
 lunlipianwangzhan.cfd
-lunlipianzaixianbofang.cfd
 lunmanor.com
 lunmeinor.com
 lunmenors.com
@@ -48257,7 +47616,6 @@ luvqan.cfd
 luvremuseum.com
 luvuminor.com
 luwajan.info
-luwhwyt.cfd
 luwuyos.icu
 luwxfangka.lol
 lux5wdlo.cfd
@@ -48298,7 +47656,6 @@ lv0inq3g.cfd
 lv0ut4.cfd
 lv3zmudw.cfd
 lv4hxgrt21.execute-api.us-east-1.amazonaws.com
-lv5d3.cfd
 lv8556z.cfd
 lvbh5.cfd
 lvdgksb.cfd
@@ -48496,7 +47853,6 @@ lzqyde.cloud
 lzr4oc0m.cfd
 lzrw7ce.cfd
 lzs504.cfd
-lzsarop.cfd
 lztqhev.cfd
 lztrqzzj.cfd
 lzvra.cyou
@@ -48545,7 +47901,6 @@ m0jgm.cfd
 m0kxh.cfd
 m0mpbiuz.cfd
 m0nrnkc6.cfd
-m0ogq.cfd
 m0ozf.cfd
 m0puwm.cfd
 m0r9jj2gr2.execute-api.us-east-1.amazonaws.com
@@ -48571,7 +47926,6 @@ m1ls.net
 m1m6i4.cfd
 m1nise6l.cfd
 m1nx5s.cfd
-m1ogcd5.cfd
 m1sw4bep.cfd
 m1vkzv.asia
 m1vp7.cfd
@@ -48606,7 +47960,6 @@ m303rr.cfd
 m315n.cfd
 m31wctcj.cfd
 m3472aa.cfd
-m35ufgn.cfd
 m365-oauthservices.digital
 m365-onauthservice.digital
 m365-onloadservice.digital
@@ -48628,7 +47981,6 @@ m3z0en.asia
 m43yftbl.cfd
 m45bei.cfd
 m45nj.cfd
-m45yb8h.cfd
 m47ga4.cfd
 m49ecg.cfd
 m4aq5xpa.cfd
@@ -48657,7 +48009,6 @@ m53e5az.cfd
 m53ih.cfd
 m5517d.cfd
 m57mgb.asia
-m58dpxk.cfd
 m5a4sr.cfd
 m5abpc6f.cfd
 m5b8fu.cfd
@@ -48951,9 +48302,7 @@ makanicorporate.biz
 makapatayhala.cfd
 makefti.top
 makepumpfunagain.digital
-makershednotes.cfd
 makeverizyjar.info
-makingendsjournal.cfd
 makisericonu.ink
 maklomir.com
 maksajumieds.online
@@ -49000,30 +48349,23 @@ maltepeescortbulusma.cfd
 maltingmeadow.cfd
 maltsmart.xyz
 malyshoppers.cfd
-mama6.cfd
 mamabeth.cfd
 mamadeguimi2.cfd
 mamadenverziid1.com.cn
 mamadenverziid1.org.cn
 mamadenverziid2.org.cn
-mamadenvpengyou.cfd
-mamadepengyou4zaixianguankan.cfd
 mamadepengyoumen.cfd
-mamadepengyouwanzhengban.cfd
-mamadepengyouzaixiankan.cfd
 mamadeweidao.cfd
 mamadexiuganerziid1.living
 mamadexueshengwuziid2.org.cn
 mamadexueshengwuziid3.org.cn
 mamadezhiye2.cfd
 mamadezhiyeguan.cfd
-mamadezhiyehanju.cfd
 mamadezhiyezaixian.cfd
 mamaduibuqi.xyz
 mamafeishuibuliuwairentiandexiayiju.xyz
 mamakescortpartner.cfd
 mamamoogaoqingmianfeibofang.cfd
-mamapengyoudeerzi4.cfd
 mamapengyoudeerzizhutiqugeci.xyz
 mamawuziid1.org.cn
 mamber.cfd
@@ -49147,7 +48489,6 @@ mapleflowsota.icu
 mapleforge.cfd
 mapleharborwayktm.top
 maplequorum.cfd
-maplespoon.cfd
 maplevalleyrx.com
 maplevault.cfd
 mapocoziwy.com
@@ -49176,7 +48517,6 @@ marcacomercio.cfd
 marcacoro.cfd
 marcadado.cfd
 marcadigna.cfd
-marcadona.cfd
 marcaduna.cfd
 marcaduo.cfd
 marcaebano.cfd
@@ -49186,8 +48526,6 @@ marcaestoque.cfd
 marcafada.cfd
 marcafaro.cfd
 marcafase.cfd
-marcafiel.cfd
-marcafina.cfd
 marcafinanceira.cfd
 marcafoco.cfd
 marcagesso.cfd
@@ -49256,7 +48594,6 @@ marett.cfd
 margatotoh.cfd
 margatroid112.click
 marginalia.world
-marginandmeaning.cfd
 marginvane.cfd
 mari7.cfd
 mari777id.cfd
@@ -49383,7 +48720,6 @@ mathilda.lat
 mathlessons.icu
 mathncoding.cfd
 maths-lesson.icu
-matildagreythorne.cfd
 matkahuoito.com
 matordul.icu
 mattervision.info
@@ -49528,7 +48864,6 @@ mc-swiftstaffing.cfd
 mc-talentforgexpro.cfd
 mc-visionarycareer.cfd
 mc-workassessment.cfd
-mc1z4af.cfd
 mc3jj.cfd
 mc3nl.cfd
 mc4imnn5mr.cfd
@@ -49751,19 +49086,14 @@ mehx3d.cfd
 mei6x9.cfd
 meiameia.cfd
 meifashalongsan.cfd
-meiguodianyingwawalian.cfd
 meiguokongjie.cfd
 meiguomianfeidianying.cfd
-meiguoyijihp.cfd
 meijianjituan.cfd
-meijingzhiwu2zaixianguankan.cfd
 meilck5c.cfd
 meilideluosimalin.cfd
 meilideluosimalin1.cfd
 meilidemitao.cfd
-meilideshuimitao.cfd
 meilidexiaomitao.cfd
-meilidexiaomitao3.cfd
 meilidexibanyanvlang.cfd
 meilidexibanyanvlang1.cfd
 meilijiaoshiyidalidianyingjiangshenmegushi.xyz
@@ -49774,17 +49104,13 @@ meimeinanpengyouid2.org.cn
 meimeinanpengyouid3.org.cn
 meimeinanpengyouid5.org.cn
 meimeinanpengyouid6.org.cn
-meimiao9.cfd
 mein-portal.info
 mein8v.cfd
 meinute.sbs
-meinvdianying.cfd
 meinvdpuke.com
 meinvjiujiu.cfd
-meinvtu.cfd
 meinvtuoguangyifu.cfd
 meinvtupian131.cfd
-meinvtupianxiu.cfd
 meinvweimeixiezhen.cfd
 meinvzaixian.cfd
 meiridasaid1.cc
@@ -49799,7 +49125,6 @@ meirrrrpppx.icu
 meirtli.com
 meishijiaocuosishangxiachuang.cfd
 meiweirenqizaixianguankan.cfd
-meixu7.cfd
 mejamaask.com
 mekalaperera.cc
 mekanikliquid1.my.id
@@ -49810,7 +49135,6 @@ melbet-arp27.cfd
 melbet-arp96.cfd
 melbet-atk79.cfd
 melbet-axr82.cfd
-melbet-bba71.cfd
 melbet-bko52.cfd
 melbet-bln59.cfd
 melbet-bsd76.cfd
@@ -49818,9 +49142,7 @@ melbet-bzy71.cfd
 melbet-ceo14.cfd
 melbet-cvh12.cfd
 melbet-dsb31.cfd
-melbet-dza93.cfd
 melbet-ebh63.cfd
-melbet-edl42.cfd
 melbet-eme78.cfd
 melbet-enj69.cfd
 melbet-fgo83.cfd
@@ -49829,7 +49151,6 @@ melbet-gep43.cfd
 melbet-gmq37.cfd
 melbet-gri88.cfd
 melbet-hed52.cfd
-melbet-how57.cfd
 melbet-ibp13.cfd
 melbet-iiu94.cfd
 melbet-isk81.cfd
@@ -49846,13 +49167,10 @@ melbet-kex75.cfd
 melbet-kgb28.cfd
 melbet-kjc64.cfd
 melbet-lgw94.cfd
-melbet-lrt14.cfd
 melbet-maroc-site.io
 melbet-mol98.cfd
 melbet-msi73.cfd
 melbet-myf15.cfd
-melbet-ncg93.cfd
-melbet-ned48.cfd
 melbet-ngf92.cfd
 melbet-nll81.cfd
 melbet-nlo49.cfd
@@ -49861,7 +49179,6 @@ melbet-nty75.cfd
 melbet-pat24.cfd
 melbet-pby27.cfd
 melbet-pfm56.cfd
-melbet-pwp78.cfd
 melbet-qdv66.cfd
 melbet-qlq76.cfd
 melbet-qlx29.cfd
@@ -49871,9 +49188,7 @@ melbet-qwx61.cfd
 melbet-rfx91.cfd
 melbet-ros46.cfd
 melbet-row81.cfd
-melbet-rzn56.cfd
 melbet-shw11.cfd
-melbet-shx96.cfd
 melbet-smi11.cfd
 melbet-sqg96.cfd
 melbet-swn64.cfd
@@ -49884,10 +49199,8 @@ melbet-tpm32.cfd
 melbet-tyg15.cfd
 melbet-ucv51.cfd
 melbet-ulp35.cfd
-melbet-umx95.cfd
 melbet-uwc47.cfd
 melbet-uxm25.cfd
-melbet-uzo23.cfd
 melbet-vad71.cfd
 melbet-vmi.top
 melbet-vml.top
@@ -49900,10 +49213,8 @@ melbet-wdf52.cfd
 melbet-wix24.cfd
 melbet-wlx12.cfd
 melbet-woa43.cfd
-melbet-wte17.cfd
 melbet-wyl47.cfd
 melbet-wzt89.cfd
-melbet-xbc28.cfd
 melbet-xbm72.cfd
 melbet-xgf39.cfd
 melbet-xys12.cfd
@@ -49922,7 +49233,6 @@ mellow-anchor.ws
 mellowcanvas.eu
 melo46app.icu
 melodramafilm.ru
-melodyworkshop.cfd
 melon-soft-hosting.com
 meloreacpenm.cfd
 melorista.icu
@@ -50001,7 +49311,6 @@ merdekawinid.cfd
 merdekawinid1.com
 merdovixa.pro
 mericguzelescortlar.cfd
-meridianbriar.cfd
 meridianfern.cfd
 meridianlegalservices.eu
 meridianquill.cfd
@@ -50107,7 +49416,6 @@ mfau4w.cfd
 mfc1ekh.cfd
 mfcrjjykprk.cfd
 mfcrjjykpzg.cfd
-mfcrjyspwz.cfd
 mfdy8.com
 mfeq6b1i.cfd
 mfg9ajs.cfd
@@ -50129,13 +49437,11 @@ mfowp8.cfd
 mfpa3.cfd
 mfpfz88c.cfd
 mfpx92mk.cfd
-mfpzxgkgqapp.cfd
 mfqplzvn.cloud
 mfxpktw.cfd
 mfxrtmvq.club
 mfyemk.help
 mfyv4n.cfd
-mfzxgksp.cfd
 mg0am7nx.cfd
 mg15bk5a.cfd
 mg1ts5.cfd
@@ -50145,9 +49451,7 @@ mg4gsavz.cfd
 mg525id.cfd
 mg5lqq.cfd
 mg8f9.cfd
-mg8jlzg.cfd
 mg8roe.cfd
-mga3tor.cfd
 mgaepqp.cfd
 mgc2zjg.cfd
 mgcbfqy.cfd
@@ -50181,7 +49485,6 @@ mgydo6.cfd
 mgyvpn.cfd
 mgzxu.help
 mh0geq.cfd
-mh0r8k8.cfd
 mh0tfd.cfd
 mh1lhw.cfd
 mh1njdnc.cfd
@@ -50230,23 +49533,17 @@ mi9vkoo7.cfd
 miahuntmgt.com
 miaizaixianguankan.cfd
 miamaitg.cfd
-mianfeiaiduanju.cfd
 mianfeichengren99yaokanzaixian.cfd
-mianfeichengrenduanju.cfd
 mianfeichengrenjie99yaowangye.cfd
-mianfeidapianguankan.cfd
 mianfeiduanju.cfd
-mianfeigaoqingxingbake.cfd
 mianfeiguankandapian.cfd
 mianfeiguankandianying.cfd
 mianfeikandapiana.cfd
 mianfeikandianyingdeyingshiapp.cfd
 mianfeikandianyingruanjian.cfd
-mianfeikandianyingwangzhan.cfd
 mianfeikanduanju.cfd
 mianfeikanhuangwangzhan.cfd
 mianfeikanmvdapiandeapp.cfd
-mianfeikanpianruanjian.cfd
 mianfeikanpianruanjianxiazai.cfd
 mianfeikanxianggangdapian.cfd
 mianfeiliulanqi.cfd
@@ -50316,7 +49613,6 @@ milan777.co
 milanobet.digital
 milaselitescortlar.cfd
 milbat.lat
-mileageandmaintenance.cfd
 milessafe.info
 milkm.cc
 mille.cfd
@@ -50440,7 +49736,6 @@ mj60kc.cfd
 mj65qpi.cfd
 mj80l9xt.cfd
 mj9cd.cfd
-mj9ktoj.cfd
 mjawg4md.cfd
 mjawgdmlw9.execute-api.us-east-2.amazonaws.com
 mjb8psv.cfd
@@ -50480,7 +49775,6 @@ mjyhnv.asia
 mjzsdr.icu
 mk0wk.cfd
 mk0y9qj0.cfd
-mk1tltxwq1.cfd
 mk2gv.cfd
 mk8crx5l.cfd
 mk8l55m4.cfd
@@ -50530,7 +49824,6 @@ ml5hfmb.cfd
 ml6py2lo.cfd
 ml7ay8lx.cfd
 ml91ldy01.icu
-ml9h9j6.cfd
 mlaosx8.cfd
 mlebet.lat
 mlh0d2x.cfd
@@ -50547,7 +49840,6 @@ mlnrrlst.cfd
 mlnspb.icu
 mlnsrlst.cfd
 mlov8sta.cfd
-mlowqd2x8kagsn9.icu
 mlpjgv.cc
 mlpzrbf.cfd
 mlqmvxtr.club
@@ -50580,8 +49872,6 @@ mmb66168.icu
 mmd.ink
 mmd66.cfd
 mmdkz16j.cfd
-mmdpyzxmfgk.cfd
-mmdzy5hjjjysmfzwzxgk.cfd
 mmei08.lat
 mmfgnxb.cfd
 mmfs0unk.cfd
@@ -50674,7 +49964,6 @@ mnwxfangka.lol
 mnxdco8h.cfd
 mnxdknk.cyou
 mnxteyne.cfd
-mnxw9v0z9w.cfd
 mny2aeg.cfd
 mnz2qds.cfd
 mo15uqa9.cfd
@@ -50700,13 +49989,10 @@ modal777id.cfd
 mode303id1.com
 modeleasysky.cfd
 modelpremium.vip
-modelrailnotebook.cfd
 modelsinbali.com
 modernanchorqx.top
-modernpulse.icu
 modernradar.icu
 modernwaysvkqp.com
-modestream.icu
 modestwagonpelican.cfd
 modhypicapk.com
 modrano.cfd
@@ -50804,7 +50090,6 @@ monsterk-vfx.icu
 montana88id.cfd
 montavira.icu
 monte77id.cfd
-montenegros.cfd
 montervex.com
 monteslot.click
 monthtoday.com
@@ -50843,7 +50128,6 @@ moresma-24.xyz
 moringa950.com
 morlen.cfd
 morningcove.cfd
-morningexposures.cfd
 morningnewswire24.com
 morningpress.icu
 morningupdatelas.pro
@@ -50861,8 +50145,6 @@ moseyfarshore.icu
 mosk-checi.ru
 mosk-chekk.ru
 mossfielddesign.cfd
-mossglenhollow.cfd
-mossledger.cfd
 mossparlor.com
 mossquarry.cfd
 mossridge.icu
@@ -50871,19 +50153,16 @@ mossvalehollowvknm.pro
 mossystudy.cfd
 most-app.site
 most-bet4.bet
-mostbet-frk66.cfd
 mostbet-hlq25.cfd
 mostbet-idr26.cfd
 mostbet-iid39.top
 mostbet-mid13.cam
 mostbet-nlz11.cfd
-mostbet-onp66.cfd
 mostbet-ooie1.icu
 mostbet-pvv71.cfd
 mostbet-qzw26.cfd
 mostbet-rni32.cfd
 mostbet-tjk23.cfd
-mostbet-wfs93.cfd
 mostbet-wgx53.cfd
 mostbet-zid89.sbs
 motens.cfd
@@ -50932,7 +50211,6 @@ mp2j2.cfd
 mp4moviezz.cfd
 mp66.icu
 mp777.lat
-mp7unn2.cfd
 mp8dfsk4.cfd
 mp9j2ftp.cfd
 mpagrinamnassos.biz
@@ -51200,7 +50478,6 @@ mscw-vscm.ink
 mscy3g.cfd
 msd0v.cfd
 msdftr.icu
-msdle88.cfd
 msdnmaxru.cfd
 msdtsp.icu
 mseoduccoreinc.ink
@@ -51221,7 +50498,6 @@ mslmq5.cfd
 msmrs8if.cfd
 msniui99.cfd
 mssu1st7.cfd
-mssygbs.cfd
 msvdyud.cfd
 msvkjhp.cfd
 msxcvzzs.cfd
@@ -51296,7 +50572,6 @@ muckpale.cfd
 mucurescortdiyari.cfd
 mudahtotoh.cfd
 mudanyagercekescortlar.cfd
-mudl9d6.cfd
 mudurnuescortkizlar.cfd
 mueilai23.cfd
 muf3sbc.cfd
@@ -51440,11 +50715,9 @@ muzukic.icu
 muzur.lat
 muzzaro.icu
 mv17nmkj.cfd
-mv58dco.cfd
 mv5ajp.cfd
 mv5lt.cfd
 mv6ss9u.cfd
-mv74pfu.cfd
 mv7ayxn.cfd
 mv84pl.cfd
 mv938y.cfd
@@ -51624,7 +50897,6 @@ mxrte.cyou
 mxrtil.com
 mxs0c7.cfd
 mxs1y16y.cfd
-mxt5qfj.cfd
 mxtle.cyou
 mxtle.xin
 mxtqa.cfd
@@ -51655,7 +50927,6 @@ mxwro.ink
 mxwte.cyou
 mxwys0.cfd
 mxx88.lat
-mxxlshiyazhoumahaishiouma.cfd
 mxycq6kv2b.cfd
 mxydnkm.cfd
 mxzka.cfd
@@ -51732,7 +51003,6 @@ myevmlti.firebaseapp.com
 myevmlti.web.app
 myexchange.pro
 myfacetimesex.cfd
-myfarmersonline.icu
 myfilesigner.cfd
 myg19p.cfd
 mygleeva.com
@@ -51795,9 +51065,7 @@ myqro.ink
 myqte.ink
 myr9rdf.cfd
 myrambler.icu
-myrangebk.icu
 myrblevonag.pro
-myrd2wp.cfd
 myrecordsinsight.lat
 myregentbk.icu
 myreturncashbackid6242.com
@@ -51924,7 +51192,6 @@ n044878.icu
 n058j443.cfd
 n05h1xup.cfd
 n08pxokk.cfd
-n0a8jar.cfd
 n0cbucq9.cfd
 n0d5q0o0.cfd
 n0dj89.cfd
@@ -51963,7 +51230,6 @@ n1i4s.cfd
 n1ixdn.cfd
 n1jazm.cfd
 n1jhda.cfd
-n1koruma.icu
 n1l6vh.cfd
 n1m7u.cfd
 n1u0r2j.cfd
@@ -52061,7 +51327,6 @@ n5hfhnp4z1.cfd
 n5i4de.cfd
 n5ins6.cfd
 n5ptr.cfd
-n5r1v0a.cfd
 n5tc5m21.cfd
 n5v6d.cfd
 n5veo.cfd
@@ -52096,7 +51361,6 @@ n6tzs.cfd
 n6u6cd.asia
 n6w9h3io.cfd
 n6winy.cfd
-n6wis.cfd
 n6wq21.cfd
 n6x435.cfd
 n71oss2.cfd
@@ -52157,7 +51421,6 @@ n9433.cfd
 n9461pd1.cfd
 n97hhgep.cfd
 n97yp6nd.cfd
-n98rw47.cfd
 n999j3an.cfd
 n9crlfg5.cfd
 n9famapx.cfd
@@ -52229,7 +51492,6 @@ nagt88.lat
 nahmdi.icu
 nahuelcuis.cfd
 naiisr-nl.online
-nailandnotch.cfd
 nailbbs.com
 nairabetonlinecryptocasino.icu
 nairaoil-ai.info
@@ -52272,14 +51534,10 @@ nanasst.cfd
 nanast.cfd
 nanast.icu
 nanastogelh.cfd
-nanbiannv.cfd
 nancerlend.xyz
 nannandianying.cfd
-nannangay.cfd
 nannangaytongxinggayliangnan.cfd
-nannanhwen.cfd
 nannvliangrenshijiedi100ji.xyz
-nannvpapawangzhan.cfd
 nannvshengduiduipeng.cfd
 nanono.cfd
 nanpengyoumamadegaoqingshangid1.org.cn
@@ -52294,9 +51552,7 @@ nanshengnvshengcao.cfd
 nanshengvshengdazuozhan.xyz
 nanyikangjudewenrou.cfd
 nanyu.icu
-nanzhucaohandexiaoshuo.cfd
 naodayee.com
-naojiaoxinshenwen.cfd
 naomeinvjiaoxin.cfd
 napg4m.cfd
 naphi.cfd
@@ -52322,7 +51578,6 @@ nasvepaet.cfd
 nasvepaet.skin
 natalina.cfd
 natbem.digital
-nathanielhartwick.cfd
 natiebads.com
 nationalchroniclle.xyz
 nationaleloan.com
@@ -52354,7 +51609,6 @@ navyra.cfd
 nawe0.cfd
 naxbhoy.cfd
 naxoratechnologies.info
-naxp3co.cfd
 nayishuruat.info
 nayiviv.icu
 naz3cei.cfd
@@ -52389,11 +51643,9 @@ nbhkpviz.cfd
 nbjkbkhjbh54.cfd
 nbjqzrsk.cfd
 nblogleu.icu
-nblp2fp.cfd
 nbqmny.icu
 nbr0ha14.cfd
 nbsc-swcxa.tech
-nbtiro0.cfd
 nbtjwsv.cfd
 nbtqz1.cfd
 nbtxrqv.cfd
@@ -52460,7 +51712,6 @@ ndaw26.cfd
 ndbeior.com
 ndchm6.cfd
 ndcijma.cfd
-nddsp.cfd
 nddzxsp.cfd
 nde6hnm.cfd
 ndgfasdg.lat
@@ -52477,7 +51728,6 @@ ndlg5b.asia
 ndmp5.cfd
 ndn6hkj.cfd
 ndob31.cfd
-ndof41g.cfd
 ndoyev276x-dot-mmanalytics2.appspot.com
 ndp2syg.cfd
 ndprbkv.cfd
@@ -52525,8 +51775,6 @@ necto.icu
 ned06i.asia
 nederslotnl.cfd
 needforspin76.com
-needleandnotebook.cfd
-needleandrecord.cfd
 needoh-lt.com
 neerar4v.cfd
 neermdq.cfd
@@ -52550,7 +51798,6 @@ negsam.icu
 negugupi.icu
 negy0rlhn7.execute-api.us-east-2.amazonaws.com
 nehiwawu.icu
-neighbourhoodtrade.cfd
 neir0x.cfd
 nek2yqpd.cfd
 nekexg7z.cfd
@@ -52569,7 +51816,6 @@ nemekan.cfd
 nemubosa.cfd
 nenahraditelni.sk
 nenb2z.cfd
-nencaoyiquerquzaixian.cfd
 nengnn.cfd
 nentnetcaps.lat
 neo3631-1.cfd
@@ -52623,8 +51869,6 @@ net-zylsyu.cfd
 net0tb8w.cfd
 net4dh.cfd
 netacad.lat
-netandnotebook.cfd
-netandriver.cfd
 netbox-app.icu
 netcapitals.lat
 netcinez.lat
@@ -53026,7 +52270,6 @@ nfphqks2.cfd
 nfqplvzn.cloud
 nfqvj87g.cfd
 nfqxryh.cyou
-nfrfarma.icu
 nfso5w.cfd
 nftjfvt.cfd
 nfw6qmg.cfd
@@ -54483,22 +53726,15 @@ nianqingdejiefuzaixianguankan.cfd
 nianqingdelaoshi.cfd
 nianqingdemama6.cfd
 nianqingdemamahanguo.cfd
-nianqingdemamazaixian.cfd
-nianqingdemamazaixianguankan.cfd
 nianqingdemuqin3zaixianguankan.cfd
 nianqingdemuqin8.cfd
-nianqingdemuqinhanguodianying.cfd
-nianqingdemuqinhanju.cfd
-nianqingdemuqinzaixianbofang.cfd
 nianqingdenvpengyouwuziid1.cfd
 nianqingdenvpengyouwuziid1.garden
 nianqingdenvpengyouwuziid1.living
 nianqingdenvpengyouwuziid2.living
 nianqingdeqizi.cfd
-nianqingdesaozi3.cfd
 nianqingdesaozi6.cfd
 nianqingdesaozizaixian.cfd
-nianqingmuqinzaixianguankan.cfd
 nianqingnvpengyoude5ziid1.org.cn
 nianqingnvpengyoudesiziid1.hair
 nianqingnvpengyoudesiziid1.shop
@@ -54525,7 +53761,6 @@ nianqingpengyouliuziid6.org.cn
 nianqingpiaoliangdenvpengyouid1.com.cn
 nianqingpiaoliangdenvpengyouid1.org.cn
 nianqingpiaoliangdenvpengyouid2.org.cn
-nianqingsaozi.cfd
 nianqingshanliangnvhaiid1.org.cn
 nibatace.icu
 nibe7.cfd
@@ -54533,7 +53768,6 @@ nibisup.icu
 nic46bl4.cfd
 nic8bml.cfd
 nicetimes.cfd
-nicholasfernwell.cfd
 nicollettett.com
 nid0e.top
 nid2ydbaudqdi82rhu8abdqyd9.top
@@ -54752,11 +53986,9 @@ nmb8ap.cfd
 nmbobo302.icu
 nmbomjc.cfd
 nmcid1.buzz
-nmd9zjl.cfd
 nmdfv.lat
 nmdsw.lat
 nmeypuj.cfd
-nmf5i79.cfd
 nmghb.com
 nmhmjm.asia
 nmiiwb.click
@@ -54879,7 +54111,6 @@ nobarid9.com
 nobid1.asia
 noblepathmarketing.com
 nobmw.cfd
-nobpanel.cfd
 nodaro.cfd
 node-slate.com
 nodedeliverys.icu
@@ -54890,7 +54121,6 @@ nodeshift.icu
 nodesremna2.cfd
 nodex1-pisang123.cfd
 nodna.cfd
-noetjsu.cfd
 nofz4s.cfd
 nogd77.lat
 nogh88.lat
@@ -54940,7 +54170,6 @@ noosadestinations.com
 nopayid777.top
 nopitor.cfd
 noprinc.icu
-noproblempro.icu
 nopurub.icu
 nor777.lat
 nora-vilnius.com
@@ -54961,7 +54190,6 @@ nore-part.hair
 nore-part.sbs
 nore-part.skin
 norejim.icu
-norelden.cfd
 norespaet.skin
 norevella.icu
 norevialantis.com
@@ -54983,12 +54211,10 @@ northgameappc.icu
 northharborqx.com
 northharvest.cfd
 northmb.icu
-northmeadownews.cfd
 northsagemeadowvkw.pro
 northstarathome.icu
 northstarhealth.cfd
 northstudy.cfd
-northwardweekends.cfd
 northwiremedia.com
 northwoven.cfd
 nortv6.cfd
@@ -55008,7 +54234,6 @@ notchy.cfd
 note88.cfd
 notecrestlune.cfd
 notepark.top
-notfir.cfd
 noticemb.homes
 noticialuz.pro
 noticiasdemadrid24.com
@@ -55052,15 +54277,12 @@ novaprogress.pro
 novaraqa.icu
 novarenda.icu
 novarendi.icu
-novarivo.icu
-novaspectrum.icu
 novastackk.icu
 novaterrasystems.ink
 novatorika.online
 novaxsrn.xyz
 novelin.cfd
 novellairs.com
-novelnotebook.cfd
 novepaet.hair
 novepaet.skin
 novinapuls.pro
@@ -55101,7 +54323,6 @@ npasasteslntag.cc
 npazyma.cfd
 npb8ovl.cfd
 npbf1v.cfd
-npbiz9fmkm.cfd
 npbwzrql.cloud
 npd6wx8z.cfd
 npe40q.cfd
@@ -55480,7 +54701,6 @@ nuzisengimas.cfd
 nv3bxvg9.cfd
 nv77id.cfd
 nvaapj.icu
-nvaowl2.cfd
 nvboogx8.cfd
 nvdkzn8t.cfd
 nve0srh.cfd
@@ -55592,9 +54812,7 @@ nvqzple.cloud
 nvqzshr.cfd
 nvr909evxz9vdaute9667g2qxhid146g.org
 nvrendemimizaixianguankanhanjumianfei.xyz
-nvrenhd.cfd
 nvrenhuangdilogotupian.cfd
-nvrenluchusimibuwei.cfd
 nvrenrangnanrenmozijidetoushishenmeyisi.xyz
 nvrenshipin.com
 nvrka.ink
@@ -55602,13 +54820,11 @@ nvrke.cfd
 nvrpi.cloud
 nvrr4z5u.cfd
 nvs-dgm.info
-nvshengbeinanshengcao.cfd
 nvshengcaonansheng.cfd
 nvshengsushe2zaixianguankan.cfd
 nvshengsushesi.cfd
 nvsi1.cfd
 nvsxeo.icu
-nvtongxiaoshuo.cfd
 nvv5skm.cfd
 nvwangdiaojiao.cfd
 nvwgrja.cyou
@@ -55719,7 +54935,6 @@ ny2svr3rw.icu
 ny3mbr.cfd
 ny43r3.cfd
 ny7vqj.asia
-ny829sa.cfd
 ny9yreee0k.cfd
 nya2hyi.cfd
 nyc1ljf.cfd
@@ -55728,7 +54943,6 @@ nyctelaris.cfd
 nye2kh.cfd
 nyekampenhout.be
 nyfnl1xb.cfd
-nyfrni8d.cfd
 nyhxzilq.cfd
 nykvtbz.cyou
 nyl0epx.cfd
@@ -55855,7 +55069,6 @@ o1keqw.cfd
 o1lqc.cfd
 o1mfz2h2h9.execute-api.us-east-1.amazonaws.com
 o1n9i3pgony0mkk.icu
-o1stht.cfd
 o1tmg1tt.cfd
 o1vsn5k3.cfd
 o1x9a6.cfd
@@ -56059,16 +55272,13 @@ oa3ij.cfd
 oa83af.cfd
 oa8qpga4.cfd
 oabplao1.cfd
-oacon-struction.cfd
 oacr3m.cfd
 oad0pqs.cfd
 oagm1xp1.cfd
 oaid4.top
 oajxlmg.cfd
 oakandfern.icu
-oakfoundry.cfd
 oakmatrix.cfd
-oakmereinteriors.cfd
 oakrelay.cfd
 oakridge-goldenvale.cfd
 oakridgeprint.cfd
@@ -56091,7 +55301,6 @@ oasis-blue-escape.online
 oasissgameonline.com
 oasmtacaita.com
 oathcloud.icu
-oatmealobelisk.icu
 oau0rjp.cfd
 oaun9g.cfd
 oauth.my
@@ -56099,7 +55308,6 @@ oav8e5bx.cfd
 oavj1.cfd
 oawtnaccaota.com
 oawvhd8c.cfd
-oawz6o6.cfd
 oayfi53q.cfd
 oaz5roy.cfd
 oaztmcautoaca.com
@@ -56206,7 +55414,6 @@ obu1qj.cfd
 obudoju.icu
 obv5h.cfd
 obvxtrkm.ink
-obzwsqt.cfd
 oc4rp2.cfd
 oc5nxj.cfd
 oc6ui.cfd
@@ -56222,7 +55429,6 @@ occasio7118.icu
 occasio7252.icu
 occasio7877.icu
 occasio952.icu
-occasionflare.icu
 ocd4b.cfd
 ocdiihe.cfd
 oceanescape.cfd
@@ -56256,7 +55462,6 @@ ocornv2c.cfd
 ocp7aze.cfd
 ocqc3hes.cfd
 ocqsml.cc
-ocqx9.cfd
 octopusia.com
 ocx6sux.cfd
 ocx85a.cfd
@@ -56532,7 +55737,6 @@ ohl9w.cfd
 ohlaoai.cfd
 ohm5d9.cfd
 ohmx2c.cfd
-ohnfzb1.cfd
 ohowfuh.cfd
 ohq65.cfd
 ohr1ojd.cfd
@@ -56593,7 +55797,6 @@ oinxks.ocry.com
 oinxtfne.cfd
 oiqbkcl.cfd
 oiqnpb.icu
-oiritqucauyq.com
 oirnx.lflinkup.com
 oisf8c.asia
 oisrk.icu
@@ -56711,7 +55914,6 @@ olaadelivery.com
 olaycasino.cfd
 olaylink.com
 olbet.lat
-oldcarweekends.cfd
 oldf88.asia
 oldmaid24.com
 olduax.cc
@@ -56738,7 +55940,6 @@ olicijosprotokolai.tech
 olicijossesija.info
 olicijosvp.info
 olifejaa.lt
-oliveandoven.cfd
 olivestudy.cfd
 olivexa.cfd
 olivivoutlet.icu
@@ -56747,7 +55948,6 @@ oljv8eu.cfd
 ollo4did.cfd
 ollo8.cfd
 olmg96.cfd
-olmz33f.cfd
 olnynie.cfd
 olo4dh.cfd
 oloadmn.vip
@@ -56977,7 +56177,6 @@ online-game-best629.cfd
 online-group.pro
 online-group.space
 online-id4839.click
-online-identifikation.icu
 online-joker.cfd
 online-lithuania-casino.com
 online-lithuaniacasino.com
@@ -57134,7 +56333,6 @@ openfieldzvp.info
 openform-roomssealid17891.com
 openfrontier.icu
 openheadlinesktvp.com
-openingshiftnotes.cfd
 openjournalsolutions.com.br
 openliquid.space
 openmeadowgo.lat
@@ -57269,7 +56467,6 @@ orbitmeadow.cfd
 orbitpy.icu
 orca88.net
 orcaswithorbs.icu
-orchardandearth.cfd
 orchardquill.cfd
 orchatdelyf.info
 orchestragrands.com
@@ -58251,7 +57448,6 @@ ourvilnius.info
 ous78t.cfd
 oushishaonvgaoqingbizhi.cfd
 ousmfc.icu
-outdooralmanac.cfd
 outfat.cfd
 outfitlk.cfd
 outlet-velera.icu
@@ -58321,7 +57517,6 @@ ow0xr.cfd
 ow19s.cfd
 ow2o9a.cfd
 ow3k15.cfd
-ow53682.cfd
 ow5wf9m4.cfd
 ow6cmru1.cfd
 ow6t0.cfd
@@ -58360,7 +57555,6 @@ ox41g498.cfd
 ox6tjddg.cfd
 ox758.cfd
 ox8uubov.cfd
-ox8vihf.cfd
 ox90abcf.cfd
 oxalyloxwort.cfd
 oxano.cloud
@@ -58375,7 +57569,6 @@ oxggfqr.cfd
 oxgrwo.cfd
 oxh87.cfd
 oxid4qx4.top
-oxiqzxe.cfd
 oxjgso.cfd
 oxk8fer.cfd
 oxkaytwxua.icu
@@ -58439,14 +57632,12 @@ ozaqeuwe.cfd
 ozavb8l.cfd
 ozbbe4ot.cfd
 ozbekistonda-ishlash.xyz
-ozcasrumarrt736846missbel9382093.icu
 oze92h.cfd
 ozecala.icu
 ozgpe.cfd
 ozimmiadvisors.com
 ozj2t7.cfd
 ozkfrtgcacypgpoczf.digital
-ozleify.cfd
 ozlvh.cfd
 oznoq2na.cfd
 ozonlies.online
@@ -58569,7 +57760,6 @@ p38s0e.cfd
 p3cbzl.cfd
 p3cjn.cfd
 p3dfgco.cfd
-p3dw94g.cfd
 p3e2gl.cfd
 p3f6hn.cfd
 p3gzy.cfd
@@ -58739,7 +57929,6 @@ pablotenedor.cfd
 pabmqu.buzz
 pabujese.icu
 pac4dok.cfd
-paceportside.icu
 pacificpremiersb.com
 packagepaymentservlcc.com
 paclaougus.digital
@@ -58790,7 +57979,6 @@ pagoscenter.lat
 pagrion.cfd
 pahala4did1.com
 paham777id1.com
-pahi6tv.cfd
 pai77h.cfd
 paid2day.ai
 paid2playgames.online
@@ -58895,8 +58083,6 @@ paperapp.cc
 paperdaosxyz.digital
 paperdaoxyz.digital
 paperflock.cfd
-paperfoldstudio.cfd
-paperplanelearning.cfd
 paperstrategy.digital
 papertade.digital
 papertades.digital
@@ -59132,9 +58318,7 @@ paus188id.cfd
 paus4did.cfd
 pausp.cfd
 pausum.cfd
-pausuv.cfd
 pauuvp.click
-pavilionpages.cfd
 pavmsm.digital
 pawkiercapaciouees.info
 pawmail.cfd
@@ -59284,7 +58468,6 @@ pbdc-gh.com
 pbdq457k72.execute-api.us-east-1.amazonaws.com
 pbe1tgc.cfd
 pbe888.lat
-pbeoiio.cfd
 pbg4jptrk.com
 pbgf0h1.cfd
 pbh9er.cfd
@@ -59371,7 +58554,6 @@ pdd2sbb.cfd
 pdd688.icu
 pddfch.cfd
 pddobon.cfd
-pdfhost.icu
 pdfscan-cloud.icu
 pdh5kuj.cfd
 pdj6b.cfd
@@ -59394,7 +58576,6 @@ pe2swn.cfd
 pe30i1.cfd
 pe34gx9i.cfd
 pe3c7m.cfd
-pe510dku6m.cfd
 pe58qp3pzb.execute-api.us-east-1.amazonaws.com
 pe63f.cfd
 pe990.cfd
@@ -59435,7 +58616,6 @@ pegabivo.icu
 pegj622e7rjv.cfd
 peichuangbaomu35suiayiyibanduoshaoqianyigeyue.xyz
 peid907.boats
-peifundosdein.cfd
 peiqian-jichang.lat
 peiqianjichangclash.lat
 peisjaooseuw.cfd
@@ -59452,7 +58632,6 @@ pelysakorum.pro
 penaman.icu
 penaretodic.asia
 penci1s.net
-pencilcasejournal.cfd
 pencilpeplum.cfd
 pend749-579.com
 pendaftaran.net
@@ -59483,7 +58662,6 @@ pengyoudemama8.cfd
 pengyoudemama9.cfd
 pengyoudemamahanguodianying.cfd
 pengyoudemamahanju.cfd
-pengyoudenver.cfd
 pengyoudenvpengyou.cfd
 pengyoudenvpengyou6ziid1.org.cn
 pengyoudenvpengyouliuziid.cfd
@@ -59504,12 +58682,10 @@ penjagaa.cfd
 penldleflnance.digital
 pensioenfondsen-veiligheid-lnfo.help
 pensionwickmere.cfd
-penthara.cfd
 pepee.cfd
 pepetotoh.cfd
 pepoii.info
 pepotzq.cfd
-pepperandplate.cfd
 pepperstonex.cfd
 peptidai.com
 peptislt.com
@@ -59575,7 +58751,6 @@ pescariaboa.icu
 pesgslotid1.com
 pet-24golos365.ru
 pet24-golos365.ru
-petalpetjournal.cfd
 petcohealth.cfd
 peteclarke.com
 petir338.info
@@ -59624,7 +58799,6 @@ pfounds75920.com
 pfprzgjo.cfd
 pfpwl3.cfd
 pfq0pbo.cfd
-pfrxreo.cfd
 pfsasw.ink
 pfsdlw.icu
 pfu0ufr.cfd
@@ -59657,7 +58831,6 @@ pggz6a.cfd
 pghym2.cfd
 pgid88.xyz
 pgj7rrl.cfd
-pglvft8.cfd
 pgm2u.cfd
 pgngy6.cfd
 pgo2aoq.cfd
@@ -59735,11 +58908,9 @@ pi-zamowienie135135.cfd
 pi660k.cfd
 pi6wtf.cfd
 pi7jte.cfd
-pianoandporch.cfd
 pianochn.cfd
 piaohuadianyingwang.cfd
 piaoliangdexuejie.cfd
-piaoliangdeyuebeitiaomafei.cfd
 piaoliangnvlinju.cfd
 piaoliangnvxuesheng.cfd
 piaoliangyoushanliangdeguniang.cfd
@@ -59777,7 +58948,6 @@ pidayite.icu
 pidoresokes.asia
 pidshz1y.cfd
 pie7fd.cfd
-pie7r3b.cfd
 pienemtielemumi.my
 pieos.sbs
 piercool.site
@@ -59892,7 +59062,6 @@ pixentis.cfd
 pixentora.cfd
 pixiblue.com
 pixlab.cfd
-pixshine.cfd
 piytio.icu
 pizarroovalle.cfd
 pizono.cfd
@@ -60092,9 +59261,7 @@ pl-paypay-ok.cfd
 pl-paypay-okey.cfd
 pl-payu-order-7395292.cfd
 pl-playstation-5-slim-konsola.cfd
-pl-playstation-5-slim-naped.cfd
 pl-playstation-5-slim-pad-kable.cfd
-pl-playstation-5-z-padem-1tb-ssd.cfd
 pl-servicepldigital7496284.cfd
 pl-zamow-id817412412.cfd
 pl-zamow-id98325.cfd
@@ -60268,7 +59435,6 @@ pm0qrf.cfd
 pm3tzt.cfd
 pm4oeh8d.cfd
 pm5l0o.cfd
-pma6w.cfd
 pmaud0.cfd
 pmbkg66.cfd
 pmdxa.ink
@@ -60324,7 +59490,6 @@ poatvieps.com
 pobedasru.cfd
 pocaritogelh.cfd
 pochtatest.icu
-pochtatop.icu
 pochtawork.icu
 pocketdeals.cfd
 pocketopshenx.com
@@ -60368,10 +59533,8 @@ poker8.info
 pokerdom-buw76.cfd
 pokerdom-csr59.cfd
 pokerdom-drt84.cfd
-pokerdom-fwy97.cfd
 pokerdom-glo33.cfd
 pokerdom-idl18.cfd
-pokerdom-nyf82.cfd
 pokerdom-nyt55.cfd
 pokerdom-ohf15.cfd
 pokerdom-ota28.cfd
@@ -60380,7 +59543,6 @@ pokerdom-sdn58.cfd
 pokerdom-taj44.cfd
 pokerdom-wkk36.cfd
 pokerdom-yjg28.cfd
-pokerdom-zuu36.cfd
 pokerdom8390.casino
 pokesperson.cfd
 pokibaw.com
@@ -60517,13 +59679,9 @@ porngrid18.info
 pornkse2.cfd
 pornmovs.cfd
 porno-videoonline.cfd
-pornofm19.cfd
-pornofm8.cfd
 pornographer.com
-pornohellx19.cfd
 pornohikaye372.cfd
 pornoizle.cfd
-pornoizleoo13.cfd
 pornoncssiiiki2.cfd
 pornovideos.cfd
 pornoxxx.cfd
@@ -60641,7 +59799,6 @@ postamagyar.online
 postao.buzz
 postav.top
 postbackbot.website
-postcardmeadow.cfd
 postcorp.cfd
 poste-djz.top
 poste-ma.com
@@ -60706,7 +59863,6 @@ postplatbacz.com
 postpwi.top
 postreviewbank.cc
 postrex.cfd
-postrise.icu
 postroup.click
 posts-lt.top
 postsl.cfd
@@ -60738,7 +59894,6 @@ potgov.lol
 potostevasak.com
 potsovanat.com
 potsovaneat.com
-pottingbenchjournal.cfd
 poufne-pl.icu
 pouleraenima.pro
 powdersafaris.com
@@ -60748,7 +59903,6 @@ poweloskana.pro
 powerpeak.cfd
 powerslotx.pro
 powimiye.icu
-pox4aux.cfd
 poyadero.icu
 poz7h.cfd
 pozadavekid124078-cz.click
@@ -60802,7 +59956,6 @@ ppppeeiiil.icu
 pppppttapp.icu
 ppsfsv.ink
 ppstreamgo.cfd
-ppts4am.cfd
 ppur7.cfd
 ppv88id.cfd
 ppvaw4.cfd
@@ -60817,7 +59970,6 @@ pq4lqw.asia
 pq4ok.cfd
 pq5c5h.cfd
 pq5ig.cfd
-pq72oo2.cfd
 pq8ig2.cfd
 pq8kg.cfd
 pqbgy3.cfd
@@ -60868,7 +60020,6 @@ pr30uf.cfd
 pr33tid3.shop
 pr3jo.cfd
 pracjuem.com
-practicalpurse.cfd
 prada188com.cfd
 prada188id.cfd
 prada99.cfd
@@ -61043,7 +60194,6 @@ primecrestdigital.cfd
 primecurrent.icu
 primeharborworks.cfd
 primehub59.cfd
-primejournal.icu
 primemembersnotice.com
 primeplay.cfd
 primeridge.icu
@@ -61147,7 +60297,6 @@ process-reg024.com
 process-verlfecation.help
 proconsultxzkn.pro
 procula.com
-procurementdashboard.icu
 prod-lnfo.com
 prod.icu
 prodaili.icu
@@ -61171,10 +60320,8 @@ profilistic.online
 profilistic.site
 profills.online
 profillscartons.com
-profiprogg.icu
 profitablemarket.cfd
 profitflow.icu
-profitpanelka.cfd
 proforcedefence.top
 profvpn.cfd
 profy.me
@@ -61267,6 +60414,7 @@ protokoiep.info
 protokoiiai-e-p.info
 protokoiiaiepoii.info
 protokoiiaiepoiicja.info
+protokoio-iv.lat
 protokoios.info
 protokol.academy
 protokol.lat
@@ -61316,7 +60464,6 @@ prsn4h.cfd
 prtdoisxer.cfd
 prtokoiaiepoi.info
 prufbot-id1001.click
-prugurtat.cfd
 pruskocavm.lat
 prviinius.info
 prvla.cyou
@@ -61387,7 +60534,6 @@ pt6hbs.cfd
 pt6ldw87.cfd
 pt777com.cfd
 pt777id.cfd
-pt7hxwe.cfd
 pt7ki2wimj.cfd
 pt8.lat
 pt8lpw.cfd
@@ -61457,7 +60603,6 @@ pucov.icu
 pucuk4did1.com
 pudgy-santavote.cfd
 pufiwuj.icu
-pugswithpuzzles.icu
 pugtotoh.cfd
 puh3b.cfd
 puholv.icu
@@ -61588,7 +60733,6 @@ pwrz.cloud
 pws-nordic.com
 pws6dk.cfd
 pwsnordics.org
-pwszpy.icu
 pwtqd73c.cfd
 pwtt6f6k.cfd
 pwvqzbn.cfd
@@ -61649,7 +60793,6 @@ pykpw39e.cfd
 pylr3w.cfd
 pym76rz6nt.cfd
 pyprefund.com
-pyq1hbl.cfd
 pyramid168.com
 pyramid888-vip.com
 pyramid888.cyou
@@ -61701,7 +60844,6 @@ pzv9fkm.cfd
 pzwxfangka.lol
 pzxqa.ink
 pzxra.ink
-pzyvg44.cfd
 pzzsqo.help
 pzzxfvc.cyou
 q-apark-dk.buzz
@@ -61724,7 +60866,6 @@ q0dldg.cfd
 q0dmg3.cfd
 q0dqq.cfd
 q0e3st.cfd
-q0ejhvn.cfd
 q0g4h.cfd
 q0jk4x.cfd
 q0qyeu.cfd
@@ -61739,7 +60880,6 @@ q16uunrv.cfd
 q19id2i.boats
 q1h47.cfd
 q1i32pt6.cfd
-q1ieos1t.cfd
 q1jvw.cfd
 q1k4pxxt.cfd
 q1k5zk.cfd
@@ -61805,7 +60945,6 @@ q3vhs9.cfd
 q3w1ao.cfd
 q3xnh.cfd
 q3xnj8uv3a.execute-api.us-east-2.amazonaws.com
-q3y34v1aju.cfd
 q406b2gi.cfd
 q41qcs.asia
 q48gxi.cfd
@@ -61833,7 +60972,6 @@ q594ec00.cfd
 q59774.cfd
 q5b3q.cfd
 q5bkb.cfd
-q5e7crz.cfd
 q5ghs.cfd
 q5h7re99.cfd
 q5hg5.cfd
@@ -61899,7 +61037,6 @@ q7mei.cfd
 q7sz92i3s7.cfd
 q7t1z8.cfd
 q7udg0gi.cfd
-q7ukez8.cfd
 q7uvx.cfd
 q7uvz.cfd
 q7yra4cv.cfd
@@ -62065,7 +61202,6 @@ qczyac.cfd
 qd10o.cfd
 qd4bvs.cfd
 qd5j0iy8.cfd
-qd5jrqy.cfd
 qd6k11fq.cfd
 qd821id5.app
 qd8ixl.cfd
@@ -62110,7 +61246,6 @@ qehid1k.cn
 qej0ndm.cfd
 qekhzevc.cfd
 qel7rld3.cfd
-qelvani.icu
 qelvanto.cfd
 qelvarisnuv.cfd
 qelvexzunaro.info
@@ -62323,7 +61458,6 @@ qj90p6ge.cfd
 qjfz2cxx.cfd
 qji030.asia
 qjirxb.help
-qjjmd7k.cfd
 qjkre.cfd
 qjl92a.cfd
 qjm5zgy.cfd
@@ -62554,7 +61688,6 @@ qowi20so.cfd
 qp1bmr9w.cfd
 qp1nv6bs.cfd
 qp28jc02.cfd
-qp2ew4a.cfd
 qp3dhy7i.cfd
 qp3uh.cfd
 qp5efg.cfd
@@ -62780,7 +61913,6 @@ qu1h3w.cfd
 qu2plf.cfd
 qu314z0u.cfd
 qu3kr.cfd
-qu484oz.cfd
 qu4n3pb9.cfd
 qu5mu.cfd
 qu69jw.cfd
@@ -62813,7 +61945,6 @@ qucrt.help
 qudmz7e5.cfd
 qudu3g67rf.cfd
 qudvxrf.cfd
-queaposta.cfd
 queaura.cfd
 queaux.cfd
 quebrilha.cfd
@@ -62838,20 +61969,17 @@ queentrega.cfd
 quefaca.cfd
 quefacil.cfd
 quefechado.cfd
-quefechou.cfd
 quefeio.cfd
 quefina.cfd
 quefirma.cfd
 quefoco.cfd
 queganha.cfd
 quegelo.cfd
-quegera.cfd
 quegeraminuto.cfd
 quegole.cfd
 quehost.cfd
 quejogo.cfd
 quelize.cfd
-quemanda.cfd
 quemar.cfd
 quemarca.cfd
 quemelhor.cfd
@@ -62861,7 +61989,6 @@ quenagociais.cfd
 quendalos.icu
 quendrix.icu
 quenote.cfd
-quenova.cfd
 quenzar.cfd
 queobra.cfd
 queoleo.cfd
@@ -62872,14 +61999,12 @@ quepeso.cfd
 queplaneja.cfd
 quepoupe.cfd
 queprodutivo.cfd
-quepuxa.cfd
 quercanilop.top
 querecebe.cfd
 querende.cfd
 queresolve.cfd
 querssn.icu
 queryquantgridnet.cfd
-quesai.cfd
 quesaldo.cfd
 quesejavende.cfd
 queserve.cfd
@@ -62891,7 +62016,6 @@ quesos.cfd
 questopslot.cfd
 questxmasnow.cfd
 questxtopmas.cfd
-quetal.cfd
 quetoal.cfd
 queumvolume.cfd
 quevalemais.cfd
@@ -63850,12 +62974,9 @@ quickqzwv.cfd
 quickqzxf.cfd
 quickqzzc.cfd
 quid8y83.top
-quietalbumclub.cfd
 quietbreeze.icu
-quietcoastguide.cfd
 quietcrestcovpx.pro
 quietgrove.icu
-quietroomstudio.cfd
 quietvalleyjw.info
 quiksecur.com
 quilaisahumerios.lat
@@ -63888,7 +63009,6 @@ quqfmn.buzz
 qurb7v.cfd
 qure8.cfd
 quro-play-br.cfd
-qusanqu.cfd
 qusantix.cfd
 qutapeno.icu
 qutrebtqmtbvic.cfd
@@ -63941,7 +63061,6 @@ qvzpi.ink
 qvzre.cfd
 qw03xbvi.cfd
 qw1o5vlq.cfd
-qw243.cfd
 qw398yts.cfd
 qw3kk5.cfd
 qw3ui0.cfd
@@ -64049,7 +63168,6 @@ qyrtiilliikc2ooiu.icu
 qyt4hep.cfd
 qyt9iyvt.cfd
 qytivgf.cfd
-qyv17r.cfd
 qyvora.cfd
 qyyxcin0ju0orkm85byid85oc7dnmd2g.org
 qz1hb8ro.cfd
@@ -64151,7 +63269,6 @@ r1sdi.cfd
 r1tiine7.cfd
 r2139210258372-savitarna.top
 r22z0t.cfd
-r23a3ya.cfd
 r24o57rckpvum0jl9ypq1.icu
 r24oayww.cfd
 r24vlnrb.cfd
@@ -64198,7 +63315,6 @@ r3idrm.asia
 r3ih0c1x6j.execute-api.us-east-1.amazonaws.com
 r3ixz472.cfd
 r3k5m19v.cfd
-r3l7pfp.cfd
 r3m3viqc.cfd
 r3mlnv6d.cfd
 r3njr1.cfd
@@ -64213,7 +63329,6 @@ r3yl36.cfd
 r407r.cfd
 r40s7g.cfd
 r41jek.cfd
-r42wl1e.cfd
 r43pyr.cfd
 r443b.cfd
 r487h4.cfd
@@ -64224,7 +63339,6 @@ r4h8s0.asia
 r4hhs8lo.cfd
 r4htp3.asia
 r4ioz5.cfd
-r4iy8sz.cfd
 r4l3j.cfd
 r4lo4.cfd
 r4nhhquu.cfd
@@ -64258,7 +63372,6 @@ r5jg5h.cfd
 r5kwjv.cfd
 r5kzut9v.cfd
 r5lgcf.cfd
-r5lsaj5.cfd
 r5mtn3af.cfd
 r5nlyc.cfd
 r5ogox.cfd
@@ -64284,7 +63397,6 @@ r6b8c8.cfd
 r6bd4x.asia
 r6bml5.cfd
 r6cima.cfd
-r6cquli.cfd
 r6eaar.cfd
 r6g0n.cfd
 r6gtfb8jt.icu
@@ -64326,7 +63438,6 @@ r7hb3j.cfd
 r7ih6.cfd
 r7ijgk.asia
 r7iqb.cfd
-r7jc3gv.cfd
 r7jp1.cfd
 r7k44i.cfd
 r7l1jd6.cfd
@@ -64415,7 +63526,6 @@ ra1i6t.cfd
 ra272ot5.cfd
 ra27o.cfd
 ra421a.cfd
-ra8mbtq.cfd
 ra9sc.cfd
 rabbywallet.lat
 rabkan-vr.lat
@@ -64464,7 +63574,6 @@ rainbetcasino.digital
 rainbets.icu
 rainbowwpc.cfd
 rainbrookcove.cfd
-rainydayfamily.cfd
 rainyouran.cfd
 raisin-verwaltung.com
 raisinverwaltung.com
@@ -64472,7 +63581,6 @@ raj9mor.cfd
 raja78h.cfd
 raja88h.cfd
 rajabandoton.cfd
-rajabandoz.cfd
 rajabotakcom.cfd
 rajabotakid.cfd
 rajacuanid.cfd
@@ -64491,11 +63599,8 @@ rajuzomi.icu
 raka4dh.cfd
 rakatogelh.cfd
 rakevo.xyz
-rakyatav.cfd
-ralgrem.cfd
 rallycrestvane.cfd
 rambler-test.icu
-rambutanrowboat.icu
 ramenbet-qopz.cfd
 ramilevihatava.cfd
 ramilevihatava.icu
@@ -64724,10 +63829,8 @@ rdtx909.cfd
 rdv3tdt.cfd
 rdwhcm.xin
 re555.lat
-re6fsj0d.cfd
 re8e33.cfd
 re8j1.cfd
-reabasbrqefh.icu
 reachengineops.lat
 reachgridhq.lat
 readcalm.net
@@ -64737,7 +63840,6 @@ readycandid8.com
 readycheckin-id71849203.com
 readycheckin-id74918306.com
 readycheckin-id97143528.com
-readysteadystudy.cfd
 readytointerview.cfd
 real-big-win.com
 realbrptth.cfd
@@ -64763,7 +63865,6 @@ reb6mmr.cfd
 rebahincom.cfd
 rebahinid.cfd
 rebahinonline.cfd
-rebao9.cfd
 rebawlrebend.cfd
 rebazo.cfd
 rebc5.cfd
@@ -64841,7 +63942,6 @@ redwoodhealth.cfd
 reececapemba.cc
 reedharvest.cfd
 reedtoollstore.com
-reeidoou.cfd
 reelbid1.com
 reelbid2.com
 reelsmith.icu
@@ -64996,7 +64096,6 @@ rentalcheckstay-confirmationid533guest.com
 rentenbesheid24.de
 rentenbesxheid24.de
 rentennescheid24.de
-rentiyishuzhao.cfd
 rentree2026.com
 rentreeclasse.live
 renyudongwudazhandegushi.cfd
@@ -65026,7 +64125,6 @@ republicnewsadesk.info
 republinea.info
 req6sih.cfd
 reqijobepet.com
-reqing9.cfd
 request-blueid83868.homes
 request-blueid918z.cfd
 requirelabs.com
@@ -65094,7 +64192,6 @@ resoleretomb.cfd
 resolveeng.lat
 resolver-hoje.lat
 resourcefuldeliveries.cfd
-resourcefulrooms.cfd
 resrdaafv.ink
 ressllerwebvipsd.com
 ressvikaite.rest
@@ -65251,7 +64348,6 @@ rh7gkp.cfd
 rh999.lat
 rha7a.cfd
 rhb4se.cfd
-rhbyy56.cfd
 rhc6koi.cfd
 rhc9icm.cfd
 rhd7get.cfd
@@ -65262,10 +64358,8 @@ rhhljne.cfd
 rhhrlac.cfd
 rhhsdp.cfd
 rhio.info
-rhizs1t.cfd
 rhj0sk.cfd
 rhjpspzx.cfd
-rhjpzxsp.cfd
 rhjqsp.cfd
 rhl4qs.cfd
 rhl96id2.com
@@ -65274,7 +64368,6 @@ rhnerwd.cfd
 rhodeislandhomepage.com
 rhplkgs.cfd
 rhptzew.cfd
-rhqqg00.cfd
 rhr9opkk.cfd
 rhrd4n.asia
 rhrudf.lat
@@ -65302,7 +64395,6 @@ ri231c.cfd
 ri4wx.cfd
 ri51cz.cfd
 ri5bab1m.cfd
-ri5pn5i.cfd
 ri7f2.cfd
 ri7kx375.cfd
 ri9rhk4p.cfd
@@ -65372,25 +64464,20 @@ rigmetas.me
 rigotor.cfd
 rihan2.cfd
 rihan3.cfd
-rihana.cfd
 rihandianshiju.cfd
 rihandianying.cfd
 rihandianyingzaixian.cfd
 rihandianyingzaixianguankan.cfd
 rihandongman.cfd
-rihanerqu.cfd
 rihanfuli.cfd
 rihanguochanoumei.cfd
 rihanguochanzaixian.cfd
-rihanlunlizaixian.cfd
 rihanlunlizaixianguankan.cfd
 rihanmianfeizaixianguankan.cfd
 rihanoumeiyizhongwenzimubuka.cfd
-rihansanjizaixianguankan.cfd
 rihanxingshenghuo.cfd
 rihanyiquerqusanqusiqu.cfd
 rihanzaixiandianying.cfd
-rihanzaixianyiquerqu.cfd
 rihanzhongwenzimu.cfd
 rihanzhongwenzimushufurenqi.cfd
 rihid93.online
@@ -65428,7 +64515,6 @@ riobet-caz1.cfd
 riobet-ccn86.cfd
 riobet-ckc14.cfd
 riobet-cnj43.cfd
-riobet-dlp94.cfd
 riobet-egd92.cfd
 riobet-ehn66.cfd
 riobet-eoj75.cfd
@@ -65438,7 +64524,6 @@ riobet-iqo45.cfd
 riobet-jhd23.cfd
 riobet-kjr58.cfd
 riobet-lix59.cfd
-riobet-mng43.cfd
 riobet-ofg49.cfd
 riobet-oficialnyj.cfd
 riobet-out98.cfd
@@ -65446,10 +64531,8 @@ riobet-pgv74.cfd
 riobet-psj79.cfd
 riobet-qxw72.cfd
 riobet-registratsiya.cfd
-riobet-rjy29.cfd
 riobet-rke88.cfd
 riobet-sao24.cfd
-riobet-shn28.cfd
 riobet-sks78.cfd
 riobet-uws72.cfd
 riobet-vas71.cfd
@@ -65495,7 +64578,6 @@ riverbend.icu
 riverdriveg.pro
 riveroathleticwear.com
 riverridgeriri.icu
-riversquarestories.cfd
 riverwind-casino.ink
 rivetgrove.cfd
 riwn6u.cfd
@@ -65545,7 +64627,6 @@ rjqka.xin
 rjqqjww.cfd
 rjqva.ink
 rjrhy.com
-rjrjeyp.cfd
 rjsf8.cfd
 rjshtqav.cfd
 rjsloth.cfd
@@ -65705,7 +64786,6 @@ rlbjwur0.cfd
 rlcardo-lnfo.com
 rlcardoverlfy.com
 rlcoui.icu
-rlea2k1.cfd
 rleupxf8.cfd
 rlfdpid1.top
 rlfi5.cfd
@@ -65758,7 +64838,6 @@ rmadrid888.bar
 rmadrid888.best
 rmadrid888.click
 rmadrid888.lat
-rmanw0m.cfd
 rmd1ru.cfd
 rmioyok.cfd
 rmjyjwhs.cfd
@@ -65791,7 +64870,6 @@ rn61syck.cfd
 rn7h5.cfd
 rn8pc0.cfd
 rnaxima.lt
-rnbjm6y.cfd
 rnd7b91.cfd
 rnd8b.cfd
 rndmkatpic.net
@@ -65807,7 +64885,6 @@ rnk06q.cfd
 rnk0xrd1.cfd
 rnldrabq.cfd
 rnlsszha.cfd
-rnm9axz.cfd
 rnmnja.asia
 rnobitopup.cfd
 rnr5miy.cfd
@@ -65938,7 +65015,6 @@ roomsflowhub-id874320.co
 roonsfardes.com
 rooobbbuuuyyy-freee.ink
 roosereod.com
-rootandrain.cfd
 roowworofkdkwoqoqpsl.cfd
 ropegravy.top
 roperyrotter.cfd
@@ -65952,8 +65028,6 @@ rosamelo.cfd
 rosaverni.icu
 rosdgm.lat
 rosemarydrops.com
-rosemarytable.cfd
-rosewoodliving.cfd
 rosezo.cfd
 roshaano.icu
 roshade-download.icu
@@ -65975,7 +65049,6 @@ roud31.cfd
 rounhiddhose.cfd
 rourouqianchachaoshangchaoxia.cfd
 routersalify.cfd
-rouwengaoh.cfd
 rovaniemisospalvelut.net
 rovelden.cfd
 rovex82.cfd
@@ -66317,7 +65390,6 @@ rtpslotid88.info
 rtpslotpwvid559.com
 rtptogelh.cfd
 rtptotoh.cfd
-rtqjl53.cfd
 rtsfinluck24.com
 rtsfsxv.lat
 rtsneews.com
@@ -66373,7 +65445,6 @@ ruanmaraisnode.icu
 ruanmaraispulse.icu
 ruanmaraisvault.icu
 ruapps.icu
-ruav3.cfd
 ruazo9nb.cfd
 rubibluadministracao.cfd
 rubtc.art
@@ -66398,7 +65469,6 @@ ruksi-zoihid3dntpzecd.cc
 rulbaneskt.biz
 rulft.help
 rumpadsamish.cfd
-rumplayba.cfd
 run4ajd.cfd
 runamdy.info
 runningspa12345.cfd
@@ -66451,7 +65521,6 @@ rv4kbtj8.cfd
 rv50hjcx.cfd
 rv55id1.com
 rv98ue.cfd
-rvayvde.cfd
 rvbev9ac.cfd
 rvbuvqb.cfd
 rvckflowtech.com
@@ -66537,7 +65606,6 @@ rwzla.cfd
 rx0qzk0j.cfd
 rx0yo.cfd
 rx1kf1.cfd
-rx2grl6.cfd
 rx3mb1.cfd
 rx5ls1.cfd
 rx5yop0a.cfd
@@ -66580,7 +65648,6 @@ rxtqndy.cyou
 rxuurfa5.cfd
 rxvcxca0.cfd
 rxw1q0.asia
-rxw2qot.cfd
 rxx00h.cfd
 rxx1oeq.cfd
 ry0p2.cfd
@@ -66603,7 +65670,6 @@ rychxkp.cfd
 rycsrfj.cfd
 ryec9uwr.cfd
 ryeroundabout.icu
-ryf0f1x.cfd
 ryfytx.cfd
 ryi7f.cfd
 ryid531.cn
@@ -66691,7 +65757,6 @@ s0f2xz.cfd
 s0i36j5.cfd
 s0il88.cfd
 s0kbet3w.cfd
-s0ky0jv.cfd
 s0p24fiv.cfd
 s0qv4qfw.cfd
 s0rul0.cfd
@@ -66751,7 +65816,6 @@ s2ngz.cfd
 s2nifu.cfd
 s2ojtv.cfd
 s2prne.cfd
-s2qed80.cfd
 s2sxet.cfd
 s2upwefr.cfd
 s2w08.cfd
@@ -66917,7 +65981,6 @@ s7z7h2.cfd
 s80com.cfd
 s80id.cfd
 s81ng.cfd
-s81uo9he9a.cfd
 s82a1di6.cfd
 s82r1.cfd
 s8316q.cfd
@@ -66966,7 +66029,6 @@ s9awc.cfd
 s9azn.cfd
 s9da3ejd.cfd
 s9dqk1.cfd
-s9edm8jqy3.cfd
 s9h0s.cfd
 s9ikm4ch.cfd
 s9k881.cfd
@@ -67082,7 +66144,6 @@ sailiabot.com
 sailnebas.com
 sailwatech.com
 saintremio.com
-sajdafz.cfd
 sajsvmm.cfd
 sakaryaescortiletisim.cfd
 sakaryaescortkizlar.cfd
@@ -67343,7 +66404,6 @@ savsatescortadresi.cfd
 savurescortbulusma.cfd
 savvasld.cam
 savvasld.fit
-savvysaturday.cfd
 saw1la.cfd
 sawan168.icu
 sawaslt.shop
@@ -67397,8 +66457,6 @@ sbgtp.icu
 sbhewf.icu
 sbi2e.cfd
 sbiasfasaz.cfd
-sbicmom.cfd
-sbicmonsc.cfd
 sbimcnvm.ink
 sbjzeq.icu
 sbk88r.cfd
@@ -67438,7 +66496,6 @@ sbyfghid26.cn
 sbylos.app
 sbyo34n.cfd
 sbzqspxl.cfd
-sc3ghaf.cfd
 sc4on.site
 sc8ah0n1.cfd
 sc8taz.cfd
@@ -67472,7 +66529,6 @@ sccyc8.asia
 scdr0l.cfd
 sce444.lat
 sce6aph.cfd
-scenamelnikovru05.cfd
 scenamelnikovru06.cfd
 scenamelnikovru07.cfd
 scenamelnikovru08.cfd
@@ -67495,7 +66551,6 @@ schedulingtool.cfd
 schlepsandbar.icu
 schneefrei.cfd
 schnurrzentrale.icu
-schoolhouseletters.cfd
 schooljetset.online
 schoolmc.cfd
 schoolsfirst-fcu-onlineacces.top
@@ -67523,7 +66578,6 @@ scq3xlr.cfd
 scqagq.icu
 scqkdm.icu
 scraggly.cfd
-screenandcircuit.cfd
 scriptium.nl
 scriptix.cfd
 scripto.cfd
@@ -68823,7 +67877,6 @@ securebitvault.com
 secureconnect.icu
 secured-zoo-m.icu
 secureddocumentpdfvolt.sbs
-securefilexvhyu.icu
 securegear.co.za
 secureid19.world
 securelink-eu.com
@@ -68896,7 +67949,6 @@ seibvty.com
 seid71.cn
 seid8wz9n8co-nuwnn291y.cyou
 seifbnas.com
-seifirme.cfd
 seija.icu
 seilbens.com
 seilbev.com
@@ -68907,7 +67959,6 @@ seilnmeb.com
 seitebs.com
 seitelb.com
 sejaamigo.com.br
-sejiedianyingwanzhengban.cfd
 sejiewanzheng.cfd
 sejieweicejianchuban.cfd
 sejiezaixiankan.cfd
@@ -69382,7 +68433,6 @@ sf0htq.cfd
 sf1gvv.cfd
 sf1q20m.cfd
 sf2ff.ink
-sf30lac.cfd
 sf3oen.cfd
 sf3wds.ink
 sf5gr.cfd
@@ -69450,7 +68500,6 @@ sg-paynow-id79123.shop
 sg-recharge-service.icu
 sg0l6.cfd
 sg20na8i.cfd
-sg7zidw.cfd
 sg91q4.cfd
 sga2keq.cfd
 sgamwfvxc.digital
@@ -69572,7 +68621,6 @@ shangocltd.com
 shanhaiclouds.cfd
 shankekuaid9d.org.cn
 shanliangdejiemei.cfd
-shanliangdemuqin.cfd
 shanliangdenvhai2ziid1.org.cn
 shanliangdenvhaierziid2.org.cn
 shanliangdenvmishudianying.cfd
@@ -69587,7 +68635,6 @@ shanliangpengyouwuziid5.org.cn
 shanliangpengyouwuziid6.org.cn
 shanrobinson.cfd
 shanyuecloud.cfd
-shaofubaijiequanwenyuedu.cfd
 shaofudemimi.cfd
 shaofudeyouhuodianying.cfd
 shaofujingpin.cfd
@@ -69698,7 +68745,6 @@ shopmarket.live
 shopping-11.cfd
 shoprb.top
 shopymyy.lat
-shorelineangler.cfd
 short.do
 shortivio.icu
 shortmax-fr.cfd
@@ -69726,7 +68772,6 @@ shufle500.icu
 shuimitaodianying.cfd
 shunvlieyan.cfd
 shunvxiaoshuo.cfd
-shunvyiqu.cfd
 shunvyiquerqu.cfd
 shuttersclod.cfd
 shuya.cfd
@@ -69826,7 +68871,6 @@ sijegeye.icu
 sijejuoz4x.icu
 sijir74j.cfd
 sijofun.icu
-sikisvitrin24.cfd
 sikmuragodspeed.cfd
 sikool9p.cfd
 sikopol.icu
@@ -69857,7 +68901,6 @@ silopiescortdiyari.cfd
 siltasirdis.com
 silvanescortkizlar.cfd
 silvarenti.icu
-silvendo.cfd
 silver-birch-lepfliois.pro
 silveratlas.icu
 silveratlasic.com
@@ -69893,9 +68936,7 @@ simona-vilnius.lt
 simoneregina.cfd
 simontok18.icu
 simoolsinewy.cfd
-simostrong.cfd
 simple-casino.info
-simplepottings.cfd
 simpletechmx.com
 simplevistakt.com
 simplyinvite963.icu
@@ -70018,7 +69059,6 @@ sivrihisargercekescortlar.cfd
 sivzjsyr.cfd
 siwameinv.cfd
 siwameitui.cfd
-siwggtn.cfd
 six-group-cx.com
 six-group-cz.com
 six-group-dx.com
@@ -70031,7 +69071,6 @@ sixflagspromo.icu
 sixtusskance.cfd
 siyikeji.cfd
 siyudbauhj.icu
-size-chart-roderda.cfd
 sizeof.icu
 sizezawa.icu
 sizid5gi.top
@@ -70043,7 +69082,6 @@ sj5atue.cfd
 sj5xclq6.cfd
 sj6s3.cfd
 sj6u2.cfd
-sj8lcm7.cfd
 sjaa2x.cfd
 sjb4q.cfd
 sjdfadcp.cfd
@@ -70051,7 +69089,6 @@ sje8kfcl.cfd
 sjep073s.cfd
 sjfd1cyr.cfd
 sjfhcv.icu
-sjgjcbtjtnh.cfd
 sjgmlt.icu
 sjgmwz.lat
 sjgv1jb1.cfd
@@ -70073,7 +69110,6 @@ sjrjhb.icu
 sjrvda7z.cfd
 sjspmzw.cfd
 sjsvtl.icu
-sjtrg3lb8j.cfd
 sjv61jyf.cfd
 sjwc.lat
 sjwfw.ink
@@ -70214,7 +69250,6 @@ sl99id1.cc
 sl9a5.cfd
 sl9shrrt.cfd
 slackpackrz.com
-slalomseaside.icu
 slatebriar.cfd
 slatecourier.cfd
 slaterslicht.cfd
@@ -70247,7 +69282,6 @@ sliplo.icu
 slish-bourse-divo.top
 slitbsal.com
 sliurbevs.com
-sljmn08.cfd
 slk1fen1.cfd
 slk5ezp.cfd
 sllec.icu
@@ -70338,7 +69372,6 @@ sma7gyyu.cfd
 smailt.cfd
 smallboobs.cfd
 smallboobsko.cfd
-smallpetstories.cfd
 smarl-id.info
 smarl-web.com
 smarrpostjit.com
@@ -70583,7 +69616,6 @@ snimayka.shop
 snimika.com
 snimivse.click
 snipvoa.vip
-snizzleberry.icu
 snj66.lat
 snjqid8o.top
 snjwbjgs.com
@@ -70614,7 +69646,6 @@ snzcke21.cfd
 snzxgkmfdqhj.cfd
 so-dra-it.lat
 so-vml.it
-so0wlf6.cfd
 so1a2.cfd
 so2221.cfd
 so2eq7.cfd
@@ -70707,13 +69738,11 @@ softarion.cfd
 softavio.cfd
 softbankasia.com
 softbet-bitcoincasinobonuses.icu
-softcornerhome.cfd
 softelix.cfd
 softisland.icu
 softmiron.cfd
 softserve-mt-tech.cfd
 softveris.cfd
-softwareshelf.cfd
 softwaresolutions.cfd
 sogerdo.sbs
 sogracek.live
@@ -70754,7 +69783,6 @@ soldascogrossengo.cfd
 soldieros.top
 solely.site
 solenardi.icu
-solenmark.icu
 solenvera.icu
 solfundo.cfd
 solgbyioman.online
@@ -70842,7 +69870,6 @@ soompay.com
 soorahsprain.cfd
 soosano.sbs
 soothedesk.cfd
-sophiacedarwell.cfd
 sophielxury.shop
 sopiamazopia.cfd
 soqae8.cfd
@@ -70967,9 +69994,7 @@ specialikampanija.space
 specialinvitation.icu
 specialkampaania.store
 specialkonkorsa.site
-specialsituations.cfd
 specialsituations0001.cfd
-specialsituationsfundosdein.cfd
 specialusiskonkursas.site
 speciialinvie.icu
 specilus1700maxima.pro
@@ -71042,7 +70067,6 @@ spm9m9.cfd
 spmobil.com
 spn-markets.com
 spn88id1.cc
-spokeandsprocket.cfd
 spokeoutlet.com
 sporize.cfd
 spornadike.cfd
@@ -71060,12 +70084,8 @@ sportkasazkac.cfd
 sportlaand.shop
 sportlannd.shop
 sportlland.shop
-sportsgroundstories.cfd
 sportskiobjekti.ba
 sportspot.cfd
-sporttoday.icu
-sporttodaypro.icu
-sportvids.cfd
 spotifipaysual.com
 spotifyes.top
 spotinpro.cfd
@@ -71092,7 +70112,6 @@ spsiii.cfd
 spt7yz3u.cfd
 sptmqvh.cfd
 spvthb.icu
-spwang.cfd
 spy1688.cfd
 spymyhouse.store
 spytrs.buzz
@@ -71377,12 +70396,10 @@ stayseal-yourroomsid3419.com
 stayyourseal-roomid1915.com
 stbs6z.cfd
 std16d.cfd
-ste0q5g.cfd
 steadfast-mintera.cfd
 steadfastmintera.cfd
 steadyhandqvzj.pro
 steadypulsejw.com
-steadyworkstudio.cfd
 stealthcam.cfd
 steamcommunityea.pics
 steamcommunityev.pics
@@ -71414,7 +70431,6 @@ stigreivai.cfd
 stillstandingtall.org
 stillwitthoughts.icu
 stiofuku.cfd
-stitchandstory.cfd
 stiv7b.cfd
 stixl7.cfd
 stjj3.cfd
@@ -71431,7 +70447,6 @@ stoatsatsupper.icu
 stockomid1.ir
 stockplanner.info
 stofferundblick.icu
-stonebrookmeadow.cfd
 stonecadence.cfd
 stonecrop.icu
 stonefern.cfd
@@ -71486,7 +70501,6 @@ streameast-tv.cfd
 streameasttv.icu
 streamedex500.cfd
 streamnova.info
-streetframejournal.cfd
 streetvibe.icu
 strengthenmycredit.info
 strengthparadox.shop
@@ -71614,7 +70628,6 @@ sultanhisarescortkadinlar.cfd
 sultano.cfd
 sultanti.cfd
 suluovaescortiletisim.cfd
-sulxym.cfd
 sum-usmid3.com.cn
 sumbawatogelh.cfd
 sumeol7k.cfd
@@ -71747,7 +70760,6 @@ surtecbrasil.lat
 surucescortkadinlar.cfd
 surventika.com
 survey-box.info
-surveydocumenting.icu
 surveydocumint.icu
 surveydocuminting.icu
 surveydormanting.icu
@@ -72051,7 +71063,6 @@ swerise.com
 swev-vid.trade
 swevmns.online
 swf6nx6p.cfd
-swfso1l.cfd
 swi64l.cfd
 swid7j473cf3l67eb-jy.cyou
 swiftgamers.com
@@ -72162,7 +71173,6 @@ swlssdpd.cfd
 swlxnja3.cfd
 swm57.cfd
 swmmqh.cfd
-swnp6bs.cfd
 swnpkqb.cfd
 swo05y.cfd
 swpuz2.cfd
@@ -72216,7 +71226,6 @@ sxu8sdh.cfd
 sxvqmtr.cloud
 sxvuq18z.cfd
 sxwhztme3ba84g1.icu
-sxwpr1.cfd
 sxygch.icu
 sy-winer.cfd
 sy0db.cfd
@@ -72366,7 +71375,6 @@ t11219.icu
 t12j17.cfd
 t140b.cfd
 t15z5.cfd
-t161i4v.cfd
 t17vpp.cfd
 t188v0.cfd
 t1999wmm9i.execute-api.us-east-1.amazonaws.com
@@ -72400,7 +71408,6 @@ t2ey1be7gw.cfd
 t2hgj3.cfd
 t2isng.cfd
 t2j9hlm5.cfd
-t2lsk7t.cfd
 t2m.co
 t2nwcs.cfd
 t2ogpypa.cfd
@@ -72569,7 +71576,6 @@ t9oft2fr.cfd
 t9onzw8.cfd
 t9pbh8aj.cfd
 t9pza6jax9gr.cfd
-t9q92ef.cfd
 t9qipp.cfd
 t9qqjum8.cfd
 t9s09.cfd
@@ -72783,7 +71789,6 @@ taruhan77id1.com
 taruhan77imis.cfd
 taruhan77sui.cfd
 taruhan77sul.cfd
-taruhan77vape.cfd
 taruhan77wat.cfd
 tarvexpio.cfd
 tas7.lat
@@ -72949,7 +71954,6 @@ tdcpjq.icu
 tderates.cfd
 tdf3fy.cfd
 tdg28x9h.cfd
-tdhjpy0.cfd
 tdhsa5.cfd
 tdniid2n.top
 tdp1kj.cfd
@@ -73148,7 +72152,6 @@ teleoxxkin.icu
 teleoxxmea.icu
 teleoxyout.icu
 telepazsta.icu
-telepelinx.icu
 teleproxec.icu
 teleproxlu.icu
 teleproxun.icu
@@ -73159,8 +72162,6 @@ telerdarkw.icu
 teleroinno.icu
 teleroinve.icu
 teleroxast.icu
-teleroxeno.icu
-teleroxfor.icu
 teleroxxyo.icu
 telerprobr.icu
 telesprime.icu
@@ -73176,7 +72177,6 @@ teleuncove.icu
 teleundint.icu
 televatexx.icu
 televisionhd.cfd
-teleweighp.icu
 telewindxf.icu
 telexinsig.icu
 telexreaso.icu
@@ -73451,7 +72451,6 @@ thebigs.icu
 theblackid9.xyz
 theblendkitchen.info
 thebookclub.top
-thebookishhour.cfd
 thebraincancercentre.com
 thecamelsoapfactiory.com
 thecorridorindia.info
@@ -73463,10 +72462,8 @@ thedanielcyber.cfd
 thedeathkiss.com
 thedinomaniacs.com
 theexchangedubai.ae
-thefamilylanding.cfd
 thefoxmemoral.today
 thegamingclubs.com
-thegaragebench.cfd
 thegaustin.cfd
 thegioigiavi.com
 theglobalcompany.cfd
@@ -73483,7 +72480,6 @@ thelordplay33.cfd
 thelott-777dec.cfd
 thelott-888.cfd
 theloudminds.cfd
-theluxbranding.site
 themajorservice.com
 themdeteam.com
 themovingbros.com
@@ -73494,11 +72490,9 @@ thepayrollcollective.com
 thepelly-commune.icu
 thepolicecuapps.online
 thepranaseima.digital
-theprintedleaf.cfd
 theprivate0.icu
 thepromocenterusa.lat
 thepublicwirenbzq.com
-thequietgardener.cfd
 thequietteapot.cfd
 thercman.com
 therealrea.cc
@@ -73511,11 +72505,8 @@ thesloth.cfd
 thethorfortune.net
 thetrend.blog
 thetrendfusiontimes.site
-thewalkinghours.cfd
 thewaylin.com
-theweekendwheel.cfd
 thewlfgang.com
-theworkingledger.cfd
 theyretoatoa.cfd
 thf7ou7m.cfd
 thfrofao.cfd
@@ -73524,7 +72515,6 @@ thiefb.help
 thilamsao.cfd
 thinkingeurekii.icu
 thinlytibial.cfd
-thistleandtile.cfd
 thkffbvs.cfd
 thl3nkn.cfd
 thlvhe.click
@@ -73547,7 +72537,6 @@ thqnm1.cfd
 thraleapwarm.cfd
 thrhn.help
 thriftseamarine.com
-thriftyhomestead.cfd
 thriveforge.lat
 thrivehive.info
 thrivehub.info
@@ -73572,7 +72561,6 @@ thwxfangka.lol
 thxf1mjb.cfd
 thxhnln0.cfd
 thxjninjyw.cfd
-thymeandtoast.cfd
 thz15x1m.cfd
 thz9k.cfd
 thzdh.cfd
@@ -73593,7 +72581,6 @@ tianci100.com
 tiandan.cfd
 tianditudl.icu
 tianju-duanju.com.cn
-tianluclouds.cfd
 tianmachuanmei.cfd
 tianmeichuanqimvbaiduyun1.cfd
 tianmeichuanqimvmianfei.cfd
@@ -73821,7 +72808,6 @@ tk716.lat
 tk7171.lat
 tk7779.lat
 tk7971.lat
-tk88.cfd
 tk8vo.cfd
 tk972.lat
 tk977.lat
@@ -73897,7 +72883,6 @@ tlts1v8.cfd
 tlvr3hi.cfd
 tlvwe960.cfd
 tlwfrebw.cfd
-tlxotav.cfd
 tlz3qex.cfd
 tlzuui.asia
 tlzx83.cfd
@@ -73923,7 +72908,6 @@ tmfnbdo.cfd
 tmg2rcj.cfd
 tmgvprk.cfd
 tmh5v7.cfd
-tmkzxtz.cfd
 tmlwa98.cfd
 tmo7csn.cfd
 tmp9rz.cfd
@@ -73957,7 +72941,6 @@ tnk9fnb.cfd
 tnl2znq.cfd
 tnl7pr3l.cfd
 tnm4krl.cfd
-tnmwbhjt.cfd
 tnn7mmv.cfd
 tnonscan.info
 tnqmk.xin
@@ -74017,7 +73000,6 @@ tokgov.lol
 tokolas.id
 tokveisres.icu
 tokvibets.icu
-tokyosensation.icu
 tolggc.cfd
 tollylab.digital
 toltolnor.digital
@@ -74035,7 +73017,6 @@ tonesc.top
 tonflbuelrx.click
 tongastorcel.cfd
 tongdait.com
-tongfangzishi.cfd
 tongqt.icu
 tonguetieresearch.com
 tongxuedemamazhonghanshuangziidhanyuzenmeshuo.xyz
@@ -74258,7 +73239,6 @@ trabzonescortiletisim.cfd
 trabzonescortsayfasi.cfd
 trabzonyeniescortlar.cfd
 track718.us
-trackandterrace.cfd
 trackdelivry.com
 trackeuraxx.cfd
 tracking-pillow.cfd
@@ -74288,14 +73268,12 @@ traffipulse.com
 trafpanelhub.cfd
 traifigura.cam
 trainkos.im
-tralhesh.cfd
 tralnkos.com
 tramaltruant.cfd
 tramanvm.online
 tramatv-tv.cfd
 trambolho.cfd
 tramelis.com
-tramplesummit.icu
 trangcadobongda.icu
 transaction-lt.com
 transactionlt.com
@@ -74317,7 +73295,6 @@ trappestcontrol.com
 travelnote.cfd
 travelunlimited.info
 traxepparel.com
-trazzolo.icu
 trc20qianba.com
 trceegum.com
 trclge.buzz
@@ -74641,7 +73618,6 @@ truly1-dolorum28.cfd
 truly1-est2.cfd
 truly1-et86.cfd
 truly1-excepturi91.cfd
-truly1-expedita57.cfd
 truly1-facere13.cfd
 truly1-id62.cfd
 truly1-in62.cfd
@@ -74693,7 +73669,6 @@ truly2-id84.cfd
 truly2-impedit23.cfd
 truly2-ipsam40.cfd
 truly2-itaque51.cfd
-truly2-molestiae43.cfd
 truly2-provident74.cfd
 truly2-qui48.cfd
 truly2-quis58.cfd
@@ -74722,7 +73697,6 @@ truly3-iure75.cfd
 truly3-libero28.cfd
 truly3-magnam17.cfd
 truly3-magnam74.cfd
-truly3-molestiae75.cfd
 truly3-necessitatibus23.cfd
 truly3-optio5.cfd
 truly3-possimus72.cfd
@@ -74759,7 +73733,6 @@ truly4-et90.cfd
 truly4-harum73.cfd
 truly4-id47.cfd
 truly4-in53.cfd
-truly4-incidunt93.cfd
 truly4-labore5.cfd
 truly4-labore67.cfd
 truly4-laborum18.cfd
@@ -74773,7 +73746,6 @@ truly4-tenetur53.cfd
 truly4-tenetur86.cfd
 truly4-tenetur96.cfd
 truly4-unde30.cfd
-truly4-ut3.cfd
 truly4-veritatis58.cfd
 truly4-voluptatem57.cfd
 truly5-adipisci99.cfd
@@ -74814,7 +73786,6 @@ truly5-sit43.cfd
 truly5-ut23.cfd
 truly5-velit49.cfd
 truly5-voluptatem42.cfd
-truly6-adipisci31.cfd
 truly6-consectetur2.cfd
 truly6-consectetur57.cfd
 truly6-consequatur1.cfd
@@ -74899,7 +73870,6 @@ truly8-dolor60.cfd
 truly8-dolorem81.cfd
 truly8-eaque34.cfd
 truly8-eius80.cfd
-truly8-error23.cfd
 truly8-est51.cfd
 truly8-est78.cfd
 truly8-et29.cfd
@@ -74929,7 +73899,6 @@ truly8-sit69.cfd
 truly8-ut17.cfd
 truly9-ad58.cfd
 truly9-aliquid25.cfd
-truly9-asperiores91.cfd
 truly9-beatae40.cfd
 truly9-consequatur16.cfd
 truly9-consequatur47.cfd
@@ -75089,7 +74058,6 @@ ttr9prj.cfd
 tts.lat
 ttshe9.cfd
 ttt888com.cfd
-tttttttteeeesssssttttt.icu
 ttwallet.icu
 ttwwwjpspzx.cfd
 ttym07.lat
@@ -75184,7 +74152,6 @@ turkru-lordfilm-2026.lat
 turkvibrator.cfd
 turm2s.ink
 turmerictrellis.icu
-turningchapter.cfd
 turonex.cfd
 turumvmns.digital
 turvaviestinta.net
@@ -75295,7 +74262,6 @@ twilightridgeq.cfd
 twin-gdh61.cfd
 twin-str91.cfd
 twin-vtt18.cfd
-twinforksoptometry.icu
 twinkgayporn.cfd
 twinkpulse.com
 twins-bet.lt
@@ -75425,7 +74391,6 @@ tyy9c3l.cfd
 tyz9q8jpj2.cfd
 tyzento.cfd
 tyzvko.cyou
-tz021jl.cfd
 tz2vxzsq.cfd
 tz510suw.cfd
 tz91rb.cfd
@@ -75439,7 +74404,6 @@ tzjr2obid0zr.top
 tzkxh819.cfd
 tzl2ubt.cfd
 tzl9d.cfd
-tzlel15.cfd
 tzlxix.icu
 tzmre.cfd
 tzmwou31.cfd
@@ -75462,7 +74426,6 @@ tzsc2bnsai.cfd
 tztliclbid91.cn
 tzuqavr.cyou
 tzvke.cyou
-tzvpkuw.cfd
 tzwh3.cfd
 tzwpi.cfd
 tzwro.cloud
@@ -75480,7 +74443,6 @@ u0h28.cfd
 u0j8kl42.cfd
 u0k6oqzz.cfd
 u0kke.cfd
-u0lqb12.cfd
 u0mod34k.cfd
 u0n35xe.cfd
 u0n9bqz0.cfd
@@ -75577,7 +74539,6 @@ u4gox6.cfd
 u4jcf3au.cfd
 u4k50z22.cfd
 u4lxa.cfd
-u4mwfpa.cfd
 u4my7f.cfd
 u4pce8.asia
 u4s20bfzgx.cfd
@@ -75712,7 +74673,6 @@ ua9fm.cfd
 uab5mi.cfd
 uabbwood.com
 uabirmarimwood.com
-uacjf2r.cfd
 uadk7.cfd
 uafns-spreadsheet.cfd
 uaiq9uo.cfd
@@ -75748,7 +74708,6 @@ ub999.lat
 ubajee.lat
 ubaudvm.digital
 ubb-mobile.com
-ubckqux.cfd
 ubeldgso.cfd
 ubi67l.cfd
 ubj31uebtkfof.cfd
@@ -75835,7 +74794,6 @@ udin4dh.cfd
 udiu1ig.cfd
 udjgme.lat
 udkpsf.icu
-udlo4sw.cfd
 udo3ft.asia
 udpx7isra6.cfd
 udqjjsczk9.execute-api.us-east-1.amazonaws.com
@@ -76069,7 +75027,6 @@ ujmxqtrl.club
 ujnrnhp.cfd
 ujp8yqq.cfd
 ujplwrqz.cloud
-ujr4up4.cfd
 ujrcj.cfd
 ujs1tax.cfd
 ujsqc0o0.cfd
@@ -76083,11 +75040,9 @@ ujztrd.buzz
 uk38bl.cfd
 uk3eov.cfd
 uk7w60hh.cfd
-uk8emei.cfd
 uk8xc9oj.cfd
 ukbnt4.cfd
 ukbvq5r2.cfd
-ukcox0n.cfd
 ukdkpen8.cfd
 uke2fav.cfd
 ukeitob.cfd
@@ -76191,7 +75146,6 @@ uminflacao.cfd
 umj9fbt.cfd
 umk765fq.cfd
 ummais.cfd
-umnayashkola31.cfd
 umnayashkola32.cfd
 umnayashkola33.cfd
 umnayashkola34.cfd
@@ -76852,7 +75806,6 @@ urbanreport.icu
 urbansharp.cfd
 urbhy5urjehdy.cfd
 urbituacutaca.com
-urbjrxe.cfd
 urblots.com
 urbnkol.info
 urbobalt.com
@@ -76935,7 +75888,6 @@ usarket.com
 usatrademarksupport.com
 usaverlfy.top
 uscreens.cfd
-usctb22.cfd
 usdai-advent.icu
 usdbmnjmp.cfd
 usdhj1vop.cfd
@@ -77074,7 +76026,6 @@ utv8n.cfd
 utw7keg.cfd
 utwrkex.cfd
 utx2abz.cfd
-utx38sj.cfd
 utxghn.cfd
 uu0x6.cfd
 uu33au.cfd
@@ -77329,7 +76280,6 @@ uzin2v.cfd
 uziwigu.icu
 uzk5id7j.top
 uzkniu.buzz
-uzlink.cfd
 uzmsk2.asia
 uznp4.cfd
 uzqn5.cfd
@@ -77337,7 +76287,6 @@ uzs61e.asia
 uzsakymai.info
 uzsakymas.com
 uzsakymas.info
-uzsim.cfd
 uzumluescortkizlar.cfd
 uzundereescortdunyasi.cfd
 uzunkopruescortdunyasi.cfd
@@ -77483,7 +76432,6 @@ v3pics.cfd
 v3s7s2o9.cfd
 v3vzdgileg.execute-api.us-east-1.amazonaws.com
 v3wxfangka.lol
-v3z7y2b.cfd
 v421tptw.cfd
 v436a3zz.cfd
 v454wj.cfd
@@ -77510,7 +76458,6 @@ v54cu.cfd
 v5555.lat
 v5612.cfd
 v56op7.cfd
-v5acue1.cfd
 v5br0ai0o5hlxf-i.icu
 v5ctx.cfd
 v5ii6.cfd
@@ -77572,7 +76519,6 @@ v7ikmd.cfd
 v7k3po.cfd
 v7m9q.cfd
 v7n50asc.cfd
-v7nhqqt.cfd
 v7op0y.cfd
 v7pkbl.cfd
 v7snny.asia
@@ -77791,7 +76737,6 @@ vartional.cfd
 vartoescortpartner.cfd
 vartotojaseb.com
 varven.cfd
-varzesh33.icu
 vase-zarizeni-id-cz.top
 vasiziz.icu
 vasmantn.digital
@@ -77804,7 +76749,6 @@ vat-oplid5613.shop
 vat7z.cfd
 vat8yrb.cfd
 vatmanvaunty.cfd
-vatmaprun.cfd
 vau2gks.cfd
 vauepg.icu
 vaully.cfd
@@ -77820,17 +76764,14 @@ vavada-boo47.cfd
 vavada-bu2k.cfd
 vavada-cazino2.icu
 vavada-dod44.cfd
-vavada-fgt32.cfd
 vavada-fuq17.cfd
 vavada-gia36.cfd
 vavada-hdg37.cfd
-vavada-heb98.cfd
 vavada-hwy52.cfd
 vavada-id8qo.fun
 vavada-ile48.cfd
 vavada-kpe97.cfd
 vavada-mcq92.cfd
-vavada-mgm44.cfd
 vavada-miw62.cfd
 vavada-mvx61.cfd
 vavada-pyf26.cfd
@@ -77839,14 +76780,10 @@ vavada-qrg49.cfd
 vavada-qyh49.cfd
 vavada-req12.cfd
 vavada-run33.cfd
-vavada-sad98.cfd
 vavada-sgf26.cfd
 vavada-sport-amp1.icu
-vavada-sxi58.cfd
 vavada-sza54.cfd
-vavada-txf59.cfd
 vavada-tyn12.cfd
-vavada-usn71.cfd
 vavada-vkb74.cfd
 vavada-vnh51.cfd
 vavada-vsj37.cfd
@@ -78068,7 +77005,6 @@ velavimai.lt
 velavimas.lt
 veldrunaqaro.com
 veleguinm.com
-velkaro.icu
 velmantoa.icu
 velmoraq.icu
 velmorasy.cfd
@@ -78153,7 +77089,6 @@ veomnjuin.com
 veonltlen.com
 veonntuin.com
 veono.icu
-verabraz.cfd
 veradino.pro
 veramon.icu
 veranta.icu
@@ -78171,7 +77106,6 @@ verification-id186.com
 verification-id1992847.com
 verification-id2013958.com
 verification-lt.com
-verification-seller.icu
 verification-vinted.com
 verification-vinted.help
 verificationlt.com
@@ -78711,7 +77645,6 @@ viphdfilm.ru
 viplatkzimovavsim.cfd
 vipmerit.cfd
 vipop.cfd
-vippa.cfd
 vippe.cfd
 vippid1.com
 vippid2.com
@@ -78772,7 +77705,6 @@ visitxl.site
 vismatech.team
 visoprekiucentras.com
 vistacrestlark.icu
-vistapress.icu
 vistaverdehome.icu
 vistinedili.cfd
 vistra-peal.cfd
@@ -79250,7 +78182,6 @@ vn6r78dc.cfd
 vn773.lat
 vn778.lat
 vn787.cfd
-vn9ubug.cfd
 vna3d3h0.cfd
 vnagzb.icu
 vnai9k9z.cfd
@@ -79989,7 +78920,6 @@ vyrqf0.cfd
 vyrsjb.icu
 vys2go.asia
 vysvrg.buzz
-vyvm97g.cfd
 vyyulwp.cfd
 vz3l86jp.cfd
 vz4sq.cfd
@@ -79997,7 +78927,6 @@ vz5gq7.cfd
 vz62p8.cfd
 vz65nk.asia
 vz67d.cfd
-vz99.cfd
 vz99.lt
 vz9hbrke.cfd
 vzgcwtd.cfd
@@ -80039,7 +78968,6 @@ w025in.cfd
 w08zc.cfd
 w0ff79.cfd
 w0hbid1ua8rvg42.icu
-w0hwo96.cfd
 w0i6bvf.cfd
 w0kuk8ll.cfd
 w0l6w.cfd
@@ -80069,7 +78997,6 @@ w1ioi.cfd
 w1j88slx.cfd
 w1ja4g3y.cfd
 w1lsxr.cfd
-w1sppdk.cfd
 w1z9tf.asia
 w1zdml.cfd
 w20xh6.cfd
@@ -80078,7 +79005,6 @@ w22hfqqn.cfd
 w22pzb6m18.execute-api.us-east-2.amazonaws.com
 w23757d7.cfd
 w241dr4z.cfd
-w26fjd0.cfd
 w2855nev54.cfd
 w2evuuyq.cfd
 w2hyep.cfd
@@ -80119,7 +79045,6 @@ w3zhb.cfd
 w4134y9e.cfd
 w41ahxzy.cfd
 w41x7z5mt3.execute-api.us-east-1.amazonaws.com
-w433tjv.cfd
 w48s1.cfd
 w4992l7xtw.cfd
 w4ba1pm.cfd
@@ -80166,7 +79091,6 @@ w62yulzi.cfd
 w646g6us.cfd
 w676u9hz.cfd
 w68ff63m.cfd
-w68n0n9.cfd
 w69311.icu
 w69ebe.cfd
 w6cilg.asia
@@ -80178,7 +79102,6 @@ w6izgw2.cfd
 w6n1g.cfd
 w6o41.cfd
 w6ogrnib.cfd
-w6opx5v.cfd
 w6p7m3tk.cfd
 w6q2he1485.execute-api.us-east-2.amazonaws.com
 w6qpf.cfd
@@ -80310,7 +79233,6 @@ wal8uln.cfd
 walchekstayid8812.com
 walcsn8.cfd
 walesters.ink
-walkiesweekly.cfd
 walkingspa12345.cfd
 walkor.icu
 wallabywindsock.icu
@@ -80341,7 +79263,6 @@ wangzhanzaixianguankan.cfd
 wanig.cfd
 wanjial.com
 wannengzhe.com
-wapl59u.cfd
 waq3yats.cfd
 waqipuqu.icu
 waqu9.icu
@@ -80355,8 +79276,6 @@ wargaa.cfd
 waringwasoga.cfd
 warl8.cfd
 warmcanvas.cfd
-warmtonejournal.cfd
-warmwindow.cfd
 warslewaving.cfd
 warungg.cfd
 warven.cfd
@@ -80620,7 +79539,6 @@ wechat-r.cfd
 wechat-x.cfd
 weddingcelebrate.icu
 wedrs8.cfd
-weekendcompetitor.cfd
 weffer.info
 weg06vl9.cfd
 wegoall.icu
@@ -80654,7 +79572,6 @@ well0ptics.cn
 wellbeingmaps.com
 welljp.cfd
 wellroundedcoqx.pro
-welmoris.cfd
 welquarinamber.lat
 welquarinbirch.lat
 welquarinbrook.lat
@@ -80711,7 +79628,6 @@ weskitwhasle.cfd
 wesr3sa.lat
 westcedar.cfd
 westernshootersupply.de
-westerwickltd.cfd
 westinvitationtime.icu
 westquartz.cfd
 wet5gzu.cfd
@@ -80771,7 +79687,6 @@ wg1bzt13.cfd
 wg1q7u53.cfd
 wg2cu.cfd
 wg2jl.cfd
-wg526j9.cfd
 wg6i5b74.cfd
 wg6n978r.cfd
 wg8-bd.lat
@@ -80848,11 +79763,8 @@ whitethorn.icu
 whiu66.cfd
 whkf8ugk.cfd
 whktwx.com
-whoclb.icu
 whopbqds.cfd
 whptgze.cloud
-whq2d3m.cfd
-whrz2t2.cfd
 whsd39yu.cfd
 whshuangxin.cfd
 whskyy.com
@@ -80903,24 +79815,19 @@ wikifusion.info
 wild-g.info
 wild-roll21.icu
 wild-stoneinwestsicure.icu
-wildacreweekends.cfd
 wildbandito.cfd
 wildbough.cfd
 wildbountyshowdown.cfd
 wildchance1.com
 wildfern.cfd
-wildferntravel.cfd
 wildfortune.icu
 wildgaleq.cfd
 wildjack.cfd
 wildjoker.icu
 wildlywimble.cfd
-wildmarket123.icu
 wildorchid.icu
 wildrosemeadow.cfd
 wildspins.site
-wildthymeplots.cfd
-wildwoodreading.cfd
 willdwadi.com
 williamsprojectiq.info
 willowcrafttima.icu
@@ -80989,7 +79896,6 @@ wio5fdr2ya.execute-api.us-east-2.amazonaws.com
 wipfuw.click
 wipijudu.icu
 wipiwexi.icu
-wireandwidget.cfd
 wirecqy0.cfd
 wirehook158f.cfd
 wis0pea.cfd
@@ -81035,20 +79941,16 @@ wjdtd.cfd
 wjdwn5tp.cfd
 wjeous3w.cfd
 wjfar2.cfd
-wjg2v2w.cfd
 wjg5lu1h.cfd
 wjkqxyz0.cfd
 wjl1y2.cfd
 wjm1py.cfd
 wjmaf0.cfd
 wjnru.cloud
-wjoaz9s.cfd
 wjos4m.asia
 wjq6q0.cfd
 wjqdjq.click
 wjqhdmv.cfd
-wjr4ogx.cfd
-wjr67to.cfd
 wjr7z4.cfd
 wjrs9cae.cfd
 wjspmm.cfd
@@ -81057,7 +79959,6 @@ wjukq9.cfd
 wjv0ep.cfd
 wjvih5.cfd
 wjvt45.cfd
-wjxqts.cfd
 wjydwa.icu
 wk2je.cfd
 wk2jenow17.cfd
@@ -81143,7 +80044,6 @@ wmdmts.lat
 wmghu9.cfd
 wmhaaz.buzz
 wmhfatv.cfd
-wmjllqu.cfd
 wmm1qqs.cfd
 wmm1uid7vxkh3l90g4h5he2fn15xsp6r.xyz
 wmm5gz.cfd
@@ -81268,9 +80168,7 @@ wonvip.lat
 woo1a7vo.cfd
 woodquarry.cfd
 woodsideworldwidedoo.com
-woodturninghours.cfd
 woog2id5.top
-woolandwillow.cfd
 wooplert.com
 wootunng.com
 wop8ur.cfd
@@ -81432,7 +80330,6 @@ wqkpt.xin
 wqkpth.buzz
 wqmle.cfd
 wqmmid216.cc
-wqmnw1w.cfd
 wqmpa.ink
 wqmpk.cloud
 wqmpv.cloud
@@ -81572,7 +80469,6 @@ wt3u1l.cfd
 wt3ymu.cfd
 wt4cr.cfd
 wt5r7s2.cfd
-wt8zfgy.cfd
 wt9brb.cfd
 wtasvsc.info
 wtb4hdz.cfd
@@ -81661,7 +80557,6 @@ wuxsmytc.cfd
 wuxt7y.cfd
 wuyanzhiyuemianfeiguankan.cfd
 wuyechangdedianying1.cfd
-wuyemeiying.cfd
 wuyemianfeifuli.cfd
 wuyeqingyuan.cfd
 wuyeqingyuan1.cfd
@@ -81731,7 +80626,6 @@ wwrpt.cloud
 wws2gh2f.cfd
 wws2hsb.cfd
 wwsellls.icu
-wwso1gb.cfd
 wwtf6.cfd
 wwuzm.icu
 wwv5mnh.cfd
@@ -81755,7 +80649,6 @@ wwwh.icu
 wwwid66.com
 wwwid678.com
 wwwid777.com
-wwwrihan.cfd
 wwwzhongwenzimu.cfd
 wwx84mu7.cfd
 wx1p1.cfd
@@ -81836,7 +80729,6 @@ wz4epo.cfd
 wz4fg.cfd
 wz5oh3.asia
 wz6t8.cfd
-wz7zhfq.cfd
 wzeeeq.top
 wzepq5.cfd
 wzf43h.cfd
@@ -81901,7 +80793,6 @@ x1am54e3.cfd
 x1c7vn20.cfd
 x1dflj.cfd
 x1drdk.cfd
-x1e9mqr.cfd
 x1gkksl6.cfd
 x1h2jr.cfd
 x1ps4t.cfd
@@ -81946,7 +80837,6 @@ x366.casino
 x36szc.asia
 x3cg1g.cfd
 x3g85h5z.cfd
-x3gxlea.cfd
 x3ifpc.cfd
 x3kjtz.cfd
 x3kpij55.cfd
@@ -82041,7 +80931,6 @@ x77d86vd.cfd
 x7acs2.cfd
 x7ay9qg.cfd
 x7dmleck12.execute-api.us-east-1.amazonaws.com
-x7fn55h.cfd
 x7hbhd.cfd
 x7l9l8g0.cfd
 x7lz5h.cfd
@@ -82049,7 +80938,6 @@ x7m64pfm.cfd
 x7mi83wq.cfd
 x7nz7r.cfd
 x7qko5.cfd
-x7r8equ90w.cfd
 x7tj8e.cfd
 x7va2mmb.cfd
 x7vcrbe4.cfd
@@ -82065,7 +80953,6 @@ x84gaa.cfd
 x84wn2yb.cfd
 x859.casino
 x8697u28.cfd
-x87a42u.cfd
 x87kxc.cfd
 x885mn.cfd
 x88id.cfd
@@ -82102,7 +80989,6 @@ x9b1kb.cfd
 x9bxr1n.cfd
 x9c45w.cfd
 x9c4q.cfd
-x9c5wmf.cfd
 x9c6rb.cfd
 x9dg9o.cfd
 x9dztw.cfd
@@ -82159,7 +81045,6 @@ xapryund.icu
 xaqxpu18.cfd
 xara6syh.cfd
 xarqgvb.cfd
-xati9k7g.cfd
 xatv5wih.cfd
 xau7dhi.cfd
 xaukoyf6.cfd
@@ -82177,7 +81062,6 @@ xawa.lat
 xawufuna.icu
 xax9scw.cfd
 xaxino.lat
-xay9gtq.cfd
 xazedexo.icu
 xb0g62n.cfd
 xb115srg.cfd
@@ -82230,7 +81114,6 @@ xbsfcgmw22.cfd
 xbsjvpn.cfd
 xbui1.cfd
 xbvjzia.cfd
-xbvo6xb.cfd
 xbwhpra.cloud
 xbx2do9.cfd
 xbynvce.cfd
@@ -82447,7 +81330,6 @@ xhan.lat
 xhc7jji.cfd
 xhcsaa0q.cfd
 xhebkx.icu
-xhfdo0m.cfd
 xhfltc.icu
 xhgce8y7.cfd
 xhgdfr7x.cfd
@@ -82468,7 +81350,6 @@ xhpkmte.cloud
 xhqg0ttj.cfd
 xht8mok4.cfd
 xhvdlo.icu
-xhvsfdi.cfd
 xhwpr.cloud
 xhwru.cloud
 xhwtu.cloud
@@ -82486,8 +81367,6 @@ xi429ver.cfd
 xi4jipf0.cfd
 xi6q4u.cfd
 xi6z77.cfd
-xianbofang.cfd
-xianggangdapiandaquanmianfei.cfd
 xiangganglunlidianying.cfd
 xiangjiao26a.icu
 xiangjiaoduanjuchongshengzhiguomu.cfd
@@ -82522,7 +81401,6 @@ xiaolanshipin-gtv.cfd
 xiaomaoij.cfd
 xiaomapeinvrenzhenrentouxiang.cfd
 xiaomapeinvrenzhenrentouxiangheji.cfd
-xiaomitaodianying.cfd
 xiaoseek.icu
 xiaoshan.cfd
 xiaoshunerxidewuziid2.living
@@ -82530,7 +81408,6 @@ xiaoshuochunyenanchanduanpian.xyz
 xiaoshuochunyenanchanfuqixiaoshuo.xyz
 xiaoshuonph.cfd
 xiaoshuorou.cfd
-xiaoshuorouwen.cfd
 xiaoshuoshaofubaijie.cfd
 xiaoshuziaishangsaosaogaoqingshanghuifu.xyz
 xiaoxiaohui1.cfd
@@ -82555,7 +81432,6 @@ xid9hvru.top
 xidaoaili.cfd
 xidy8d.cfd
 xifqvot3.cfd
-xigsm2p.cfd
 xiguashipin6.com
 xiguashipini.com
 xigujeme.icu
@@ -82568,7 +81444,6 @@ xil88.cfd
 xil9ivl.cfd
 xilhvtu.cfd
 xilipipure.cfd
-ximendaguanren.cfd
 ximf6u60.cfd
 ximrt68n.cfd
 xinchao-emid8386.cfd
@@ -82641,7 +81516,6 @@ xirorera.icu
 xirxoyzv9e.cfd
 xis6.lat
 xitcbt.cfd
-xitrox.cfd
 xiuche.icu
 xiuyxn.icu
 xiw0pya.cfd
@@ -82655,7 +81529,6 @@ xizhuowu.cfd
 xizhuowuhdongmanzaixianguankan.cfd
 xizhuowuhdongmanzhongzi.cfd
 xizoqoxu.icu
-xj0959z.cfd
 xj1evb.cfd
 xj2ly.cfd
 xj50hxnj.cfd
@@ -82718,7 +81591,6 @@ xjwtu.cloud
 xjy4w6em.cfd
 xjzqe.cfd
 xjzzvvd.cfd
-xk0tnc0.cfd
 xk444.lat
 xk4y6bu.cfd
 xk6ya.cfd
@@ -82790,9 +81662,7 @@ xm1hhp.cfd
 xm251h.cfd
 xm3azs.cfd
 xm3eonty.cfd
-xm4ecyk.cfd
 xm4x6fv3.cfd
-xm8dqt9.cfd
 xma9hps.cfd
 xmas-app1.cfd
 xmasparty2.icu
@@ -82956,7 +81826,6 @@ xn-gzejbbaabieu2g9aey1f1h1ayfhid0a1kf.com
 xn-sausiomnesioakcija-gmc.store
 xn03xoftwb.cfd
 xn1s72.cfd
-xn54qy8.cfd
 xn7c6jpm.cfd
 xn7ct.cfd
 xn7m1b.cfd
@@ -82976,7 +81845,6 @@ xnm0ww.cfd
 xnm9owo.cfd
 xnmewkj.cfd
 xnmrc.cfd
-xno49ct.cfd
 xnojsid4.top
 xnpcc1.cfd
 xnplzvm.cyou
@@ -83188,7 +82056,6 @@ xrgl9w.cfd
 xrhvjta.club
 xriz9b.cfd
 xrjcwf5d.cfd
-xrkxx.cfd
 xrm6wyt.cfd
 xrmgvre.cfd
 xrocdmt.cfd
@@ -83315,7 +82182,6 @@ xufou0.cfd
 xugcjod.cfd
 xuh9rec.cfd
 xuhanegu.icu
-xuhong6.cfd
 xui0hg.icu
 xujewaqu.icu
 xujia6.cfd
@@ -83340,7 +82206,6 @@ xuyxin.icu
 xv02o.cfd
 xv1m4v034p.cfd
 xv4zoi.cfd
-xv5uih0.cfd
 xv79nj0.cfd
 xvascxacsfq.hair
 xvczffrs.cfd
@@ -83401,7 +82266,6 @@ xwq1ust.cfd
 xwqfu.cfd
 xws1ytk.cfd
 xwx18.cfd
-xwxhhz0.cfd
 xwzeoaii.cfd
 xx111.lat
 xx1q0.cfd
@@ -83411,7 +82275,6 @@ xx5sp.cfd
 xx88.lt
 xx88i.lat
 xx8sj9dn.cfd
-xx90bu4.cfd
 xxcid88.top
 xxd0xzd.cfd
 xxddam.lat
@@ -83445,7 +82308,6 @@ xxy2lwc.cfd
 xy1p1ziguid1-n6cpz3ebd.cyou
 xy4sb690sn.cfd
 xy7ipq.asia
-xy8rxh7.cfd
 xybpeu.click
 xyd832b7.cfd
 xyekj8a.cfd
@@ -83539,7 +82401,6 @@ y171y.cfd
 y17gzo.cfd
 y1ao87un.cfd
 y1cour7n.cfd
-y1dblnj.cfd
 y1dv1x.cfd
 y1fbp44i.cfd
 y1g91e0g.cfd
@@ -83601,7 +82462,6 @@ y3z8d.cfd
 y3z9t.cfd
 y422vxhh.cfd
 y44brl.cfd
-y44hy2t.cfd
 y44j2fqy.cfd
 y46n3.cfd
 y483br.cfd
@@ -83801,7 +82661,6 @@ yapudcr.cfd
 yaqd3.cfd
 yaranr61.cfd
 yarmoj.click
-yarnbasketnotes.cfd
 yarncottageleopard.cfd
 yarven.cfd
 yaseenshalaalmeat.co.za
@@ -83826,7 +82685,6 @@ yazhoudi.cfd
 yazhoujingpinchengren.cfd
 yazhoumianfeizaixianguankan.cfd
 yazhououmeijingpin.cfd
-yazhououmeizaixianguankan.cfd
 yazhououmeizonghe.cfd
 yazhoupapa.cfd
 yazhoutiantangwangzhan.cfd
@@ -83891,7 +82749,6 @@ yc0hcz.cfd
 yc12q.cfd
 yc19ox.cfd
 yc2u5m.cfd
-yc31mf9.cfd
 yc3f8c.cfd
 yc6hqo.cfd
 yc86.lat
@@ -83941,7 +82798,6 @@ yddh2.lat
 ydg5rfg.cfd
 ydhcjs.icu
 ydhgms.buzz
-ydjyddplknzh.cfd
 ydlfmqs.cfd
 ydn2jia.cfd
 ydpzv4v6.cfd
@@ -84044,7 +82900,6 @@ yetiskinturkceseks.cfd
 yetqwfvs.hair
 yetrsdj665.icu
 yetugay.icu
-yevk1l66.cfd
 yevoxeba.icu
 yew3sfw.lat
 yewholme.org
@@ -84271,7 +83126,6 @@ yilalo8.cfd
 yildirimescortdunyasi.cfd
 yildizeliescortvadisi.cfd
 yilgoy.icu
-yilouyifeng.cfd
 yiluxiangxizaixianbofang.cfd
 yim6zij.cfd
 yim9spq.cfd
@@ -84283,7 +83137,6 @@ yinghuadongmanguanwang.cfd
 yingping.cfd
 yingshi.cfd
 yingshidaquanzaixianguankan.cfd
-yingtaochengshushi.cfd
 yingxian.xin
 yingyuanzaixianguankan.cfd
 yinmifuli10.cfd
@@ -84296,7 +83149,6 @@ yiosepoli.info
 yiqimupa.icu
 yiquerqusanquguochan.cfd
 yiquerqusanquoumei.cfd
-yiquerqusanquzaixianbofang.cfd
 yirxrq8u.cfd
 yishengqingbietaiwenrouxuji1.cfd
 yishusheyingdw.cfd
@@ -84319,7 +83171,6 @@ yiyuan-jichang.cfd
 yiyuandyf.icu
 yiyvph.buzz
 yizhefuren.com
-yj2hv2d.cfd
 yj2z53.cfd
 yj4izw.cfd
 yj4va.cfd
@@ -84346,7 +83197,6 @@ yjlyid9s.lol
 yjm2umk.cfd
 yjmfsp.cfd
 yjmhzm.cfd
-yjn9g7b.cfd
 yjphs.cfd
 yjq5kbp.cfd
 yjr3xlc.cfd
@@ -84404,7 +83254,6 @@ yleforge.pro
 ylesskp.cfd
 ylfo53.cfd
 ylfs2wy.cfd
-ylgecgl.cfd
 ylgj-asdqwezxc.icu
 ylhe4m6i.cfd
 ylhhiw.asia
@@ -84500,7 +83349,6 @@ ynwgrx.icu
 ynwnwiv.cfd
 ynx242.cfd
 yny4nerk.cfd
-yo51fap.cfd
 yo84gq8q.cfd
 yo8bi.cfd
 yoad26km.cfd
@@ -84749,12 +83597,10 @@ ysrtsu1e.cfd
 ysst087.cfd
 yst3rqg.cfd
 ystcbef.cloud
-ysv7fw9.cfd
 ysvfxg.icu
 ysvovy9q.cfd
 yswss3yu.cfd
 ysy5w.cfd
-ysyxvso.cfd
 yt1ec2.cfd
 yt1t63l0.cfd
 yt91nd45.cfd
@@ -84812,7 +83658,6 @@ yuanyx.cfd
 yubaopuyangguifeiyeshigushigaishu.cfd
 yubopuchurutaoyuanjiangdesha1.cfd
 yubopusanguanrenwoyao.cfd
-yucqesi.cfd
 yudabev.icu
 yudereku.icu
 yuencxs.icu
@@ -84873,7 +83718,6 @@ yutrvmns.digital
 yuud-tb-id9831.shop
 yuuroary.icu
 yuvmas.ink
-yuwangdianying.cfd
 yuwangzhidaozaixianguankan.cfd
 yuwbcmwz.lat
 yuwcmsfc.qpon
@@ -84951,7 +83795,6 @@ ywtscsas.lat
 ywtxqmrl.club
 ywv56n.cfd
 ywxhs02r.cfd
-yx009v09yo.cfd
 yx03dh7t.cfd
 yx03l.cfd
 yx5fmw.cfd
@@ -85111,7 +83954,6 @@ z1xi4.cfd
 z1zf5stfq7.cfd
 z211ut53.cfd
 z21rnxwf.cfd
-z253dr9.cfd
 z25pevx.cfd
 z2aha299.cfd
 z2b9g.cfd
@@ -85124,7 +83966,6 @@ z2kwk.cfd
 z2ldwlj5.cfd
 z2llpnot.cfd
 z2lwvo.cfd
-z2lyjvy.cfd
 z2myt1pj.cfd
 z2orgxrx.cfd
 z2p96olw87.cfd
@@ -85189,8 +84030,6 @@ z5xle.cfd
 z619iu.cfd
 z61rkxpz.cfd
 z63bk1.cfd
-z63mg9z.cfd
-z653dyd.cfd
 z677x.lat
 z6d5ha.cfd
 z6d9p9.asia
@@ -85213,7 +84052,6 @@ z755az.cfd
 z755yy.asia
 z77mip14.cfd
 z793568q.cfd
-z7cgwt8337.cfd
 z7ct1g60.cfd
 z7g9uggo.cfd
 z7ih4.cfd
@@ -85311,7 +84149,6 @@ zaixianguankanguochanxijudianying1.cfd
 zaixianguankanmianfeidapian.cfd
 zaixianguankanmianfeidianying.cfd
 zaixianguankanwangzhan.cfd
-zaixiankandianying.cfd
 zaixiankanpian.cfd
 zaixianmian.cfd
 zaixianmianfei.cfd
@@ -85544,7 +84381,6 @@ zeet16.lat
 zeet18.lat
 zeev7.cfd
 zefevera.icu
-zefirka.icu
 zefnyvt.cfd
 zegukuv.icu
 zejfybpq.cfd
@@ -85625,7 +84461,6 @@ zeusn.cfd
 zeusos.cfd
 zeusse.cfd
 zeusum.cfd
-zeusuv.cfd
 zeusvshades.art
 zeusvshades.cfd
 zeusvshadex.sbs
@@ -85704,8 +84539,6 @@ zhaoning.cfd
 zhb8spx.cfd
 zhbfyx.cfd
 zhbjkxb4.cfd
-zhd0wh7.cfd
-zhea5ke.cfd
 zhegeren.cfd
 zhejiangdoublearrow.com
 zhengyang.cfd
@@ -85731,7 +84564,6 @@ zhibobashoujiban.xyz
 zhifu12.icu
 zhijianchanraodereqingmanhuabaiduyun.cfd
 zhiliaowaiyinbaibanzuihaodebanfa.xyz
-zhimingyouhuo.cfd
 zhinanshiyoushimanju.cfd
 zhitongche.icu
 zhizugames.icu
@@ -85832,7 +84664,6 @@ ziopv.xyz
 zip55.icu
 zipcoin.digital
 zipcoincash.digital
-zipo99.cfd
 ziptogel.info
 ziptrova.cfd
 zipuzefe.icu
@@ -85992,7 +84823,6 @@ zm8op02b.cfd
 zmail.xin
 zmairdo.cyou
 zmd2tlo.cfd
-zmfmgls.cfd
 zmhqa.xin
 zmi5z4z.cfd
 zmihox.icu
@@ -86056,7 +84886,6 @@ zntwgp.com
 znv3e0au.cfd
 znvmnks.digital
 znvzha.icu
-znwl98v.cfd
 znwprql.cloud
 znwr7fbi7k.execute-api.us-east-1.amazonaws.com
 znwzfhf.cfd
@@ -86164,7 +84993,6 @@ zparker19.cfd
 zpasasteslntag.cc
 zpastasas.lat
 zpb7w.cfd
-zpdpb4r.cfd
 zpeo6.cfd
 zpfurvuy.cfd
 zpg626.asia
@@ -86223,9 +85051,7 @@ zqdw0eo9.cfd
 zqegc0aj.cfd
 zqfkxm.icu
 zqgljn.icu
-zqgpwl1.cfd
 zqgwbn.com
-zqhfeta.cfd
 zqhmkra.ink
 zqhple.cloud
 zqhwle.cloud
@@ -86486,7 +85312,6 @@ zv2npr.cfd
 zv3lvmv1.cfd
 zv9br.cfd
 zvalley46.cfd
-zvcghpv.cfd
 zvdk9.cfd
 zvdrtj.icu
 zvduq7d7.cfd
@@ -86494,7 +85319,6 @@ zvecev3yaud00dryvm5.icu
 zvfcas.lat
 zvfp52.cfd
 zvid88.com
-zvjr7pc.cfd
 zvl3nn.cfd
 zvmpa.ink
 zvnc6v1m31.execute-api.us-east-2.amazonaws.com
@@ -86558,7 +85382,6 @@ zww0j9ka.cfd
 zwykpb.cloud
 zwzlo.cc
 zwzmmfsp.cfd
-zwzxsp.cfd
 zx140v.cfd
 zx1v2.cfd
 zx227f.cfd
