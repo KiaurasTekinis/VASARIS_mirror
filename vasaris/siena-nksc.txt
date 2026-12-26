@@ -46968,6 +46968,7 @@ lt-02.party
 lt-021.com
 lt-0304.top
 lt-1.uno
+lt-123.com
 lt-18.info
 lt-21-11-26.my
 lt-22-11-2026.cfd
@@ -60202,7 +60203,6 @@ pos4d.cfd
 pos4donline.com
 posaa2bm.cfd
 posat.skin
-posebnaakcija.store
 posetars.top
 posetrs.top
 posft.skin
@@ -77241,6 +77241,7 @@ vimi.parkng.appx.ro
 vimi.zanity.net
 vimilnt.com
 vimilux.cfd
+vimisd.com
 viml-patikra.cfd
 viml.2fine.de
 viml.ajalo.com
