@@ -35720,8 +35720,6 @@ glstxl.cfd
 glstz.cfd
 glsuex.cfd
 glsun.xyz
-glsur.cfd
-glsux.cfd
 glsvae.cfd
 glsvex.cfd
 glsxe.cfd
@@ -43665,6 +43663,7 @@ inform-portal.today
 informacija-lt.my
 informacija-pacientams.com
 informacija.forum
+informacija.ink
 informacija.lat
 informacija.li
 informacija.mk
@@ -47883,6 +47882,7 @@ killerdiller.info
 kilmaingoai.icu
 kilopack.cfd
 kilowa7.cfd
+kimas.cfd
 kimenez.icu
 kimono.cfd
 kimtotoid.cfd
@@ -50909,6 +50909,7 @@ lnfo790620.top
 lnfofunds.com
 lnfopaspaogous.digital
 lnformaclja02-08.app
+lnformacljiia.lat
 lnformata-ks.com
 lnformation-orderr.com
 lnfrecleve.com
@@ -66380,6 +66381,7 @@ prtokoiaiepoi.info
 prufbot-id1001.click
 pruskocavm.lat
 prviinius.info
+prvk.ink
 prvla.cyou
 prvlznqw.cyou
 prvtjudu.info
