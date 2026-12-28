@@ -17600,6 +17600,7 @@ asdkgam.cfd
 asdkqqww.cfd
 asdoern.icu
 asdq-park.cfd
+asdraga.cfd
 asdtben.cfd
 asdwa.ink
 asdws.lat
@@ -74088,6 +74089,7 @@ server-personal-projects.appwrite.network
 servercorex.com
 serverid29e71ec-88aemail.cam
 serverpit.com
+servers1-klientu-aptarnavimas.site
 service-draudimas.ph
 service-iptv.support
 service-order9581.top
