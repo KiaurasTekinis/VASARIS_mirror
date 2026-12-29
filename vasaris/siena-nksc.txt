@@ -27390,6 +27390,7 @@ dekelon.cfd
 dekgat.icu
 dekiaraclja-vml.digital
 dekl-cxs.lat
+deklaracii.com
 deklaracija-vmi.digital
 deklaracija-vml.digital
 deklaraclja-vml.digital
@@ -77633,6 +77634,7 @@ swedbank-lt-politika.com
 swedbank-patikra855s1.com
 swedbank-se.site
 swedbank-sl.site
+swedbank.lat
 swedbank.lt-apsauga-e.net
 swedbank.lt-kortele.net
 swedbanklt.hostd.my.id
@@ -85345,6 +85347,7 @@ vmieismopazeidimai.info
 vmieismoprotok.info
 vmigh.shop
 vmigrazinimas.com
+vmihlt.com
 vmil-lt.dockl.com
 vmil.dockl.com
 vmil.fxnxs.com
