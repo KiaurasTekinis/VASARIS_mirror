@@ -6405,6 +6405,7 @@
 370644383.cfd
 370664321.cfd
 370664321.sbs
+37068719.cfd
 370687192.cfd
 370687942.cfd
 370697114.cfd
@@ -18718,6 +18719,7 @@ asdraga.cfd
 asdtben.cfd
 asdwa.ink
 asdws.lat
+asdwz.lat
 ase0lsne.cfd
 ase356.lat
 aseasyparek.cfd
@@ -26300,7 +26302,6 @@ coopatnmc.com
 coopavak.com
 coopdakns.com
 coopdank.com
-coopdh.cfd
 coopeamtaoca.com
 coopeaomat.com
 coopeestia.com
@@ -52213,7 +52214,6 @@ lideran.cfd
 lidl-1350-euro.site
 lidl-korteleskodas.store
 lidlbest.shop
-lidlh.cfd
 lidlkerdoiv.com
 lido-vote-gov.cfd
 lido88id.cfd
@@ -55652,6 +55652,7 @@ maximakinke4kart-9kc.store
 maximakomni.com
 maximalietuviu.net
 maximaltakcja1.store
+maximanakcija.com
 maximaseurope.com
 maximdovan.site
 maximdovani.store
@@ -63483,7 +63484,6 @@ omnivar.cfd
 omnivasc.com
 omnivast.info
 omnivau.com
-omnivav.com
 omnivaws.top
 omnivaz-ee.cfd
 omnivk.com
@@ -71227,7 +71227,6 @@ redfancyfishin.space
 redirctsx.online
 redirect-id9320.shop
 redirect-to-same-1inclzeuddfuenemmq.vercel.app
-redirect-vulkanvegas.com
 redisvault.icu
 reditire.com
 redmi4dh.cfd
@@ -82541,7 +82540,6 @@ twin-gdh61.cfd
 twin-ogc73.cfd
 twin-ziw89.cfd
 twinkpulse.com
-twins-bet.lt
 twinsbett.lt
 twittyuganda.cfd
 twk5vkp.cfd
@@ -85575,7 +85573,6 @@ venipak-accept.click
 venipak-lt.co
 venipak.ph
 venipak.xyz
-venipaka.com
 venipaka.lt
 venipake.co
 venipakh.com
@@ -87408,8 +87405,6 @@ vulkankr.cfd
 vulkanks.cfd
 vulkanmn.cfd
 vulkanol.cfd
-vulkanvegas986.com
-vulkanvegas987.com
 vulsms.lat
 vuly9.cfd
 vumins.com
