@@ -29,6 +29,7 @@
 203040.ru
 2tv.biz
 2tv.monster
+3.hls.gd
 3.troya.tg
 365livesport.co
 365livesport.com
@@ -980,6 +981,7 @@ vsewtv.top
 wap.azrotv.com
 watchzy.site
 webcamonline.ru
+webplayer.tv.in
 weibo.com
 whoiswho.dp.ru
 wink.ru

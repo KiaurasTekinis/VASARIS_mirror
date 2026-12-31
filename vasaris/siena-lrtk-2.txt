@@ -226,8 +226,10 @@ filmix.moe
 filmix.movie
 filmix.my
 filmix.news
+filmix.one
 filmix.pics
 filmix.pro
+filmix.productions
 filmix.pub
 filmix.quest
 filmix.sh
@@ -240,6 +242,7 @@ filmix.watch
 filmix.work
 filmix.ws
 filmix.zone
+filmixcinema.live
 filmixcinema.me
 filmixhd.online
 filmixlive.me
@@ -248,6 +251,7 @@ filmixplus.club
 filmixplus.me
 filmixpro.me
 filmixpro.tv
+filmixtv.my
 filmixx.homes
 filmixx.me
 filmixx.pro
@@ -264,6 +268,7 @@ filmux.to
 filmux.top
 filmuxas.com
 filmx.my
+filmx.pro
 filnai33.vip
 fintv.top
 flixas.online
@@ -574,6 +579,7 @@ new-fmovies.net
 new.hdrezka.se
 new.kinogo.fi
 new.kinoogo.biz
+new.rezka-ua.com
 nu.filmix5.top
 nu2.kinogo-tv.one
 online-filmix.at.ua
@@ -654,18 +660,23 @@ putlockersfilm.com
 putlockervideos.com
 putlockerxxi.com
 real-fmovies.show
+rezka-2028.net
 rezka-ag.net
 rezka-club.tv
+rezka-film.top
 rezka-films.biz
 rezka-hd.com
 rezka-hd.net
+rezka-hd.org
 rezka-kz.me
+rezka-tv.biz
 rezka-ua.co
 rezka-ua.live
 rezka-ua.net
 rezka-ua.org
 rezka-ua.pro
 rezka-ua.pub
+rezka-ua.site
 rezka-ua.to
 rezka-ua.tv
 rezka.ac
@@ -690,6 +701,7 @@ rezka.pw
 rezka.si
 rezka.so
 rezka.zip
+rezkag.site
 rezkaua.pro
 rezkery.com
 rezkify.com
@@ -851,8 +863,10 @@ www10.rezka.work
 www13.yts-official.to
 www8.rezka.work
 www9.rezka.work
+x1.filmix7.top
 x1.kinogos.cam
 xfilmai.in
+xfrwef3.vip
 yggtorrent.co
 yggtorrent.li
 yify.sc
