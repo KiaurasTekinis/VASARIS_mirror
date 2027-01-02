@@ -36619,12 +36619,10 @@ glsgro.cfd
 glsgrouit.buzz
 glsgrousit.sbs
 glsim.cfd
-glsker.cfd
 glskrx.cfd
 glslxe.cfd
 glsmae.cfd
 glsmal.cfd
-glsmax.cfd
 glsmay.cfd
 glsmdx.cfd
 glsmex.cfd
@@ -36642,7 +36640,6 @@ glspt.cfd
 glsrca.cfd
 glsrcn.cfd
 glsrcs.cfd
-glsrct.cfd
 glsrcu.cfd
 glsru.cfd
 glsscu.cfd
@@ -36655,7 +36652,6 @@ glstxc.cfd
 glstxe.cfd
 glstxl.cfd
 glstz.cfd
-glsuex.cfd
 glsun.xyz
 glsvae.cfd
 glsvex.cfd
@@ -57064,7 +57060,6 @@ mumulaoshi.com
 munawhsu.cfd
 mundodiario.info
 munipark.com
-muniparking.com
 munispark.ai
 munispark.com
 munisparkai.com
@@ -65580,7 +65575,6 @@ performancemotorwerksllc.com
 performanceplusmotorsportsllc.com
 perfume-box.store
 perfume-box.vip
-perfumebox.shop
 perfumebox.site
 perfumepromo.online
 perfumesbox.net
