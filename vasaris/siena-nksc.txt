@@ -15748,6 +15748,7 @@ a-e265920.icu
 a-e932014.icu
 a-e940194.icu
 a-eismas.one
+a-elieta-kp.lat
 a-gyventojams.info
 a-informacija.one
 a-judu.info
@@ -31329,6 +31330,7 @@ eazspark.sbs
 eazsvpark.cfd
 eazsvpark.sbs
 eazsyparks.cfd
+eazsyparks.sbs
 eazvpark.cfd
 eazvpark.sbs
 eazvpark.skin
@@ -52534,6 +52536,7 @@ lierminor.com
 lierminoras.com
 lierminors.com
 liesreplacing.cfd
+lieta-kp.lat
 lietneds.com
 lietuva-10-27.lat
 lietuva-draudimas.ph
